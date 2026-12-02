@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-labelledby="title">
+  <title id="title">소리의 파형</title>
+  <g id="art" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <rect x="3.5" y="9" width="41" height="30" rx="2" fill="var(--crew-art-paper, #f4f0e6)" />
+    <path d="M8 24h4l3-5 4 11 5-16 5 20 4-14 3 5h4" />
+    <path d="M9 35h6m18-22h6" stroke-width="2.7" stroke="var(--crew-art-accent, #efbd3f)" />
+  </g>
+</svg>

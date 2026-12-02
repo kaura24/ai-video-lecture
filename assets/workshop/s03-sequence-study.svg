@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="title desc">
+  <title id="title">S03 카드 시안, 진행 순서를 선으로 연결</title>
+  <desc id="desc">직원들의 동시 신청에서 관리자의 승인으로 이어지는 과정을 위에 놓고, 100장과 15분을 아래에 정리한다.</desc>
+  <rect width="640" height="360" fill="#e6e9dd"/>
+  <g fill="#182821" font-family="Apple SD Gothic Neo,Malgun Gothic,NanumSquare,sans-serif">
+    <text x="38" y="64" font-weight="700" font-size="28">기업 개별카드 접수</text>
+    <path d="M39 91h562" fill="none" stroke="#647369" stroke-width="2"/>
+    <g fill="none" stroke="#233b2e" stroke-linecap="round" stroke-linejoin="round" stroke-width="4">
+      <rect x="49" y="142" width="57" height="34" rx="3"/><path d="M56 133h58v37M64 126h57v37M48 154h59"/>
+      <path d="M260 157h67m-14-12 14 12-14 12"/>
+      <circle cx="380" cy="154" r="26"/><path d="m367 154 9 9 18-19"/>
+    </g>
+    <g font-weight="700" font-size="25"><text x="40" y="223">직원 동시 신청</text><text x="350" y="223">관리자 승인</text></g>
+    <rect x="38" y="261" width="563" height="65" fill="#263a2f"/>
+    <text x="59" y="303" fill="#f4f3df" font-size="28" font-weight="700">기업 개별카드 100장</text>
+    <text x="415" y="303" fill="#ffda54" font-size="30" font-weight="700">15분 만에</text>
+  </g>
+</svg>

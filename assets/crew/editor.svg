@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 88" role="img" aria-labelledby="title">
+  <title id="title">필름 조각을 자르는 편집 가위</title>
+  <g id="art" fill="none" stroke="currentColor" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M17 21h51l-5 27H17zm60 0h46v27H72z" fill="var(--crew-art-paper, #f4f0e6)" />
+    <path d="M23 28h18v13H23zm24 0h12v13H47z" fill="var(--crew-art-accent, #efbd3f)" stroke-width="1.6" />
+    <path d="M81 28h13v13H81zm19 0h16v13h-16z" fill="var(--crew-art-paper, #f4f0e6)" stroke-width="1.6" />
+    <path d="M23 24h2m14 0h2m8 0h2m32 0h2m14 0h2m13 0h2M23 45h2m14 0h2m8 0h2m32 0h2m14 0h2m13 0h2" stroke-width="1.5" />
+    <path d="m59 65 14-30m-14 30 24-15m-25 13-10 3m11-2-1 8" fill="none" />
+    <ellipse cx="41" cy="68" rx="8" ry="5.5" transform="rotate(-15 41 68)" />
+    <ellipse cx="56" cy="77" rx="5.5" ry="7.3" transform="rotate(27 56 77)" />
+    <circle cx="60" cy="63" r="2.6" fill="var(--crew-art-paper, #f4f0e6)" stroke-width="1.7" />
+  </g>
+</svg>

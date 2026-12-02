@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-labelledby="title">
+  <title id="title">동영상 필름</title>
+  <g id="art" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <rect x="4" y="9" width="40" height="30" rx="2" fill="var(--crew-art-paper, #f4f0e6)" />
+    <path d="M5 15h38M5 33h38M10 10v4m8-4v4m12-4v4m8-4v4M10 34v4m8-4v4m12-4v4m8-4v4" stroke-width="1.5" />
+    <path d="m20 19 10 5-10 5z" fill="var(--crew-art-accent, #efbd3f)" />
+  </g>
+</svg>

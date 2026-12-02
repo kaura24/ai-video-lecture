@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 88" role="img" aria-labelledby="title">
+  <title id="title">풍경을 구도에 맞추는 뷰파인더</title>
+  <g id="art" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="23" y="22" width="87" height="54" rx="2" fill="var(--crew-art-paper, #f4f0e6)" />
+    <rect x="31" y="14" width="87" height="54" rx="2" fill="var(--crew-art-paper, #f4f0e6)" />
+    <path d="M42 32v-8h10m45 0h10v8M42 51v8h10m45 0h10v-8" stroke-width="2.1" />
+    <circle cx="87" cy="32" r="7" fill="var(--crew-art-accent, #efbd3f)" stroke-width="2" />
+    <path d="m47 54 18-17 15 13 7-6 15 10z" fill="var(--crew-art-accent, #efbd3f)" />
+    <path d="m56 39 5-5m53 42h8" stroke-width="1.7" />
+  </g>
+</svg>

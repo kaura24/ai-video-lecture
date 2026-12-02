@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="title desc">
+  <title id="title">S03 카드 시안, 숫자 두 개를 나란히 배치</title>
+  <desc id="desc">기업 개별카드 100장과 접수 시간 15분을 같은 크기로 병치해 두 단위를 비교한다.</desc>
+  <rect width="640" height="360" fill="#1b211f"/>
+  <g font-family="Apple SD Gothic Neo,Malgun Gothic,NanumSquare,sans-serif">
+    <text x="38" y="66" fill="#f3f0dd" font-size="26" font-weight="700">기업 개별카드 접수</text>
+    <path d="M38 92h564M38 302h564" fill="none" stroke="#99a098" stroke-width="2"/>
+    <path d="M326 116v159" fill="none" stroke="#697168" stroke-width="2"/>
+    <g fill="#ffd135" font-family="Arial,sans-serif" font-size="100" font-weight="700" letter-spacing="-7">
+      <text x="35" y="222">100</text><text x="352" y="222">15</text>
+    </g>
+    <g fill="#ffd135" font-size="38" font-weight="700"><text x="210" y="220">장</text><text x="467" y="220">분</text></g>
+    <g fill="#eae9d9" font-size="22"><text x="39" y="267">접수 수량</text><text x="355" y="267">걸린 시간</text></g>
+  </g>
+</svg>

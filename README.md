@@ -9,9 +9,11 @@
 
 | 파일 | 설명 |
 |---|---|
-| `index.html` | HTML 슬라이드 사이트 — 하단 페이지 넘기기 (이전/다음, 점, 방향키), 글자 크기 조절 |
+| `index.html` | 22쪽 강의 교안. 콘티 노트·상영관·설계도 테마, 페이지 이동, 글자 크기 조절 |
 | `content.md` | 교안 전체 원문 (7강 + 실전 예시) |
-| `assets/cards/` | 정본 메시지 카드 6개 (S03/S05/S07/S10/S12/S14, Jisoo 버전, 무음) + S03 음성 버전 |
+| `assets/cards/` | 정본 메시지 카드 6개 (S03/S05/S07/S10/S12/S14, Jisoo 버전). 4강에서 무음으로 재생을 시작하며, 5강에 S03 음성 예시 수록 |
+| `assets/crew/`, `assets/story-lab/`, `assets/workshop/` | 제작진 역할 픽토그램, 콘티·시안 비교와 V71 타임라인 프레임, 카드 시안 |
+| `assets/toolkit/` | 1강 자료실에서 내려받는 도구·스킬별 한국어 예시 지시문 |
 | `assets/stills/` | 장면 스틸 (S01/S02/S11) + 콘티 페이지 미리보기 |
 | `assets/test_ko_sohee.wav` | 로컬 TTS 샘플 — Qwen3-TTS Sohee, 한국어 5.6초 |
 

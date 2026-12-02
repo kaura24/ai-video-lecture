@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 145" role="img" aria-labelledby="title">
+  <title id="title">콘티와 편집 타임라인을 열어 둔 작업용 노트북</title>
+  <g id="art" fill="none" stroke="currentColor" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M46 16h158a5 5 0 0 1 5 5v84H41V21a5 5 0 0 1 5-5Z" fill="var(--crew-art-paper, #f4f0e6)" />
+    <rect x="48" y="23" width="154" height="74" rx="1.7" stroke-width="1.8" />
+    <path d="M49 34h152" stroke-width="1.5" />
+    <circle cx="55" cy="29" r="1.2" fill="currentColor" stroke="none" />
+    <circle cx="60" cy="29" r="1.2" fill="currentColor" stroke="none" />
+    <rect x="56" y="41" width="60" height="34" rx="1.2" fill="var(--crew-art-accent, #efbd3f)" stroke-width="1.7" />
+    <path d="m62 70 13-14 10 10 7-6 11 10" stroke-width="1.8" />
+    <circle cx="101" cy="51" r="4" fill="var(--crew-art-paper, #f4f0e6)" stroke-width="1.5" />
+    <rect x="125" y="41" width="68" height="34" rx="1.2" stroke-width="1.7" />
+    <path d="M133 51h39m-39 7h51m-51 7h29" stroke-width="1.9" />
+    <path d="M56 82h136m-136 6h35m5 0h26m5 0h38m5 0h22" stroke-width="2.3" />
+    <path d="M111 80v11" stroke-width="1.7" />
+    <path d="m41 105-20 17h208l-20-17ZM21 122l3 5q1 2 6 2h190q5 0 6-2l3-5" fill="var(--crew-art-paper, #f4f0e6)" />
+    <path d="m49 109-4 4h157l-5-4M112 117h26" stroke-width="1.5" />
+  </g>
+</svg>

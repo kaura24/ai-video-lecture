@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 88" role="img" aria-labelledby="title">
+  <title id="title">자막과 자막이 나오는 시간을 표시한 화면</title>
+  <g id="art" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="22" y="11" width="96" height="58" rx="3" fill="var(--crew-art-paper, #f4f0e6)" />
+    <path d="M34 28v-7h9m63 7v-7h-9" stroke-width="1.8" />
+    <rect x="34" y="37" width="72" height="22" rx="2" fill="var(--crew-art-accent, #efbd3f)" />
+    <path d="M44 45h18m5 0h28m-46 7h13m5 0h19" stroke-width="2" />
+    <path d="M24 77h92m-72-3v6m40-6v6" stroke-width="1.8" />
+    <path d="M44 77h40" stroke-width="4" />
+  </g>
+</svg>

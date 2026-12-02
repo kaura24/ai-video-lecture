@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 88" role="img" aria-labelledby="title">
+  <title id="title">감독 의자와 메가폰</title>
+  <g id="art" fill="none" stroke="currentColor" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="m30 13 4 42m35-42-4 42" />
+    <path d="M32 19q16 4 36 0l-1 16q-17 3-34 0z" fill="var(--crew-art-accent, #efbd3f)" />
+    <path d="M23 43h15m23 0h15M30 43l2 13m37-13-2 13m-35 0h34l-2 5H34z" fill="var(--crew-art-paper, #f4f0e6)" />
+    <path d="m35 62 29 19m-1-19L34 81m2-1-5 1m31-2 5 2" stroke-width="3.2" />
+    <path d="m90 38 19-12 8 21-23 1z" fill="var(--crew-art-paper, #f4f0e6)" />
+    <path d="m90 38-6 2 3 9 7-1zm5 10 3 12 6-2-4-10m9-22 8 21" />
+    <path d="m117 24 4-7m2 14 8-3m-6 12 7 1" stroke-width="2.1" />
+  </g>
+</svg>

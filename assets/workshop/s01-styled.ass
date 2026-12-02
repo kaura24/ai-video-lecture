@@ -1,0 +1,22 @@
+[Script Info]
+Title: NEW_PRESENTATION S01 S09 style dialogue64 review
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Dialogue,Noto Sans CJK KR,64,&H00FFFFFF,&H00FFFFFF,&H70000000,&H70000000,0,0,0,0,100,100,0,0,3,7,0,2,80,80,48,1
+Style: Name,Noto Sans CJK KR,60,&H00FFFFFF,&H00FFFFFF,&H70000000,&H70000000,0,0,0,0,100,100,0,0,3,7,0,7,48,48,0,1
+Style: Role,Noto Sans CJK KR,60,&H00FFFFFF,&H00FFFFFF,&H70000000,&H70000000,0,0,0,0,100,100,0,0,3,7,0,7,48,48,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:01.26,0:00:04.13,Dialogue,,0,0,0,,{\an2\pos(640,648)}저는 지금 케이비국민카드에 나와 있습니다.
+Dialogue: 0,0:00:04.66,0:00:06.83,Dialogue,,0,0,0,,{\an2\pos(640,648)}기업카드 비대면 프로세스가
+Dialogue: 0,0:00:06.83,0:00:08.90,Dialogue,,0,0,0,,{\an2\pos(640,648)}아주 많이 좋아졌다고 하는데요.
+Dialogue: 0,0:00:11.13,0:00:14.00,Dialogue,,0,0,0,,{\an2\pos(640,648)}먼저 고객 반응부터 들어보겠습니다.
+Dialogue: 1,0:00:00.00,0:00:04.00,Name,,0,0,0,,{\an7\pos(48,420)}진행자
