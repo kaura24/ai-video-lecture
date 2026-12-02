@@ -16,11 +16,7 @@
     <a href="#1" class="identity"><img src="assets/atelier/mark.svg" width="34" height="28" alt="">영상 제작 교실</a>
     <div class="mast-nav">
       <a class="mast-link" href="#3">목차</a>
-      <div class="themes" role="group" aria-label="강의 디자인 선택">
-        <button type="button" data-mode="paper" aria-pressed="true">콘티 노트</button>
-        <button type="button" data-mode="cinema" aria-pressed="false">상영관</button>
-        <button type="button" data-mode="blue" aria-pressed="false">설계도</button>
-      </div>
+      <span>콘티 노트</span>
     </div>
   </header>
   <main class="deck" id="deck">
@@ -137,42 +133,15 @@
                   <span><b>모션 그래픽</b><small>글자와 도형의 움직임으로 변화 보여 주기</small></span>
                 </label>
               </fieldset>
-              <label class="plan-variants" data-plan-variants="mock"><span>페이크 다큐 예시</span>
-                <select>
-                  <option value="mock">강의 시안 · 문 폭스</option>
-                  <option value="mock-threads">Threads · 음악가들의 녹음실</option>
-                </select>
-              </label>
-              <label class="plan-variants" data-plan-variants="ad" hidden><span>광고 예시</span>
-                <select>
-                  <option value="ad">강의 시안 · 선라이즈 브루</option>
-                  <option value="ad-threads">Threads · Adobe Firefly</option>
-                </select>
-              </label>
-              <label class="plan-variants" data-plan-variants="motion" hidden><span>모션 그래픽 예시</span>
-                <select>
-                  <option value="motion">강사 시안 · HyperFrames 카드</option>
-                  <option value="motion-threads">Threads · 도형의 반복 동작</option>
-                </select>
-              </label>
             </div>
             <div class="plan-viewer">
               <figure data-plan-film="mock">
-                <video controls playsinline preload="none" width="1280" height="720" poster="assets/planning/fake-doc-moon-fox.webp" src="assets/planning/fake-doc-moon-fox.mp4" aria-label="문 폭스 · 가상의 야생동물 다큐"></video>
-                <figcaption><strong>문 폭스 · 가상의 야생동물 다큐</strong><p>안개 낀 숲을 먼저 보여 준 뒤 여우가 걸어 나오는 모습을 길게 관찰합니다. 문 폭스는 이 수업을 위해 만든 가상의 동물입니다.</p><span>강의용 Google Flow 시안</span></figcaption>
-              </figure>
-              <figure data-plan-film="mock-threads" hidden>
-                <video controls playsinline preload="none" width="692" height="864" poster="assets/planning/apashe-trailer.webp" src="assets/planning/apashe-trailer.mp4" aria-label="녹음실에서 만난 음악가들">
-                  <track kind="subtitles" src="assets/planning/apashe-trailer.ko.vtt" srclang="ko" label="한국어"></video>
-                <figcaption><strong>녹음실에서 만난 음악가들</strong><p>인터뷰하던 사람이 말을 마치면 녹음 부스의 인물로 컷이 넘어갑니다. 이 전환이 연출한 상황을 현장 기록처럼 보이게 합니다.</p><a href="https://www.threads.com/@apashe/post/C51WOmTR2Qm" target="_blank" rel="noopener noreferrer">Apashe · Threads 예고편 발췌</a></figcaption>
+                <div class="plan-placeholder">한국어 예시 영상 준비 중</div>
+                <figcaption><strong>페이크 다큐 · 법인카드를 신청하는 날</strong><p>가상의 담당자가 KB국민 법인카드를 신청하는 과정을 인터뷰로 재구성합니다.</p></figcaption>
               </figure>
               <figure data-plan-film="ad" hidden>
-                <video controls playsinline preload="none" width="1280" height="720" poster="assets/planning/ad-sunrise-brew.webp" src="assets/planning/ad-sunrise-brew.mp4" aria-label="선라이즈 브루 · 가상의 커피 광고"></video>
-                <figcaption><strong>선라이즈 브루 · 가상의 커피 광고</strong><p>커피가 내려오는 소리와 첫 모금의 표정 뒤에 제품을 놓습니다. 마지막 컷에서 어떤 감각이 브랜드 이름과 연결되는지 보세요.</p><span>강의용 Google Flow 시안</span></figcaption>
-              </figure>
-              <figure data-plan-film="ad-threads" hidden>
-                <video controls playsinline preload="none" width="984" height="720" poster="assets/planning/firefly-ad.webp" src="assets/planning/firefly-ad.mp4" aria-label="Adobe Firefly · 기능을 보여 주는 광고"></video>
-                <figcaption><strong>Adobe Firefly · 기능을 보여 주는 광고</strong><p>정지 일러스트에 움직임을 지시한 뒤 인물의 머리카락과 옷이 움직이는 컷을 보여 줍니다. 제품의 쓰임이 결과 화면에 드러납니다.</p><a href="https://www.threads.com/@adobefirefly/post/Db86vyAgry8" target="_blank" rel="noopener noreferrer">@adobefirefly · Threads 광고 발췌</a></figcaption>
+                <div class="plan-placeholder">한국어 예시 영상 준비 중</div>
+                <figcaption><strong>광고 · 우리 회사의 첫 법인카드</strong><p>담당자가 KB국민 법인카드를 꺼내 결제하는 순간을 짧은 광고로 구성합니다.</p></figcaption>
               </figure>
               <figure data-plan-film="message" hidden>
                 <video controls playsinline preload="none" width="1120" height="630" poster="assets/planning/message-demo.webp" src="assets/planning/message-demo.mp4" aria-label="대화로 맡기는 학교 메일 정리"></video>
@@ -184,11 +153,11 @@
               </figure>
               <figure data-plan-film="motion" hidden>
                 <video controls muted playsinline preload="none" width="1920" height="1080" poster="assets/workshop/s10-frame.webp" src="assets/cards/S10_version3_Jisoo.mp4" aria-label="수치의 차이를 보여 주는 모션 카드"></video>
-                <figcaption><strong>수치의 차이를 보여 주는 모션 카드</strong><p>자동 심사율을 비교하는 문구와 그래픽이 차례로 나타납니다. 강조할 정보의 등장 순서를 정할 때 참고할 수 있는 강사의 HyperFrames 작업입니다.</p><a href="#15">강사의 정본 메시지 카드 · S10</a></figcaption>
+                <figcaption><strong>모션 그래픽 1 · 수치의 차이를 보여 주는 모션 카드</strong><p>자동 심사율을 비교하는 문구와 그래픽이 차례로 나타납니다. 강조할 정보의 등장 순서를 정할 때 참고할 수 있는 강사의 HyperFrames 작업입니다.</p><a href="#15">강사의 정본 메시지 카드 · S10</a></figcaption>
               </figure>
-              <figure data-plan-film="motion-threads" hidden>
+              <figure data-plan-film="motion" hidden>
                 <video controls playsinline preload="none" width="720" height="720" poster="assets/planning/graphic-loops.webp" src="assets/planning/graphic-loops.mp4" aria-label="작은 도형들이 만드는 반복 동작"></video>
-                <figcaption><strong>작은 도형들이 만드는 반복 동작</strong><p>격자 속 점과 선이 각자 다른 속도로 움직입니다. 같은 색을 반복하면서도 크기와 속도로 각 칸의 리듬을 구분합니다.</p><a href="https://www.threads.com/@raminnasibov/post/DfoDQmbBpCn" target="_blank" rel="noopener noreferrer">Ramin Nasibov · Threads의 27 small loops 발췌</a></figcaption>
+                <figcaption><strong>모션 그래픽 2 · 작은 도형들이 만드는 반복 동작</strong><p>격자 속 점과 선이 각자 다른 속도로 움직입니다. 같은 색을 반복하면서도 크기와 속도로 각 칸의 리듬을 구분합니다.</p><a href="https://www.threads.com/@raminnasibov/post/DfoDQmbBpCn" target="_blank" rel="noopener noreferrer">Ramin Nasibov · Threads의 27 small loops 발췌</a></figcaption>
               </figure>
             </div>
           </div>
@@ -277,6 +246,7 @@
         Muse는 가상 컴퓨터(VPS/VM)에서 일합니다. 강사가 휴대폰이나 맥으로 아이디어를 건네면 작업 환경을 마련하고 예산과 담당자를 정합니다.
         시각 감독들을 모으고 GPT·Gemini의 기능을 써서 화면 제작, 편집, 자막, 음악까지 맡아 한 편을 완성합니다.</p>
     </div>
+    <img class="muse-chart" src="assets/crew/muse-chart.svg" alt="Muse가 제작을 조율하고 GPT·Gemini 총괄 감독이 시각 감독, 편집자, 자막 담당, 음악 감독에게 작업을 배분합니다.">
     <div class="crew-org">
       <div class="crew-chief">
         <svg class="crew-art" viewBox="0 0 140 88" aria-hidden="true" focusable="false"><use href="assets/crew/director.svg#art"></use></svg>
@@ -584,6 +554,7 @@
   <div class="eyebrow">6강 · 편집과 조립</div>
   <h2>신을 붙이는 기준, 순서와 길이</h2>
   <p class="st-intro">전체 길이와 신 개수를 정하고 각 신에 필요한 시간을 배분합니다. <b>4분 12초</b>짜리 KB V71에서 표지 다음으로 이어지는 다섯 신을 살펴보세요.</p>
+  <details class="assembly-example"><summary>조립 연습 · 여덟 신의 순서와 길이</summary><p>각 신의 소리를 확정한 뒤 FFmpeg 스킬로 붙입니다. 처음과 끝에는 페이드를 주고, 중간에는 필요한 전환만 씁니다. 메시지 카드는 읽을 시간을 남깁니다.</p><ol><li>S01 · 사옥 오프닝 · 13초 · 시작 Fade In (0.5초)</li><li>S02 · 고객 인터뷰 · 15초 · 직접 컷 (Cut)</li><li>S03 · 100장 15분 접수 · 10초 · 슬라이딩 / 짧은 디졸브</li><li>S04 · 서류 제출 고충 · 12초 · 직접 컷 (Cut)</li><li>S05 · 서류 자동 수집 · 10초 · 짧은 페이드</li><li>S06 · 토요일 발급 질문 · 11초 · 직접 컷 (Cut)</li><li>S07 · 1분 자동 발급 · 10초 · 짧은 디졸브</li><li>S08 · 내부 직원 전환 · 10초 · 파트 전환 · 마지막 카드는 Fade Out</li></ol></details>
   <div class="st-editor">
     <div class="st-editor-heading"><strong>V71 편집 타임라인</strong><span>신을 골라 완성본 위치 확인</span></div>
     <div class="st-cuts" role="group" aria-label="완성본의 다섯 신을 순서대로 살펴보기">
@@ -701,8 +672,8 @@
     <div class="toolkit-shelf">
       <details class="toolkit-group" name="lecture-toolkit">
         <summary>
-          <span><b>스킬형 도구</b><span class="toolkit-preview">HyperFrames · ffmpeg-skill · brandbuilder · PPHTML-BD</span></span>
-          <span class="toolkit-count">4종</span>
+          <span><b>스킬형 도구</b><span class="toolkit-preview">HyperFrames · ffmpeg-skill · brandbuilder · PPHTML-BD · SimuLab</span></span>
+          <span class="toolkit-count">5종</span>
         </summary>
         <ul class="toolkit-list" aria-label="스킬형 도구">
           <li class="toolkit-item" data-tool="hyperframes-skill">
@@ -734,6 +705,11 @@
             <div class="toolkit-links">
               <a class="toolkit-download" href="assets/toolkit/pphtml-bd.md" download="pphtml-bd.md" aria-label="PPHTML-BD 예시 지시문 다운로드 (Markdown)"><span aria-hidden="true">↓</span> 지시문 받기</a>
             </div>
+          </li>
+          <li class="toolkit-item" data-tool="simulab">
+            <b class="toolkit-name">SimuLab 스킬</b>
+            <p class="toolkit-role">3D 모형을 조작하는 실습형 교육 페이지를 만든다.</p>
+            <div class="toolkit-links"><a href="assets/toolkit/simulab.md" download>지시문 받기</a><a href="https://github.com/ecapri-dev/simulab-skill">공식 저장소</a></div>
           </li>
         </ul>
       </details>
@@ -834,8 +810,8 @@
       </details>
       <details class="toolkit-group" name="lecture-toolkit">
         <summary>
-          <span><b>영상 생성</b><span class="toolkit-preview">Flow · Veo · Kling · Sora</span></span>
-          <span class="toolkit-count">4종</span>
+          <span><b>영상 생성</b><span class="toolkit-preview">Flow · Veo · Kling</span></span>
+          <span class="toolkit-count">3종</span>
         </summary>
         <ul class="toolkit-list" aria-label="영상 생성">
           <li class="toolkit-item" data-tool="flow">
@@ -860,14 +836,6 @@
             <div class="toolkit-links">
               <a class="toolkit-download" href="assets/toolkit/kling.md" download="kling.md" aria-label="Kling AI 예시 지시문 다운로드 (Markdown)"><span aria-hidden="true">↓</span> 지시문 받기</a>
               <a href="https://kling.ai/" target="_blank" rel="noopener noreferrer" aria-label="Kling AI 공식 서비스 (새 창)">공식 서비스</a>
-            </div>
-          </li>
-          <li class="toolkit-item" data-tool="sora">
-            <b class="toolkit-name">OpenAI Sora</b>
-            <p class="toolkit-role">원 교안의 영상 생성 경로다. 서비스 종료 후에는 보관한 클립으로 동작과 편집점을 분석한다.</p>
-            <div class="toolkit-links">
-              <a class="toolkit-download" href="assets/toolkit/sora.md" download="sora.md" aria-label="OpenAI Sora 예시 지시문 다운로드 (Markdown)"><span aria-hidden="true">↓</span> 지시문 받기</a>
-              <a href="https://help.openai.com/en/articles/20001152-what-to-know-about-the-sora-discontinuation" target="_blank" rel="noopener noreferrer" aria-label="OpenAI Sora 공식 종료 안내 (새 창)">공식 종료 안내</a>
             </div>
           </li>
         </ul>

@@ -67,7 +67,7 @@
       }
       for (const film of panel.querySelectorAll('[data-plan-film]')) {
         film.hidden = film.dataset.planFilm !== selectedFilm;
-        if (panel.hidden || film.hidden) film.querySelector('video').pause();
+        if (panel.hidden || film.hidden) film.querySelectorAll('video').forEach(video => video.pause());
       }
     }
   }

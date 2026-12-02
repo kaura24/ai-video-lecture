@@ -1,7 +1,6 @@
 (() => {
   'use strict';
   const slides = [...document.querySelectorAll('.slide')];
-  const themes = [...document.querySelectorAll('[data-mode]')];
   const dotsBox = document.getElementById('dots');
   const jump = document.getElementById('pageJump');
   const counter = document.getElementById('counter');
@@ -10,17 +9,8 @@
   const smaller = document.getElementById('fontDown');
   const larger = document.getElementById('fontUp');
   let current = -1;
-  let fontSize = 17;
+  let fontSize = 34;
 
-  function setTheme(mode) {
-    const chosen = themes.find(button => button.dataset.mode === mode) || themes[0];
-    document.documentElement.dataset.theme = chosen.dataset.mode;
-    for (const button of themes) button.setAttribute('aria-pressed', String(button === chosen));
-    const url = new URL(location.href);
-    if (mode || url.searchParams.has('theme')) url.searchParams.set('theme', chosen.dataset.mode);
-    history.replaceState(null, '', url);
-  }
-  themes.forEach(button => button.addEventListener('click', () => setTheme(button.dataset.mode)));
 
   const dots = slides.map((slide, index) => {
     const heading = slide.querySelector('h1, h2');
@@ -88,10 +78,10 @@
   });
 
   function changeSize(step) {
-    fontSize = Math.min(22, Math.max(14, fontSize + step));
+    fontSize = Math.min(44, Math.max(14, fontSize + step));
     document.documentElement.style.setProperty('--fs', fontSize + 'px');
     smaller.disabled = fontSize === 14;
-    larger.disabled = fontSize === 22;
+    larger.disabled = fontSize === 44;
   }
   smaller.addEventListener('click', () => changeSize(-1));
   larger.addEventListener('click', () => changeSize(1));
@@ -104,7 +94,6 @@
   }
   checks.forEach(box => box.addEventListener('change', updateReview));
   updateReview();
-  setTheme(new URLSearchParams(location.search).get('theme'));
   // The HTML shows the cover before JavaScript loads, including on bookmarked pages.
   document.querySelector('.slide.active')?.classList.remove('active');
   fromHash();
