@@ -58,16 +58,14 @@
 
   function showFilms() {
     for (const panel of panels) {
-      const category = panel.querySelector('input:checked')?.value;
-      if (!category) continue;
-      let selectedFilm = category;
-      for (const variants of panel.querySelectorAll('[data-plan-variants]')) {
-        variants.hidden = variants.dataset.planVariants !== category;
-        if (!variants.hidden) selectedFilm = variants.querySelector('select').value;
-      }
+      const choice = panel.querySelector('input:checked');
+      if (!choice) continue; // 라디오가 없는 패널(신 순서 등)은 건너뛴다
       for (const film of panel.querySelectorAll('[data-plan-film]')) {
-        film.hidden = film.dataset.planFilm !== selectedFilm;
-        if (panel.hidden || film.hidden) film.querySelectorAll('video').forEach(video => video.pause());
+        film.hidden = film.dataset.planFilm !== choice.value;
+        if (panel.hidden || film.hidden) {
+          film.querySelectorAll('video').forEach(video => { if (!video.paused) video.pause(); });
+          film.querySelectorAll('.plan-reference[open]').forEach(reference => { reference.open = false; });
+        }
       }
     }
   }
@@ -98,6 +96,44 @@
       target.focus();
     });
   }
+  for (const reference of plan.querySelectorAll('.plan-reference')) {
+    const excerpt = reference.querySelector('.plan-excerpt');
+    const switchPlayer = reference.querySelector('button');
+    const frame = document.createElement('iframe');
+    frame.title = reference.querySelector('summary').textContent;
+    frame.allowFullscreen = true;
+
+    function useExcerpt() {
+      frame.remove();
+      excerpt.hidden = false;
+      switchPlayer.textContent = '전체 게시물 보기';
+    }
+    switchPlayer.addEventListener('click', () => {
+      if (excerpt.hidden) return useExcerpt();
+      if (!excerpt.paused) excerpt.pause();
+      excerpt.hidden = true;
+      frame.src = reference.querySelector('a').href + '/embed';
+      excerpt.after(frame);
+      switchPlayer.textContent = '발췌본으로 돌아가기';
+    });
+    reference.addEventListener('toggle', () => {
+      if (reference.open) {
+        const mainFilm = reference.closest('figure').querySelector('video');
+        if (!mainFilm.paused) mainFilm.pause();
+      } else {
+        if (!excerpt.paused) excerpt.pause();
+        useExcerpt();
+      }
+    });
+  }
+  plan.addEventListener('play', event => {
+    for (const video of plan.querySelectorAll('video')) {
+      if (video !== event.target && !video.paused) video.pause();
+    }
+    for (const reference of plan.querySelectorAll('.plan-reference[open]')) {
+      if (!reference.contains(event.target)) reference.open = false;
+    }
+  }, true);
   plan.addEventListener('change', showFilms);
   showFilms();
 })();
