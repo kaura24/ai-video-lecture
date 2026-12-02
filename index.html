@@ -4,97 +4,16 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AI로 동영상 만들기 — 실전 강의 교안</title>
-<style>
-:root{
-  --paper:#f2efe8; --ink:#171819; --muted:#6f706c; --accent:#ffcc00; --accent-dark:#c79a00;
-  --line:#d8d5cd; --white:#fff; --card:#101113; --soft:#faf9f4; --note:#e9e5d9;
-  --fs:17px;
-}
-*{box-sizing:border-box}
-html,body{margin:0;padding:0;height:100%}
-body{background:var(--paper);color:var(--ink);font-family:'Malgun Gothic','맑은 고딕',Arial,sans-serif;font-size:var(--fs);line-height:1.65}
-a{color:inherit}
-.deck{max-width:1080px;margin:0 auto;padding:40px 28px 120px}
-.slide{display:none;min-height:62vh}
-.slide.active{display:block;animation:fade .25s ease}
-@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
-.eyebrow{font-size:.72rem;letter-spacing:2px;font-weight:700;color:var(--muted);text-transform:uppercase}
-.eyebrow b{color:var(--accent-dark)}
-h1{font-size:2.6rem;line-height:1.2;letter-spacing:-1.5px;margin:14px 0 10px}
-h2{font-size:1.7rem;line-height:1.3;letter-spacing:-.8px;margin:8px 0 18px}
-h3{font-size:1.05rem;margin:0 0 6px}
-.lede{color:#55564f;font-size:1.05rem;line-height:1.8;max-width:760px}
-.dark{background:var(--card);color:#f5f4ef;border-radius:14px;padding:44px 40px}
-.dark .eyebrow{color:#b9b7ae}
-.dark .lede{color:#cfcdc4}
-.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:22px}
-.chip{border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:.82rem;background:var(--white)}
-.dark .chip{border-color:#3a3b3d;background:#1c1d1f;color:#f5f4ef}
-.num{display:inline-flex;width:40px;height:40px;align-items:center;justify-content:center;background:var(--ink);color:#fff;border-radius:6px;font-weight:900;font-size:1rem;margin-right:10px;vertical-align:middle}
-.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-.grid3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px}
-.card{background:var(--white);border:1px solid var(--line);border-radius:12px;padding:20px}
-.card.accent{border-color:var(--accent);background:#fffdf0}
-.card.darkcard{background:var(--card);color:#f5f4ef;border-color:var(--card)}
-.card.darkcard p{color:#cfcdc4}
-.card h3{font-size:1.05rem}
-.card p{margin:4px 0 0;font-size:.92rem;color:#55564f;line-height:1.7}
-.card .tag{font-size:.72rem;font-weight:700;letter-spacing:1px;color:var(--accent-dark)}
-ul{margin:0;padding-left:20px}
-li{margin-bottom:9px}
-li::marker{color:var(--accent-dark)}
-ol.steps{margin:0;padding-left:22px}
-ol.steps li{margin-bottom:10px}
-table{width:100%;border-collapse:collapse;background:var(--white);border-radius:12px;overflow:hidden}
-th,td{padding:13px 16px;text-align:left;border-bottom:1px solid #eeece6;font-size:.95rem}
-th{background:var(--ink);color:#fff;font-size:.85rem;letter-spacing:.5px}
-tr:last-child td{border-bottom:0}
-.kv{display:grid;grid-template-columns:150px 1fr;gap:12px;padding:13px 0;border-bottom:1px solid #eeece6}
-.kv:last-child{border-bottom:0}
-.kv label{font-weight:700;font-size:.9rem;color:#55564f}
-.note{background:var(--note);border-radius:8px;padding:13px 18px;font-size:.88rem;color:#5f5c53;line-height:1.7;margin-top:18px}
-.placeholder{border:2px dashed #c9c4b4;border-radius:10px;padding:18px;text-align:center;color:var(--muted);font-size:.9rem;margin-top:16px;background:var(--soft)}
-.media-row{display:flex;gap:12px;flex-wrap:wrap;margin-top:14px}
-.media-row figure{margin:0;flex:1 1 200px;min-width:180px}
-.media-row img,.media-row video{width:100%;border-radius:10px;display:block;border:1px solid var(--line);background:#000}
-.media-row figcaption{font-size:.8rem;color:var(--muted);margin-top:6px}
-.videogrid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px;margin-top:16px}
-.videogrid figure{margin:0}
-.videogrid video{width:100%;border-radius:10px;display:block;background:#000;border:1px solid var(--line)}
-.videogrid figcaption{font-size:.82rem;color:var(--muted);margin-top:6px;text-align:center}
-audio{width:100%;margin-top:10px}
-.btn-link{display:inline-block;background:var(--accent);border-radius:8px;padding:10px 18px;font-weight:700;text-decoration:none;font-size:.92rem;margin-top:10px}
-.btn-link.ghost{background:var(--white);border:1px solid var(--line)}
-/* pagination bar */
-.pager{position:fixed;left:0;right:0;bottom:0;z-index:30;background:#f2efe8f5;border-top:1px solid var(--line);backdrop-filter:blur(10px)}
-.pager-inner{max-width:1080px;margin:0 auto;padding:10px 28px;display:flex;align-items:center;gap:10px}
-.pager button{cursor:pointer;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);padding:8px 14px;font-size:.85rem;font-weight:700}
-.pager button:hover{border-color:var(--ink)}
-.pager button.primary{background:var(--accent);border-color:var(--accent)}
-.pager button:disabled{opacity:.4;cursor:default}
-.pager .counter{font-size:.88rem;color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}
-.pager .dots{display:flex;gap:5px;flex-wrap:wrap;justify-content:center;flex:1}
-.pager .dots button{width:10px;height:10px;padding:0;border-radius:50%;border:1px solid #b8b3a6;background:#fff}
-.pager .dots button.on{background:var(--ink);border-color:var(--ink)}
-.fontctl{display:flex;gap:4px}
-.fontctl button{padding:8px 10px}
-.footer-note{font-size:.78rem;color:var(--muted);margin-top:26px}
-@media (max-width:760px){
-  .grid2,.grid3,.videogrid{grid-template-columns:1fr}
-  h1{font-size:2rem}
-  .deck{padding:24px 16px 130px}
-  .dark{padding:28px 22px}
-}
-</style>
+<link rel="stylesheet" href="lecture.css">
 </head>
-<body>
+<body><header class="mast"><a href="#1" class="identity"><img src="assets/atelier/mark.svg" alt="">영상 제작 교실</a><div class="themes" role="group" aria-label="강의 디자인 선택"><button type="button" data-mode="paper">콘티 노트</button><button type="button" data-mode="cinema">상영관</button><button type="button" data-mode="blue">설계도</button></div></header>
 <div class="deck" id="deck">
 
 <!-- 1. 표지 -->
-<section class="slide active" data-title="표지">
+<section class="slide active" data-title="표지"><div class="cover">
   <div class="dark">
     <div class="eyebrow">실전 강의 교안 · 7강</div>
-    <h1>AI로 동영상 만들기</h1>
+    <h1>AI로<br>동영상 만들기</h1>
     <p class="lede">형이 직접 만든 동영상 제작 과정을 강의로 정리했다. 도구부터 콘티, AI 영상 생성, 메시지 카드, 소리, 편집·조립, 실습까지 — 실제로 해본 절차 그대로.</p>
     <div class="chips">
       <span class="chip">7강 + 실전 예시</span>
@@ -104,10 +23,10 @@ audio{width:100%;margin-top:10px}
     </div>
   </div>
   <p class="footer-note">이 교안은 초안이다. 강별 내용은 형의 인터뷰로 정리한 그대로 담았다. 전체 원문은 <a href="content.md">content.md</a>에서 볼 수 있다.</p>
-</section>
+</div><div class="hero-image"><img src="assets/atelier/light-table.webp" alt="필름과 빈 콘티 용지가 놓인 조명 편집대"></div><nav class="strip" aria-label="제작 단계 바로가기"><a href="#6"><img src="assets/atelier/s01.webp" alt=""><span>콘티 ↗</span></a><a href="#8"><img src="assets/atelier/s02.webp" alt=""><span>영상 생성 ↗</span></a><a href="#13"><img src="assets/cards/S03-middle.png" alt=""><span>메시지 카드 ↗</span></a><a href="#15"><img src="assets/atelier/s11.webp" alt=""><span>편집·조립 ↗</span></a></nav></section>
 
 <!-- 2. 전체 구성 -->
-<section class="slide" data-title="전체 구성">
+<section class="slide" data-title="전체 구성"><article>
   <div class="eyebrow">Overview</div>
   <h2>전체 구성 — 7강</h2>
   <table>
@@ -121,12 +40,12 @@ audio{width:100%;margin-top:10px}
     <tr><td><b>7강</b></td><td>실전·실습</td><td>카드 10초 + 소리, 동영상 10초 + 붙이기</td></tr>
   </table>
   <div class="note">마지막에 <b>실전 예시</b>가 있다 — 완성된 콘티·영상의 위치, 시안 영상 예시, 모아놓은 에셋을 보여준다.</div>
-</section>
+</article><aside class="exhibits" aria-label="제작 예시"><figure><img src="assets/atelier/s04.webp" alt="S04 · 서류를 올리던 시간" loading="lazy"><figcaption>S04 · 서류를 올리던 시간</figcaption></figure><figure><img src="assets/cards/S05-middle.png" alt="S05 · 심사서류는 대신 받아옵니다" loading="lazy"><figcaption>S05 · 심사서류는 대신 받아옵니다</figcaption></figure></aside></section>
 
 <!-- 3. 1강 제작진 -->
-<section class="slide" data-title="1강 · 제작진 역할">
+<section class="slide" data-title="1강 · 제작진 역할"><article>
   <div class="eyebrow"><b>1강</b> · 필요한 도구 정의</div>
-  <h2><span class="num">1</span>제작진 비유로 보는 도구 역할</h2>
+  <h2>제작진 비유로 보는 도구 역할</h2>
   <p class="lede">도구부터 안내한다. 각각의 역할은 영화 제작진에 비유하면 이해가 빠르다.</p>
   <div class="grid2" style="margin-top:16px">
     <div class="card accent"><span class="tag">총괄 감독</span><h3>GPT / Gemini</h3><p>기본 지능. 전체를 지휘하는 감독 역할.</p></div>
@@ -135,58 +54,58 @@ audio{width:100%;margin-top:10px}
     <div class="card"><span class="tag">자막 담당</span><h3>자막 입히기</h3><p>자막을 입히는 역할. 동영상 신과 메시지 카드의 타이밍이 다르다 (6강).</p></div>
     <div class="card"><span class="tag">음향 감독</span><h3>Suno</h3><p>음악·소리 담당. 구글·파이썬으로 음악 생성도 가능하지만, 전문적인 음악은 Suno가 가장 이상적.</p></div>
   </div>
-</section>
+</article><aside class="exhibits" aria-label="제작 예시"><figure><video controls preload="none" poster="assets/atelier/s01.webp" src="assets/atelier/s01.mp4" aria-label="S01 · 진행자와 자막을 한 장면에서 보기"></video><figcaption>S01 · 진행자와 자막을 한 장면에서 보기</figcaption></figure></aside></section>
 
 <!-- 4. 1강 도구 택1 -->
-<section class="slide" data-title="1강 · 영상 생성 택1">
+<section class="slide" data-title="1강 · 영상 생성 택1"><article>
   <div class="eyebrow"><b>1강</b> · 필요한 도구 정의</div>
-  <h2><span class="num">1</span>영상 생성은 택1 필수</h2>
+  <h2>영상 생성은 택1 필수</h2>
   <div class="grid2">
     <div class="card accent"><h3>Antigravity (Gemini)</h3><p>Gemini 쪽은 Veo / Flow로 영상 생성. 둘 중 하나만 플러스면 영상 생성 가능.</p></div>
     <div class="card"><h3>GPT Plus 이상</h3><p>GPT 쪽은 Sora로 영상 생성. 둘 중 하나만 플러스면 영상 생성 가능.</p></div>
   </div>
   <div class="kv" style="margin-top:18px"><label>구글 계정 + 구글 플로우</label><div>무료 가능, 프로 이상 권장. 무료는 매일 50크레딧 (이월 없음), Pro는 월 +1,000크레딧. 형 Flow 계정은 Pro.</div></div>
   <div class="kv"><label>소리 도구</label><div>나레이션은 ElevenLabs, 로컬 나레이션은 Qwen TTS, 음악은 Suno.</div></div>
-</section>
+</article><aside class="exhibits" aria-label="제작 예시"><figure><video controls preload="none" poster="assets/atelier/s02.webp" src="assets/atelier/s02.mp4" aria-label="S02 · 고객 인터뷰 완성본"></video><figcaption>S02 · 고객 인터뷰 완성본</figcaption></figure></aside></section>
 
 <!-- 5. 1강 오픈소스 vs 스킬형 -->
-<section class="slide" data-title="1강 · 오픈소스 vs 스킬형">
+<section class="slide" data-title="1강 · 오픈소스 vs 스킬형"><article>
   <div class="eyebrow"><b>1강</b> · 필요한 도구 정의</div>
-  <h2><span class="num">1</span>오픈소스 도구 vs 스킬형 도구</h2>
+  <h2>오픈소스 도구 vs 스킬형 도구</h2>
   <div class="grid2">
     <div class="card"><span class="tag">직접 쓰는 것</span><h3>오픈소스 도구</h3><p>컴퓨터에 설치해 직접 명령어로 쓰는 것, 무료.</p><ul style="margin-top:10px"><li><b>FFmpeg</b> — 클립 조립·자막 합성·MP4 내보내기</li><li><b>Pillow</b> — 이미지 처리</li><li><b>Playwright</b> — 브라우저 렌더</li><li><b>GSAP</b> — 모션</li></ul></div>
     <div class="card accent"><span class="tag">에이전트에 깔아 부리는 것</span><h3>스킬형 도구</h3><p>스킬 자체는 프로그램이 아니라 "이 도구를 이렇게 써라"는 지시서.</p><ul style="margin-top:10px"><li><b>HyperFrames 스킬</b> — 메시지 카드</li><li><b>ffmpeg-skill</b> — FFmpeg 지시서</li><li><b>brandbuilder 스킬</b> — 디자인</li></ul></div>
   </div>
   <div class="note"><b>관계:</b> 스킬이 오픈소스 도구를 부리는 구조다.</div>
-</section>
+</article><aside class="exhibits" aria-label="제작 예시"><figure><video controls preload="none" poster="assets/cards/S12-middle.png" src="assets/cards/S12_version2_Jisoo.mp4" aria-label="S12 · HyperFrames로 렌더한 메시지 카드"></video><figcaption>S12 · HyperFrames로 렌더한 메시지 카드</figcaption></figure></aside></section>
 
 <!-- 6. 2강 신 구성 결정 -->
-<section class="slide" data-title="2강 · 신 구성 결정">
+<section class="slide" data-title="2강 · 신 구성 결정"><article>
   <div class="eyebrow"><b>2강</b> · 콘티짜기 (스토리보드)</div>
-  <h2><span class="num">2</span>각 신을 뭘로 구성할지 먼저 결정</h2>
+  <h2>각 신을 뭘로 구성할지 먼저 결정</h2>
   <div class="grid2">
     <div class="card"><h3>동영상 신</h3><p>구글 플로우 등 AI 도구로 만든다.<br>신 안의 내용: <b>동작 + 음성 내용</b>.</p></div>
     <div class="card"><h3>메시지 카드 신</h3><p>HyperFrames로 만든다.<br>신 안의 내용: <b>표시 글자 + 그래픽 표현 시안 + 붙는 내레이션</b>.</p></div>
   </div>
   <div class="note">메시지 카드는 <b>동영상형 vs 정지형</b>으로 나뉜다. 신 종류에 따라 도구가 달라지고, 종류 다른 신들을 서로 붙여 한 편으로 조립하는 것까지 콘티에 들어간다.</div>
-</section>
+</article><aside class="exhibits" aria-label="제작 예시"><figure><img src="assets/atelier/s02.webp" alt="S02 · 인터뷰로 상황 제시" loading="lazy"><figcaption>S02 · 인터뷰로 상황 제시</figcaption></figure><figure><video controls preload="none" poster="assets/cards/S03-middle.png" src="assets/cards/S03_version2_Jisoo.mp4" aria-label="S03 · 이어지는 메시지 카드"></video><figcaption>S03 · 이어지는 메시지 카드</figcaption></figure></aside></section>
 
 <!-- 7. 2강 신 ID·버전 -->
-<section class="slide" data-title="2강 · 신 ID·버전 관리">
+<section class="slide" data-title="2강 · 신 ID·버전 관리"><article>
   <div class="eyebrow"><b>2강</b> · 콘티짜기 (스토리보드)</div>
-  <h2><span class="num">2</span>신마다 고유 아이디 + 버전 관리</h2>
+  <h2>신마다 고유 아이디 + 버전 관리</h2>
   <ul>
     <li><b>고유 아이디 부여</b> — 중간에 신이 바뀌었을 때 옛날 버전으로 회귀하는 것을 방지한다.</li>
     <li><b>아이디로 순서 조합</b> (1~10번 등) — 고유 아이디라 순서 바꾸기 쉽다.</li>
     <li><b>형의 KB 콘티 방식과 동일</b> — S01~S20, V71.</li>
   </ul>
   <div class="note">콘티는 "무슨 신이, 어떤 순서로, 어떤 도구로"가 다 적혀 있는 설계도다. 장면이 어떻게 흘러가는지는 콘티에 있어야 한다 (3강 시안과 연결).</div>
-</section>
+</article><aside class="exhibits" aria-label="제작 예시"><figure><img src="assets/atelier/s06.webp" alt="S06 · 토요일에도 바로 발급?" loading="lazy"><figcaption>S06 · 토요일에도 바로 발급?</figcaption></figure><figure><img src="assets/cards/S07-middle.png" alt="S07 · 쉬는 날 없는 심사역의 정체" loading="lazy"><figcaption>S07 · 쉬는 날 없는 심사역의 정체</figcaption></figure></aside></section>
 
 <!-- 8. 3강 Flow 기본 -->
-<section class="slide" data-title="3강 · Flow 기본">
+<section class="slide" data-title="3강 · Flow 기본"><article>
   <div class="eyebrow"><b>3강</b> · AI 영상 생성</div>
-  <h2><span class="num">3</span>구글 플로우가 가장 저렴</h2>
+  <h2>구글 플로우가 가장 저렴</h2>
   <ul>
     <li>한 클립 보통 <b>10~15초</b>.</li>
     <li>동영상 만들 때 가장 중요한 건 <b>일관성</b>.</li>
@@ -194,24 +113,24 @@ audio{width:100%;margin-top:10px}
     <li><b>생성 전 — 이미지 → 동영상:</b> 동영상 시작 프레임을 먼저 이미지로 받고, 그 이미지 초안에서 동영상을 시작한다.</li>
   </ul>
   <div class="note">무료는 매일 50크레딧, Pro는 월 +1,000크레딧. Flow 출력은 24fps 고정이다.</div>
-</section>
+<div class="note"><b>R01 사진에서 S01 영상까지</b><br>콘티에는 유리 사옥 앞 배경과 남색 재킷을 유지하고 작은 손짓과 눈 깜박임만 허용한다고 적었다. 같은 진행자 사진을 S01·S08·S15에 지정했다. S01은 3:2 사진 전체를 입력하고 16:9로 맞춰 편집한 15초 장면이다. <a href="https://github.com/kaura24/NEW_PRESENTATION/blob/main/storyboard.json">콘티 기록 ↗</a></div></article><aside class="exhibits" aria-label="제작 예시"><figure><img src="assets/atelier/r01.webp" alt="입력 사진 · R01 진행자" loading="lazy"><figcaption>입력 사진 · R01 진행자</figcaption></figure><figure><video controls preload="none" poster="assets/atelier/s01.webp" src="assets/atelier/s01.mp4" aria-label="출력 영상 · S01 소개 장면"></video><figcaption>출력 영상 · S01 소개 장면</figcaption></figure></aside></section>
 
 <!-- 9. 3강 시안 -->
-<section class="slide" data-title="3강 · 레퍼런스 시안">
+<section class="slide" data-title="3강 · 레퍼런스 시안"><article>
   <div class="eyebrow"><b>3강</b> · AI 영상 생성</div>
-  <h2><span class="num">3</span>레퍼런스 이미지 시안 — 3~4개 버전</h2>
+  <h2>레퍼런스 이미지 시안 — 3~4개 버전</h2>
   <ul>
     <li>동영상 제작 전에 <b>3~4개 버전</b>으로 만들어서, 장면·느낌에 가장 맞는 것을 선택한다.</li>
     <li>장면 흐름은 콘티에 있어야 한다.</li>
     <li><b>품질을 높이려면 시안 잘 고르는 것부터가 중요하다.</b></li>
   </ul>
   <div class="note">시안 고르는 법은 4강(메시지 카드)에서도 이어진다 — 레퍼런스 주기, PPT로 만들어 보여주기, 남의 작업물로 시안 3개 생성하기.</div>
-</section>
+<p class="note">두 완성 장면에서 인물의 시선과 사무실 배경을 비교해 보자. 시안을 고를 때 살펴볼 기준이다.</p></article><aside class="exhibits" aria-label="제작 예시"><figure><img src="assets/atelier/s09.webp" alt="S09 · 매의 눈은 본업에" loading="lazy"><figcaption>S09 · 매의 눈은 본업에</figcaption></figure><figure><img src="assets/atelier/s13.webp" alt="S13 · 신입 심사역, AI 해설에 묻다" loading="lazy"><figcaption>S13 · 신입 심사역, AI 해설에 묻다</figcaption></figure></aside></section>
 
 <!-- 10. 3강 일관성 -->
-<section class="slide" data-title="3강 · 인물·환경 일관성">
+<section class="slide" data-title="3강 · 인물·환경 일관성"><article class="wide">
   <div class="eyebrow"><b>3강</b> · AI 영상 생성</div>
-  <h2><span class="num">3</span>인물·환경 일관성 — 배경을 미리 정한다</h2>
+  <h2>인물·환경 일관성 — 배경을 미리 정한다</h2>
   <ul>
     <li>A·B·C·D 인물을 생성할 때부터 <b>배경 공간을 미리 정해둔다</b> (예: 금융회사 사무실, 뒤에 컴퓨터).</li>
     <li>인물마다 배경이 다르면 일관성이 떨어진다. A는 공사장 같은 사무실, B는 사무실이 아닌 금융 쪽이면 안 된다.</li>
@@ -222,12 +141,12 @@ audio{width:100%;margin-top:10px}
     <figure><img src="assets/stills/S02-photo-preview.png" alt="S02 장면 스틸"><figcaption>S02 — 장면 스틸 예시</figcaption></figure>
     <figure><img src="assets/stills/S11-updated-photo-preview.png" alt="S11 장면 스틸"><figcaption>S11 — 장면 스틸 예시</figcaption></figure>
   </div>
-</section>
+</article></section>
 
 <!-- 11. 4강 목적 구분 + 제작 순서 -->
-<section class="slide" data-title="4강 · 목적 구분과 제작 순서">
+<section class="slide" data-title="4강 · 목적 구분과 제작 순서"><article>
   <div class="eyebrow"><b>4강</b> · 메시지 카드·모션그래픽</div>
-  <h2><span class="num">4</span>목적부터 구분해서 쓴다</h2>
+  <h2>목적부터 구분해서 쓴다</h2>
   <div class="grid2">
     <div class="card"><h3>동영상 신 — 흥미 유발</h3><p>페이크 다큐, 사회자 등장. 정보 전달보다 흥미에 가깝다.</p></div>
     <div class="card accent"><h3>메시지 카드 — 정보 전달</h3><p>정보 전달이 목적이다. 둘을 구분해서 써야 한다.</p></div>
@@ -240,12 +159,12 @@ audio{width:100%;margin-top:10px}
     <li>카드 만들 때는 <b>시안부터</b> (어떤 내용 들어갈지 구성 먼저)</li>
   </ol>
   <div class="note">동영상 카드(동영상형)는 구글 플로우로, 정지형 카드는 HyperFrames로 제작한다.</div>
-</section>
+</article><aside class="exhibits" aria-label="제작 예시"><figure><img src="assets/atelier/s11.webp" alt="S11 · 주주명부와 정관은 AI와 함께" loading="lazy"><figcaption>S11 · 주주명부와 정관은 AI와 함께</figcaption></figure><figure><img src="assets/cards/S12-middle.png" alt="S12 · 업무 흐름을 그래픽으로 설명" loading="lazy"><figcaption>S12 · 업무 흐름을 그래픽으로 설명</figcaption></figure></aside></section>
 
 <!-- 12. 4강 시안 찾는 법 + 디자인 -->
-<section class="slide" data-title="4강 · 시안 찾는 법과 디자인">
+<section class="slide" data-title="4강 · 시안 찾는 법과 디자인"><article>
   <div class="eyebrow"><b>4강</b> · 메시지 카드·모션그래픽</div>
-  <h2><span class="num">4</span>메시지 카드 시안 — 먼저 찾기</h2>
+  <h2>메시지 카드 시안 — 먼저 찾기</h2>
   <ol class="steps">
     <li><b>레퍼런스를 준다</b></li>
     <li><b>내가 PPT로 만들어서 보여준다</b></li>
@@ -256,27 +175,27 @@ audio{width:100%;margin-top:10px}
     <li>Threads 등에서 유사한 프롬프트나 원하는 걸 찾아 레퍼런스로 주면 더 잘 나오는 경향이 있다.</li>
     <li><b>디자인:</b> 메시지 카드 디자인할 때 브랜드 스킬을 이용하고, 특정 회사의 디자인 가이드라인을 준수하라고 하면 대체로 색깔들을 비슷하게 써준다.</li>
   </ul>
-</section>
+</article><aside class="exhibits" aria-label="제작 예시"><figure><img src="assets/cards/S10-middle.png" alt="S10 · 숫자의 크기와 배치" loading="lazy"><figcaption>S10 · 숫자의 크기와 배치</figcaption></figure><figure><img src="assets/cards/S14-middle.png" alt="S14 · 기준을 정리하는 카드" loading="lazy"><figcaption>S14 · 기준을 정리하는 카드</figcaption></figure></aside></section>
 
 <!-- 13. 4강 정본 카드 -->
-<section class="slide" data-title="4강 · 정본 메시지 카드 6개">
+<section class="slide" data-title="4강 · 정본 메시지 카드 6개"><article class="wide">
   <div class="eyebrow"><b>4강</b> · 메시지 카드·모션그래픽</div>
-  <h2><span class="num">4</span>정본 메시지 카드 6개 — 실제로 만든 것</h2>
+  <h2>정본 메시지 카드 6개 — 실제로 만든 것</h2>
   <p class="lede">HyperFrames 로컬 렌더, 무음. KB 콘티의 정본 카드 (Jisoo 버전)이다.</p>
   <div class="videogrid">
-    <figure><video src="assets/cards/S03_version2_Jisoo.mp4" poster="assets/cards/S03-middle.png" controls preload="metadata"></video><figcaption>S03</figcaption></figure>
-    <figure><video src="assets/cards/S05_version2_Jisoo.mp4" poster="assets/cards/S05-middle.png" controls preload="metadata"></video><figcaption>S05</figcaption></figure>
-    <figure><video src="assets/cards/S07_version2_Jisoo.mp4" poster="assets/cards/S07-middle.png" controls preload="metadata"></video><figcaption>S07</figcaption></figure>
-    <figure><video src="assets/cards/S10_version3_Jisoo.mp4" poster="assets/cards/S10-middle.png" controls preload="metadata"></video><figcaption>S10</figcaption></figure>
-    <figure><video src="assets/cards/S12_version2_Jisoo.mp4" poster="assets/cards/S12-middle.png" controls preload="metadata"></video><figcaption>S12</figcaption></figure>
-    <figure><video src="assets/cards/S14_version2_Jisoo.mp4" poster="assets/cards/S14-middle.png" controls preload="metadata"></video><figcaption>S14</figcaption></figure>
+    <figure><video src="assets/cards/S03_version2_Jisoo.mp4" poster="assets/cards/S03-middle.png" controls preload="none"></video><figcaption>S03</figcaption></figure>
+    <figure><video src="assets/cards/S05_version2_Jisoo.mp4" poster="assets/cards/S05-middle.png" controls preload="none"></video><figcaption>S05</figcaption></figure>
+    <figure><video src="assets/cards/S07_version2_Jisoo.mp4" poster="assets/cards/S07-middle.png" controls preload="none"></video><figcaption>S07</figcaption></figure>
+    <figure><video src="assets/cards/S10_version3_Jisoo.mp4" poster="assets/cards/S10-middle.png" controls preload="none"></video><figcaption>S10</figcaption></figure>
+    <figure><video src="assets/cards/S12_version2_Jisoo.mp4" poster="assets/cards/S12-middle.png" controls preload="none"></video><figcaption>S12</figcaption></figure>
+    <figure><video src="assets/cards/S14_version2_Jisoo.mp4" poster="assets/cards/S14-middle.png" controls preload="none"></video><figcaption>S14</figcaption></figure>
   </div>
-</section>
+</article></section>
 
 <!-- 14. 5강 소리 -->
-<section class="slide" data-title="5강 · 소리">
+<section class="slide" data-title="5강 · 소리"><article class="wide">
   <div class="eyebrow"><b>5강</b> · 소리</div>
-  <h2><span class="num">5</span>동영상 신은 소리를 만들 때 한 번에</h2>
+  <h2>동영상 신은 소리를 만들 때 한 번에</h2>
   <ul>
     <li>영상 완성 후 소리를 입힌다.</li>
     <li><b>동영상 신(구글 플로우)은 소리를 나중에 입히면 입모양과 안 맞아서 어렵다</b> — 동영상 만들 때 한 번에 해야 한다.</li>
@@ -284,15 +203,15 @@ audio{width:100%;margin-top:10px}
     <li><b>시간 제어:</b> 15초(또는 10초로 자르면 10초) 제약 안에서 대사량을 맞춘다. 너무 많은 말도, 너무 짧은 말도 이상하다. 제약을 감안해서 대사를 결정한다.</li>
   </ul>
   <div class="grid2" style="margin-top:16px">
-    <div class="card"><h3>메시지 카드 + 소리 예시</h3><p>S03 카드에 소리를 나중에 따로 입힌 버전.</p><video src="assets/cards/S03_KB_motion_v3_voiced.mp4" controls preload="metadata" style="width:100%;border-radius:8px;margin-top:8px"></video></div>
+    <div class="card"><h3>메시지 카드 + 소리 예시</h3><p>S03 카드에 소리를 나중에 따로 입힌 버전.</p><video poster="assets/cards/S03-middle.png" src="assets/cards/S03_KB_motion_v3_voiced.mp4" controls preload="none" style="width:100%;border-radius:8px;margin-top:8px"></video></div>
     <div class="card"><h3>로컬 TTS 샘플 — Qwen3-TTS</h3><p>Sohee 목소리, 한국어 5.6초. 로컬이라 느리다 (CPU 4~5분).</p><audio src="assets/test_ko_sohee.wav" controls></audio><p style="margin-top:8px">메시지 카드 나레이션은 ElevenLabs API가 낫다 — 로컬 TTS는 속도 문제로 비추천 (6강 자막 참고).</p></div>
   </div>
-</section>
+</article></section>
 
 <!-- 15. 6강 붙이기 -->
-<section class="slide" data-title="6강 · 편집·조립">
+<section class="slide" data-title="6강 · 편집·조립"><article>
   <div class="eyebrow"><b>6강</b> · 편집·조립</div>
-  <h2><span class="num">6</span>신 붙이기 — 순서와 길이가 제일 중요</h2>
+  <h2>신 붙이기 — 순서와 길이가 제일 중요</h2>
   <ul>
     <li>편집·조립은 <b>FFmpeg 스킬</b> 등 활용.</li>
     <li>페이드 인/아웃, 슬라이딩 같은 전환 기술로 자연스럽게 (안 써도 될 때 있음).</li>
@@ -301,23 +220,23 @@ audio{width:100%;margin-top:10px}
     <li><b>각 신 시간 체크:</b> 총 길이 → 신 개수 → 각 신 길이.</li>
     <li>메시지 카드는 타이밍이 특히 중요 — 너무 짧으면 정보가 빨리 지나가므로 정보량과 신 길이를 정확히 맞춰야 한다.</li>
   </ul>
-</section>
+</article><aside class="exhibits" aria-label="제작 예시"><figure><video controls preload="none" poster="assets/atelier/s02.webp" src="assets/atelier/s02.mp4" aria-label="S02 · 고객의 대사가 끝나는 지점 듣기"></video><figcaption>S02 · 고객의 대사가 끝나는 지점 듣기</figcaption></figure><figure><video controls preload="none" poster="assets/cards/S03-middle.png" src="assets/cards/S03_version2_Jisoo.mp4" aria-label="S03 · 다음 카드의 첫 장면 보기"></video><figcaption>S03 · 다음 카드의 첫 장면 보기</figcaption></figure></aside></section>
 
 <!-- 16. 6강 자막 -->
-<section class="slide" data-title="6강 · 자막">
+<section class="slide" data-title="6강 · 자막"><article>
   <div class="eyebrow"><b>6강</b> · 편집·조립</div>
-  <h2><span class="num">6</span>자막 — 동영상 신과 메시지 카드가 다르다</h2>
+  <h2>자막 — 동영상 신과 메시지 카드가 다르다</h2>
   <div class="grid2">
     <div class="card accent"><h3>동영상 신</h3><p>자막이 이미 확정돼 AI가 소리에 맞춰 동영상을 만든다. 타이밍은 자연히 맞는다.</p></div>
     <div class="card"><h3>메시지 카드</h3><p>소리를 나중에 따로 입힌다. ElevenLabs API 또는 로컬 TTS(Qwen/Ming) 가능하나, 로컬은 속도 문제로 비추천 — <b>ElevenLabs API 가입이 낫다</b>.</p></div>
   </div>
   <div class="note">자막 합성 자체는 로컬 FFmpeg + ASS 파일로 한다. 메시지 카드의 큰 글자는 자막이 아니라 그래픽 자체 (HyperFrames로 프레임에 직접 그림).</div>
-</section>
+</article><aside class="exhibits" aria-label="제작 예시"><figure><video controls preload="none" poster="assets/atelier/s01.webp" src="assets/atelier/s01.mp4" aria-label="S01 · 입모양과 자막의 타이밍"></video><figcaption>S01 · 입모양과 자막의 타이밍</figcaption></figure></aside></section>
 
 <!-- 17. 6강 마무리·검수 -->
-<section class="slide" data-title="6강 · 마무리·검수">
+<section class="slide" data-title="6강 · 마무리·검수"><article>
   <div class="eyebrow"><b>6강</b> · 편집·조립</div>
-  <h2><span class="num">6</span>마무리·검수 — 붙여놓고 직접 본다</h2>
+  <h2>마무리·검수 — 붙여놓고 직접 본다</h2>
   <ul>
     <li>AI로 전부 붙여놓고 직접 본다.</li>
     <li>볼 때 체크하는 건 <b>이어짐의 자연스러움</b> — 컬러감·색감·환경이 너무 틀리면 바꿔야 한다. 단, 이건 동영상 단계에서 체크해야 할 것 (사후 수정이 아니라 생성 단계에서).</li>
@@ -325,21 +244,21 @@ audio{width:100%;margin-top:10px}
     <li>마지막 마무리할 때 <b>배경음악</b>을 입혀 답답하지 않게.</li>
   </ul>
   <div class="placeholder">배경음악 에셋 — 형이 지정하면 추가 (Suno로 만든 음악 파일 등)</div>
-</section>
+</article><aside class="exhibits" aria-label="제작 예시"><figure><img src="assets/atelier/s08.webp" alt="S08 · 내부 직원 인터뷰로 전환" loading="lazy"><figcaption>S08 · 내부 직원 인터뷰로 전환</figcaption></figure><figure><img src="assets/atelier/s15.webp" alt="S15 · 같은 진행자가 다시 등장" loading="lazy"><figcaption>S15 · 같은 진행자가 다시 등장</figcaption></figure></aside></section>
 
 <!-- 18. 7강 실습 -->
-<section class="slide" data-title="7강 · 실전·실습">
+<section class="slide" data-title="7강 · 실전·실습"><article>
   <div class="eyebrow"><b>7강</b> · 실전·실습</div>
-  <h2><span class="num">7</span>실습 — 두 가지만 익히면 된다</h2>
+  <h2>실습 — 두 가지만 익히면 된다</h2>
   <div class="grid2">
     <div class="card accent"><span class="tag">실습 1</span><h3>메시지 카드 10초 + 소리</h3><p>메시지 카드 10초짜리 하나 만들고, 거기에 적합한 소리 입히기 연습.</p></div>
     <div class="card"><span class="tag">실습 2</span><h3>동영상 10초 + 붙이기</h3><p>10초짜리 동영상 하나 만들고, 동영상과 메시지 카드를 붙이기.</p></div>
   </div>
   <div class="note"><b>나머지는 다 이 반복이다.</b> 이 패턴만 익히면 된다.</div>
-</section>
+</article><aside class="exhibits" aria-label="제작 예시"><figure><video controls preload="none" poster="assets/cards/S05-middle.png" src="assets/cards/S05_version2_Jisoo.mp4" aria-label="메시지 카드 실습 참고 · S05"></video><figcaption>메시지 카드 실습 참고 · S05</figcaption></figure><figure><video controls preload="none" poster="assets/atelier/s02.webp" src="assets/atelier/s02.mp4" aria-label="동영상 실습 참고 · S02"></video><figcaption>동영상 실습 참고 · S02</figcaption></figure></aside></section>
 
 <!-- 19. 실전 예시 — 완성 콘티·영상 위치 -->
-<section class="slide" data-title="실전 예시 · 완성 콘티·영상 위치">
+<section class="slide" data-title="실전 예시 · 완성 콘티·영상 위치"><article class="wide">
   <div class="eyebrow">실전 예시 · 내가 만든 것들</div>
   <h2>완성된 콘티·영상의 위치</h2>
   <div class="card">
@@ -351,10 +270,10 @@ audio{width:100%;margin-top:10px}
   <div class="media-row">
     <figure><img src="assets/stills/storyboard-preview.png" alt="콘티 페이지 미리보기"><figcaption>콘티 페이지 미리보기</figcaption></figure>
   </div>
-</section>
+</article></section>
 
 <!-- 20. 실전 예시 — 에셋 모음 -->
-<section class="slide" data-title="실전 예시 · 에셋 모음">
+<section class="slide" data-title="실전 예시 · 에셋 모음"><article>
   <div class="eyebrow">실전 예시 · 내가 만든 것들</div>
   <h2>에셋 모아놓은 것</h2>
   <div class="kv"><label>메시지 카드</label><div>정본 6개 (S03/S05/S07/S10/S12/S14, Jisoo 버전) — 이 사이트 4강 페이지에 그대로 붙어 있다.</div></div>
@@ -362,13 +281,13 @@ audio{width:100%;margin-top:10px}
   <div class="kv"><label>자막</label><div>ASS+SRT 쌍 59개 — <code>NEW_PRESENTATION/production/assembly/subtitles/</code></div></div>
   <div class="kv"><label>소리</label><div>S03 음성 버전, Qwen3-TTS Sohee 샘플 — 이 사이트 5강 페이지에 붙어 있다. 배경음악은 형이 지정하면 추가.</div></div>
   <div class="kv"><label>위치</label><div><code>NEW_PRESENTATION/production/assembly/</code>, <code>NEW_PRESENTATION/output/native_message_cards/</code>, <code>NEW_PRESENTATION/output/kb_storyboard/</code></div></div>
-</section>
+</article><aside class="exhibits" aria-label="제작 예시"><figure><img src="assets/atelier/s13.webp" alt="S13 · 인터뷰 스틸" loading="lazy"><figcaption>S13 · 인터뷰 스틸</figcaption></figure><figure><img src="assets/cards/S14-middle.png" alt="S14 · 다음 메시지 카드" loading="lazy"><figcaption>S14 · 다음 메시지 카드</figcaption></figure></aside></section>
 
 <!-- 21. 마무리 -->
-<section class="slide" data-title="마무리">
+<section class="slide" data-title="마무리"><div class="cover">
   <div class="dark">
     <div class="eyebrow">마무리</div>
-    <h1 style="font-size:2rem">절차대로 가면<br>품질이 올라간다</h1>
+    <h1>절차대로 가면<br>품질이 올라간다</h1>
     <p class="lede">도구 역할 → 콘티 → 시안 → 생성 → 소리 → 편집·조립 → 실습. 이 순서대로, 시안을 잘 고르는 것부터가 품질의 시작이다.</p>
     <div class="chips">
       <span class="chip">교안 원문: content.md</span>
@@ -376,7 +295,7 @@ audio{width:100%;margin-top:10px}
     </div>
     <p style="margin-top:24px"><a class="btn-link" href="content.md">교안 원문 (content.md) 보기 ↗</a></p>
   </div>
-</section>
+</div><div class="hero-image"><img src="assets/atelier/light-table.webp" alt="필름과 빈 콘티 용지가 놓인 조명 편집대"></div><nav class="strip" aria-label="제작 단계 바로가기"><a href="#6"><img src="assets/atelier/s01.webp" alt=""><span>콘티 ↗</span></a><a href="#8"><img src="assets/atelier/s02.webp" alt=""><span>영상 생성 ↗</span></a><a href="#13"><img src="assets/cards/S03-middle.png" alt=""><span>메시지 카드 ↗</span></a><a href="#15"><img src="assets/atelier/s11.webp" alt=""><span>편집·조립 ↗</span></a></nav></section>
 
 </div>
 
@@ -400,6 +319,17 @@ audio{width:100%;margin-top:10px}
   var counter = document.getElementById('counter');
   var prevBtn = document.getElementById('prevBtn');
   var nextBtn = document.getElementById('nextBtn');
+  const themes = Array.from(document.querySelectorAll('[data-mode]'));
+  function setTheme(mode) {
+    const choice = themes.find(button => button.dataset.mode === mode) || themes[0];
+    document.documentElement.dataset.theme = choice.dataset.mode;
+    themes.forEach(button => button.setAttribute('aria-pressed', String(button === choice)));
+    const url = new URL(location.href);
+    url.searchParams.set('theme', choice.dataset.mode);
+    history.replaceState(null, '', url);
+  }
+  themes.forEach(button => button.addEventListener('click', () => setTheme(button.dataset.mode)));
+  setTheme(new URLSearchParams(location.search).get('theme'));
   var current = 0;
   var total = slides.length;
 
@@ -418,14 +348,16 @@ audio{width:100%;margin-top:10px}
     if (i >= total) i = total - 1;
     slides[current].classList.remove('active');
     dots[current].classList.remove('on');
+    dots[current].setAttribute('aria-selected','false');
     pauseMedia(slides[current]);
     current = i;
     slides[current].classList.add('active');
     dots[current].classList.add('on');
+    dots[current].setAttribute('aria-selected','true');
     counter.textContent = (current + 1) + ' / ' + total;
     prevBtn.disabled = current === 0;
     nextBtn.disabled = current === total - 1;
-    window.scrollTo({top: 0, behavior: 'smooth'});
+    window.scrollTo({top: 0, behavior: 'instant'});
   }
   function pauseMedia(slide){
     slide.querySelectorAll('video, audio').forEach(function(m){ m.pause(); });
@@ -433,6 +365,8 @@ audio{width:100%;margin-top:10px}
   prevBtn.addEventListener('click', function(){ show(current - 1); });
   nextBtn.addEventListener('click', function(){ show(current + 1); });
   document.addEventListener('keydown', function(e){
+    if (e.altKey || e.ctrlKey || e.metaKey || e.target.closest('video,audio,input,select,textarea') ||
+        (e.key === ' ' && e.target.closest('button,a'))) return;
     if (e.key === 'ArrowRight' || e.key === 'PageDown' || e.key === ' ') { e.preventDefault(); show(current + 1); }
     if (e.key === 'ArrowLeft' || e.key === 'PageUp') { e.preventDefault(); show(current - 1); }
     if (e.key === 'Home') { show(0); }
@@ -449,7 +383,7 @@ audio{width:100%;margin-top:10px}
     if (!isNaN(n) && n >= 1 && n <= total && n - 1 !== current) show(n - 1);
   });
   var origShow = show;
-  show = function(i){ origShow(i); try { history.replaceState(null, '', '#' + (current + 1)); } catch (e) {} };
+  show = function(i){ origShow(i); try { history.replaceState(null, '', location.pathname + location.search + '#' + (current + 1)); } catch (e) {} };
   var start = parseInt((location.hash || '').replace('#', ''), 10);
   show(isNaN(start) ? 0 : start - 1);
 })();
