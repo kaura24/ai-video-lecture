@@ -60,7 +60,7 @@
           <h3><label class="crew-check"><input type="checkbox" aria-label="영상 생성 계정 준비 완료"> 영상 생성 계정</label></h3>
           <dl class="account-combinations">
             <div><dt>유료 구독이 없을 때</dt><dd>GPT에 콘티와 장면 지시를 맡깁니다. 무료 Google 계정으로 <b>Google Flow 무료 모드</b>에서 시작 그림과 영상을 만듭니다.</dd></div>
-            <div><dt>Google AI Plus 또는 Pro 이상이 있을 때</dt><dd>구독한 Google 계정으로 로그인해 <b>Google Flow 유료 모드</b>에서 그림과 영상을 만듭니다.</dd></div>
+            <div><dt>Google 유료 구독이 있을 때</dt><dd>Google AI Pro 이상 또는 Flow가 포함된 Google AI Plus 계정으로 로그인해 <b>Google Flow 유료 모드</b>에서 그림과 영상을 만듭니다.</dd></div>
           </dl>
           <p class="crew-aside">GPT 유료 실습에는 <b>ChatGPT Plus 이상</b>을 사용합니다. GPT만 구독했다면 Flow는 무료 조합을 쓰세요. <a href="#6">1강에서 두 경로 비교</a></p>
         </div>
@@ -101,7 +101,7 @@
       <article class="sheet plan-sheet">
         <div class="eyebrow">1강 · 기획</div>
         <h2>만들기 전에 정할 세 가지</h2>
-        <p class="intro">예시를 재생해 내 이야기에 맞는 형태를 고르세요. 도구를 비교한 뒤 첫 장면부터 순서를 정합니다.</p>
+        <p class="intro">예시를 보고 내 영상의 형태, 도구, 신 순서를 정해 보세요.</p>
         <div class="plan-steps" role="tablist" aria-label="기획 순서">
           <button type="button" role="tab" id="plan-tab-format" aria-selected="true" aria-controls="plan-format"><span>1</span> 형태 고르기</button>
           <button type="button" role="tab" id="plan-tab-tools" aria-selected="false" aria-controls="plan-tools" tabindex="-1"><span>2</span> 도구 고르기</button>
@@ -109,92 +109,92 @@
         </div>
         <div class="plan-panel" role="tabpanel" id="plan-format" aria-labelledby="plan-tab-format">
           <div class="plan-bench">
-            <div class="plan-picker">
-              <fieldset class="plan-options">
-                <legend>완성 형태</legend>
-                <label class="plan-option">
-                  <input type="radio" name="plan-format" value="mock" checked>
-                  <span><b>페이크 다큐</b><small>관찰과 인터뷰로 허구를 실감 나게 담기</small></span>
-                </label>
-                <label class="plan-option">
-                  <input type="radio" name="plan-format" value="ad">
-                  <span><b>광고</b><small>한 제품의 매력을 짧게 남기기</small></span>
-                </label>
-                <label class="plan-option">
-                  <input type="radio" name="plan-format" value="message">
-                  <span><b>메시지 데모</b><small>요청과 답을 대화 화면으로 보여 주기</small></span>
-                </label>
-                <label class="plan-option">
-                  <input type="radio" name="plan-format" value="presentation">
-                  <span><b>프레젠테이션</b><small>발표자의 주장을 한 장씩 펼치기</small></span>
-                </label>
-                <label class="plan-option">
-                  <input type="radio" name="plan-format" value="motion">
-                  <span><b>모션 그래픽</b><small>글자와 도형의 움직임으로 변화 보여 주기</small></span>
-                </label>
-              </fieldset>
-            </div>
+            <fieldset class="plan-options">
+              <legend>완성 형태</legend>
+              <label class="plan-option">
+                <input type="radio" name="plan-format" value="mock" checked>
+                <span><b>페이크 다큐</b><small>지어낸 장면을 현장 기록처럼 보여 주기</small></span>
+              </label>
+              <label class="plan-option">
+                <input type="radio" name="plan-format" value="ad">
+                <span><b>광고</b><small>한 제품의 매력을 짧게 남기기</small></span>
+              </label>
+              <label class="plan-option">
+                <input type="radio" name="plan-format" value="message">
+                <span><b>메시지 데모</b><small>요청과 답을 대화 화면으로 보여 주기</small></span>
+              </label>
+              <label class="plan-option">
+                <input type="radio" name="plan-format" value="presentation">
+                <span><b>프레젠테이션</b><small>발표자의 주장을 한 장씩 펼치기</small></span>
+              </label>
+              <label class="plan-option">
+                <input type="radio" name="plan-format" value="motion">
+                <span><b>모션 그래픽</b><small>글자와 도형으로 리듬 만들기</small></span>
+              </label>
+            </fieldset>
             <div class="plan-viewer">
               <figure data-plan-film="mock">
-                <div class="plan-placeholder">한국어 예시 영상 준비 중</div>
+                <video controls playsinline preload="none" width="1280" height="720" poster="assets/planning/fake-doc-kb-card-ko.webp" src="assets/planning/fake-doc-kb-card-ko.mp4" aria-label="페이크 다큐 · 법인카드를 신청하는 날"></video>
                 <figcaption><strong>페이크 다큐 · 법인카드를 신청하는 날</strong><p>가상의 담당자가 KB국민 법인카드를 신청하는 과정을 인터뷰로 재구성합니다.</p></figcaption>
               </figure>
               <figure data-plan-film="ad" hidden>
-                <div class="plan-placeholder">한국어 예시 영상 준비 중</div>
+                <video controls playsinline preload="none" width="1280" height="720" poster="assets/planning/ad-kb-card-ko.webp" src="assets/planning/ad-kb-card-ko.mp4" aria-label="광고 · 우리 회사의 첫 법인카드"></video>
                 <figcaption><strong>광고 · 우리 회사의 첫 법인카드</strong><p>담당자가 KB국민 법인카드를 꺼내 결제하는 순간을 짧은 광고로 구성합니다.</p></figcaption>
               </figure>
               <figure data-plan-film="message" hidden>
-                <video controls playsinline preload="none" width="1120" height="630" poster="assets/planning/message-demo.webp" src="assets/planning/message-demo.mp4" aria-label="대화로 맡기는 학교 메일 정리"></video>
-                <figcaption><strong>대화로 맡기는 학교 메일 정리</strong><p>사용자가 학교 메일을 챙겨 달라고 입력하면 관련 메일이 카드로 나타납니다. 요청 다음에 결과를 붙이는 메시지 데모입니다.</p><a href="https://www.threads.com/@choi.openai/post/DdDLX7RgCG6" target="_blank" rel="noopener noreferrer">@choi.openai · Threads의 Muse 소개 영상 발췌</a></figcaption>
+                <video controls playsinline preload="none" width="1280" height="720" poster="assets/planning/moon-fox-message.webp" src="assets/planning/moon-fox-message.mp4" aria-label="메시지 데모 · 첫 컷을 보여 줘"></video>
+                <figcaption>
+                  <strong>메시지 데모 · 첫 컷을 보여 줘</strong><span>강의용 예시 대화</span>
+                  <p>먼저 제작자의 요청을 읽고, Muse의 답장 속에서 문 폭스 영상을 봅니다. 같은 숲 장면도 여기서는 어떤 결과가 돌아왔는지 보여 줍니다.</p>
+                </figcaption>
               </figure>
               <figure data-plan-film="presentation" hidden>
-                <video controls playsinline preload="none" width="1280" height="720" poster="assets/planning/lecture-slides.webp" src="assets/planning/lecture-slides.mp4" aria-label="강사의 발표 시안 · 콘티 짜기"></video>
-                <figcaption><strong>강사의 발표 시안 · 콘티 짜기</strong><p>실제 강의 슬라이드가 신의 종류, 화면과 소리, 신 ID 순으로 넘어갑니다. 한 장에 하나씩 설명할 때의 호흡을 살펴보세요.</p><span>강사 교안 「AI로 동영상 만들기」 6–8쪽</span></figcaption>
+                <video controls playsinline preload="none" width="1280" height="720" poster="assets/planning/lecture-slides.webp" src="assets/planning/lecture-slides.mp4" aria-label="프레젠테이션 · 콘티 짜기"></video>
+                <figcaption>
+                  <strong>프레젠테이션 · 콘티 짜기</strong><span>강사의 발표 시안</span>
+                  <p>강사의 원본 슬라이드가 신의 종류, 화면과 소리, 신 ID 순으로 넘어갑니다. 한 장에 한 가지씩 설명할 때의 호흡을 살펴보세요.</p>
+                </figcaption>
               </figure>
               <figure data-plan-film="motion" hidden>
-                <video controls muted playsinline preload="none" width="1920" height="1080" poster="assets/workshop/s10-frame.webp" src="assets/cards/S10_version3_Jisoo.mp4" aria-label="수치의 차이를 보여 주는 모션 카드"></video>
-                <figcaption><strong>모션 그래픽 1 · 수치의 차이를 보여 주는 모션 카드</strong><p>자동 심사율을 비교하는 문구와 그래픽이 차례로 나타납니다. 강조할 정보의 등장 순서를 정할 때 참고할 수 있는 강사의 HyperFrames 작업입니다.</p><a href="#15">강사의 정본 메시지 카드 · S10</a></figcaption>
-              </figure>
-              <figure data-plan-film="motion" hidden>
-                <video controls playsinline preload="none" width="720" height="720" poster="assets/planning/graphic-loops.webp" src="assets/planning/graphic-loops.mp4" aria-label="작은 도형들이 만드는 반복 동작"></video>
-                <figcaption><strong>모션 그래픽 2 · 작은 도형들이 만드는 반복 동작</strong><p>격자 속 점과 선이 각자 다른 속도로 움직입니다. 같은 색을 반복하면서도 크기와 속도로 각 칸의 리듬을 구분합니다.</p><a href="https://www.threads.com/@raminnasibov/post/DfoDQmbBpCn" target="_blank" rel="noopener noreferrer">Ramin Nasibov · Threads의 27 small loops 발췌</a></figcaption>
+                <video controls muted playsinline preload="none" width="1920" height="1080" poster="assets/workshop/s10-frame.webp" src="assets/cards/S10_version3_Jisoo.mp4" aria-label="모션 그래픽 1 · 두 심사율 비교하기"></video>
+                <figcaption>
+                  <strong>모션 그래픽 1 · 두 심사율 비교하기</strong><span>강사 제작 · HyperFrames</span>
+                  <p>비율을 나타내는 숫자가 먼저 나오고, 두 막대가 차오른 뒤 멈춥니다. 강사의 S10 카드에서 읽을 순서와 비교할 시간을 어떻게 주는지 보세요.</p>
+                  <div class="plan-reference">
+                    <strong>모션 그래픽 2 · 아이콘으로 주문 과정 보여 주기</strong>
+                    <video class="plan-excerpt" controls playsinline preload="none" width="640" height="360" poster="assets/planning/threads-order-motion.webp" src="assets/planning/threads-order-motion.mp4" aria-label="햄버거와 휴대폰 아이콘으로 주문을 표현한 모션 그래픽 발췌 영상"></video>
+                    <div class="plan-source"><a href="https://www.threads.com/@after_effects_tutorialss/post/DOsctdMAPQQ" target="_blank" rel="noopener noreferrer">After Effects 튜토리얼 원문</a> <button type="button">전체 게시물 보기</button></div>
+                  </div>
+                </figcaption>
               </figure>
             </div>
           </div>
         </div>
         <div class="plan-panel" role="tabpanel" id="plan-tools" aria-labelledby="plan-tab-tools" hidden>
           <div class="plan-bench">
-            <div class="plan-picker">
-              <fieldset class="plan-options">
-                <legend>도구 시연</legend>
-                <label class="plan-option">
-                  <input type="radio" name="plan-tools" value="flow" checked>
-                  <span><b>Google Flow</b><small>사진과 지시문으로 장면 만들기</small></span>
-                </label>
-                <label class="plan-option">
-                  <input type="radio" name="plan-tools" value="hyperframes">
-                  <span><b>HyperFrames</b><small>문구에 움직임과 타이밍 주기</small></span>
-                </label>
-                <label class="plan-option">
-                  <input type="radio" name="plan-tools" value="openscreen">
-                  <span><b>OpenScreen</b><small>화면 조작을 데모 영상으로 편집하기</small></span>
-                </label>
-                <label class="plan-option">
-                  <input type="radio" name="plan-tools" value="recordly">
-                  <span><b>Recordly</b><small>화면 녹화의 배경과 확대 방식 비교하기</small></span>
-                </label>
-                <label class="plan-option">
-                  <input type="radio" name="plan-tools" value="opencut">
-                  <span><b>OpenCut</b><small>브라우저 편집기 살펴보기</small></span>
-                </label>
-              </fieldset>
-              <label class="plan-variants" data-plan-variants="recordly" hidden><span>Recordly 시연</span>
-                <select>
-                  <option value="recordly">편집 화면</option>
-                  <option value="recordly-intro">소개 페이지의 데모</option>
-                </select>
+            <fieldset class="plan-options">
+              <legend>도구 시연</legend>
+              <label class="plan-option">
+                <input type="radio" name="plan-tools" value="flow" checked>
+                <span><b>Google Flow</b><small>사진과 지시문으로 장면 만들기</small></span>
               </label>
-            </div>
+              <label class="plan-option">
+                <input type="radio" name="plan-tools" value="hyperframes">
+                <span><b>HyperFrames</b><small>문구에 움직임과 타이밍 주기</small></span>
+              </label>
+              <label class="plan-option">
+                <input type="radio" name="plan-tools" value="openscreen">
+                <span><b>OpenScreen</b><small>화면 조작을 데모 영상으로 편집하기</small></span>
+              </label>
+              <label class="plan-option">
+                <input type="radio" name="plan-tools" value="recordly">
+                <span><b>Recordly</b><small>두 시연으로 자동 줌과 커서 움직임 비교하기</small></span>
+              </label>
+              <label class="plan-option">
+                <input type="radio" name="plan-tools" value="opencut">
+                <span><b>OpenCut</b><small>브라우저 영상 편집기 소개 보기</small></span>
+              </label>
+            </fieldset>
             <div class="plan-viewer">
               <figure data-plan-film="flow">
                 <video controls playsinline preload="none" width="1120" height="630" poster="assets/planning/flow-frames.webp" src="assets/planning/flow-frames.mp4" aria-label="Google Flow · 첫 프레임에서 영상으로"></video>
@@ -208,17 +208,19 @@
                 <video controls playsinline preload="none" width="1120" height="630" poster="assets/planning/openscreen-demo.webp" src="assets/planning/openscreen-demo.mp4" aria-label="OpenScreen · 화면 녹화를 데모 영상으로"></video>
                 <figcaption><strong>OpenScreen · 화면 녹화를 데모 영상으로</strong><p>업무 보드의 클릭 위치를 따라 화면이 확대되고 배경과 프레임이 붙습니다. 실제 조작을 보여 줘야 하는 장면에 어울립니다.</p><a href="https://getopenscreen.com/" target="_blank" rel="noopener noreferrer">OpenScreen · 화면 녹화 공식 시연</a></figcaption>
               </figure>
-              <figure data-plan-film="recordly" hidden>
-                <video controls playsinline preload="none" width="720" height="750" poster="assets/planning/demo-screenstudio-alt-1.webp" src="assets/planning/demo-screenstudio-alt-1.mp4" aria-label="Recordly · 녹화 화면 꾸미기"></video>
-                <figcaption><strong>Recordly · 녹화 화면 꾸미기</strong><p>편집기 안에서 배경과 여백이 바뀌어도 시연하는 앱은 중앙에 남습니다. 포인터 주위의 확대가 조작을 따라가기 쉽게 하는지 보세요.</p><a href="https://www.threads.com/@alternativetonet/post/Db86oZKija8" target="_blank" rel="noopener noreferrer">@alternativetonet · Threads 시연</a></figcaption>
-              </figure>
-              <figure data-plan-film="recordly-intro" hidden>
-                <video controls playsinline preload="none" width="360" height="392" poster="assets/planning/demo-screenstudio-alt-2.webp" src="assets/planning/demo-screenstudio-alt-2.mp4" aria-label="Recordly · 소개 화면에 넣은 데모"></video>
-                <figcaption><strong>Recordly · 소개 화면에 넣은 데모</strong><p>제품 소개문 아래 작은 영상에서 같은 편집 화면이 움직입니다. 작은 크기에서도 클릭 위치를 따라갈 수 있는지 비교해 보세요.</p><a href="https://www.threads.com/@githubprojects/post/DXzrKAXFdCb" target="_blank" rel="noopener noreferrer">@githubprojects · Threads 시연</a></figcaption>
-              </figure>
-              <figure data-plan-film="opencut" hidden>
-                <video controls playsinline preload="none" width="296" height="640" poster="assets/planning/demo-opencut-1.webp" src="assets/planning/demo-opencut-1.mp4" aria-label="OpenCut · 세로 화면으로 보는 도구 소개"></video>
-                <figcaption><strong>OpenCut · 세로 화면으로 보는 도구 소개</strong><p>휴대폰 화면을 스크롤하며 편집기의 소개와 기능 목록을 보여 주는 쇼케이스입니다. 실제 편집 동작을 보여 주는 시연과 어떤 정보가 다른지 비교해 보세요.</p><a href="https://www.threads.com/@clubdodesign/post/DYYpVgJAKmH" target="_blank" rel="noopener noreferrer">@clubdodesign · Threads 소개 영상 발췌</a></figcaption>
+              <div class="plan-pair" data-plan-film="recordly" hidden>
+                <figure>
+                  <video controls playsinline preload="none" width="720" height="750" poster="assets/planning/demo-screenstudio-alt-1.webp" src="assets/planning/demo-screenstudio-alt-1.mp4" aria-label="Recordly 데모 1 · 편집기에서 자동 줌과 커서 따라가기"></video>
+                  <figcaption><strong>데모 1 · 커서를 따라가는 줌</strong><p>Recordly 편집기에서 클릭 위치가 커질 때 포인터의 움직임을 보세요.</p><a href="https://www.threads.com/@alternativetonet/post/Db86oZKija8" target="_blank" rel="noopener noreferrer">AlternativeTo · Threads</a></figcaption>
+                </figure>
+                <figure>
+                  <video controls playsinline preload="none" width="360" height="392" poster="assets/planning/demo-screenstudio-alt-2.webp" src="assets/planning/demo-screenstudio-alt-2.mp4" aria-label="Recordly 데모 2 · 소개 문서 안에서 재생되는 화면 녹화"></video>
+                  <figcaption><strong>데모 2 · 문서 속 화면 녹화</strong><p>Recordly 소개 문서에 넣은 녹화본입니다. 작은 화면에서도 조작 순서를 알아볼 수 있는지 비교하세요.</p><a href="https://www.threads.com/@githubprojects/post/DXzrKAXFdCb" target="_blank" rel="noopener noreferrer">GitHub Projects · Threads</a></figcaption>
+                </figure>
+              </div>
+              <figure class="plan-portrait" data-plan-film="opencut" hidden>
+                <video controls playsinline preload="none" width="296" height="640" poster="assets/planning/demo-opencut-1.webp" src="assets/planning/demo-opencut-1.mp4" aria-label="OpenCut 데모 · 세로 화면으로 보는 프로젝트 소개"></video>
+                <figcaption><strong>데모 · OpenCut 소개</strong><p>소개 문서를 스크롤하며 OpenCut의 기능을 훑는 세로 영상입니다. 화면을 직접 녹화할지, 녹화한 컷을 편집할지 구분해 도구를 고르세요.</p><a href="https://www.threads.com/@clubdodesign/post/DYYpVgJAKmH" target="_blank" rel="noopener noreferrer">Clube do Design · Threads</a></figcaption>
               </figure>
             </div>
           </div>
@@ -285,12 +287,12 @@
         <p class="crew-channel-intro">감독이 장면을 설계하고, 시작 그림과 영상은 모두 Google Flow에서 만듭니다.</p>
         <ul class="crew-fork" role="list" aria-label="Google 구독에 따른 두 가지 제작 경로">
           <li>
-            <div><span class="crew-path-label">Google 유료 구독 없음</span><strong>GPT가 감독</strong><span class="crew-path-detail">무료 GPT로 콘티와 지시문 작성</span></div>
+            <div><span class="crew-path-label">Google 유료 구독 없음</span><strong>GPT가 감독</strong><span class="crew-path-detail">무료 GPT로도 콘티와 지시문 작성</span></div>
             <span class="crew-route-arrow" aria-hidden="true"></span>
             <div><strong>Google Flow 무료</strong><span class="crew-path-detail">무료 Google 계정의 크레딧 사용</span></div>
           </li>
           <li>
-            <div><span class="crew-path-label">Google AI Plus 또는 Pro 이상</span><strong>Gemini 또는 GPT가 감독</strong><span class="crew-path-detail">Antigravity 또는 Codex로 장면 지시</span></div>
+            <div><span class="crew-path-label">Google AI Pro 이상 또는 Flow가 포함된 Plus</span><strong>Gemini 또는 GPT가 감독</strong><span class="crew-path-detail">Antigravity 또는 Codex로 장면 지시</span></div>
             <span class="crew-route-arrow" aria-hidden="true"></span>
             <div><strong>Google Flow 유료</strong><span class="crew-path-detail">구독한 Google 계정의 크레딧 사용</span></div>
           </li>
