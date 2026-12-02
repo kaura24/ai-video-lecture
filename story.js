@@ -100,7 +100,7 @@
     const excerpt = reference.querySelector('.plan-excerpt');
     const switchPlayer = reference.querySelector('button');
     const frame = document.createElement('iframe');
-    frame.title = reference.querySelector('summary').textContent;
+    frame.title = reference.querySelector('summary')?.textContent || reference.querySelector('strong')?.textContent || '참고 자료';
     frame.allowFullscreen = true;
 
     function useExcerpt() {
