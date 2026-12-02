@@ -16,4 +16,3 @@
 ## 관련 자료
 
 - [공식 사이트](https://git-scm.com/)
-- [공식 Git 미러](https://github.com/git/git)

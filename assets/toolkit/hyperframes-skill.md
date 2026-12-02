@@ -17,4 +17,3 @@ HyperFrames 스킬로 도서관에서 읽은 책을 어디에 놓는지 알려 �
 ## 관련 자료
 
 - [스킬 안내](https://hyperframes.heygen.com/quickstart)
-- [스킬 원본 Git](https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes/SKILL.md)

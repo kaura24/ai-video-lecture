@@ -12,8 +12,3 @@ PPHTML-BD를 써서 L02.html을 16:9 PowerPoint 한 장에 넣어 줘. 슬라이
 ## 결과 확인
 
 파일을 열어 편집 화면의 미리보기를 확인한 뒤 슬라이드 쇼를 시작한다. 실제 쇼에서 책 그림이 움직이고 마지막 문장이 남는지 본다.
-
-## 관련 자료
-
-- [스킬 안내](https://github.com/Krocean/PPHTML-BD/blob/main/SKILL.md)
-- [스킬 원본 Git](https://github.com/Krocean/PPHTML-BD)

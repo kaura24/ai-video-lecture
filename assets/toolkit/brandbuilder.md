@@ -17,4 +17,3 @@
 ## 관련 자료
 
 - [제작자 목록](https://brandbuilder-skill50.netlify.app/#all)
-- [강의 예시 Git](https://github.com/kaura24/ai-video-lecture/blob/main/assets/toolkit/brandbuilder.md)

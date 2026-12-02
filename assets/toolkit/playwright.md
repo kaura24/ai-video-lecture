@@ -16,4 +16,3 @@ Playwright로 [카드 주소]를 1280×720과 390×844 두 브라우저 화면�
 ## 관련 자료
 
 - [공식 문서](https://playwright.dev/)
-- [원본 Git](https://github.com/microsoft/playwright)

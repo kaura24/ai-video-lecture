@@ -16,4 +16,3 @@ generate_custom_voice의 화자는 Sohee, 언어는 Korean으로 지정해. 생�
 ## 관련 자료
 
 - [공식 모델 카드](https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice)
-- [추론 코드 Git](https://github.com/QwenLM/Qwen3-TTS)

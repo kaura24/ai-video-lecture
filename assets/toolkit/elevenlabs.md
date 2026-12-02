@@ -23,5 +23,3 @@ ElevenLabs의 Text to Speech에서 한국어를 지원하는 모델과 사용 �
 ## 관련 자료
 
 - [공식 TTS 문서](https://elevenlabs.io/docs/overview/capabilities/text-to-speech)
-- [공식 Python SDK Git](https://github.com/elevenlabs/elevenlabs-python)
-- [강의 예시 Git](https://github.com/kaura24/ai-video-lecture/blob/main/assets/toolkit/elevenlabs.md)

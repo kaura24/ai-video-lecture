@@ -17,4 +17,3 @@
 ## 관련 자료
 
 - [공식 서비스](https://gemini.google.com/)
-- [강의 예시 Git](https://github.com/kaura24/ai-video-lecture/blob/main/assets/toolkit/gemini.md)

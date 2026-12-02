@@ -17,4 +17,3 @@ Antigravity에서 새 실습 폴더를 열고, 콘티 표와 쓸 수 있는 스�
 ## 관련 자료
 
 - [공식 스킬 안내](https://antigravity.google/docs/skills)
-- [강의 예시 Git](https://github.com/kaura24/ai-video-lecture/blob/main/assets/toolkit/antigravity.md)

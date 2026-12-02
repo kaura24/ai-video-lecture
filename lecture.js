@@ -99,7 +99,8 @@
   const checks = [...document.querySelectorAll('[data-review]')];
   function updateReview() {
     const count = checks.filter(box => box.checked).length;
-    document.getElementById('review-count').textContent = count + ' / ' + checks.length + ' 확인';
+    const status = count === checks.length ? ' · 최종 시사 완료' : ' 확인';
+    document.getElementById('review-count').textContent = count + ' / ' + checks.length + status;
   }
   checks.forEach(box => box.addEventListener('change', updateReview));
   updateReview();

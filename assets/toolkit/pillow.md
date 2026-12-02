@@ -16,4 +16,3 @@ Pillow로 세 파일을 A, B, C 순서로 배치한 비교표를 만들어 줘. 
 ## 관련 자료
 
 - [공식 문서](https://pillow.readthedocs.io/en/stable/)
-- [원본 Git](https://github.com/python-pillow/Pillow)

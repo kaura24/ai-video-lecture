@@ -16,4 +16,3 @@ PPTX에서 책만 따로 선택할 수 있는지 확인한다. PNG 한 장만 �
 ## 관련 자료
 
 - [공식 안내](https://www.microsoft.com/ko-kr/microsoft-365/powerpoint)
-- [강의 예시 Git](https://github.com/kaura24/ai-video-lecture/blob/main/assets/toolkit/powerpoint.md)

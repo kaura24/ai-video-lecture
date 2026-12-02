@@ -16,5 +16,4 @@ GSAP 타임라인으로 책 그림을 왼쪽에서 오른쪽 선반으로 움직
 ## 관련 자료
 
 - [공식 문서](https://gsap.com/docs/v3/)
-- [라이브러리 Git](https://github.com/greensock/GSAP)
 - [GSAP 표준 라이선스](https://gsap.com/licensing/)

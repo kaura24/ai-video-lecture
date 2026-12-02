@@ -16,5 +16,3 @@ Veo를 제공하는 제작 화면에서 소리 생성을 지원하는 모델과 
 ## 관련 자료
 
 - [모델 소개](https://deepmind.google/models/veo/)
-- [공식 API용 SDK Git](https://github.com/googleapis/python-genai)
-- [강의 예시 Git](https://github.com/kaura24/ai-video-lecture/blob/main/assets/toolkit/veo.md)

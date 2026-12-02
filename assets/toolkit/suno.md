@@ -15,4 +15,3 @@ Suno의 만들기 화면에서 연주곡(Instrumental)을 선택한다. 이 지�
 ## 관련 자료
 
 - [공식 서비스](https://suno.com/)
-- [강의 예시 Git](https://github.com/kaura24/ai-video-lecture/blob/main/assets/toolkit/suno.md)

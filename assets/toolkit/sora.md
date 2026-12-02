@@ -16,4 +16,3 @@ OpenAI는 Sora 웹·앱을 2026년 4월 26일, API를 9월 24일에 종료했다
 ## 관련 자료
 
 - [공식 종료 안내](https://help.openai.com/en/articles/20001152-what-to-know-about-the-sora-discontinuation)
-- [강의 예시 Git](https://github.com/kaura24/ai-video-lecture/blob/main/assets/toolkit/sora.md)

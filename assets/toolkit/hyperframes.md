@@ -17,4 +17,3 @@ HyperFrames 프로젝트와 그 프로젝트가 쓰는 로컬 글꼴·이미지�
 ## 관련 자료
 
 - [제작 문서](https://hyperframes.heygen.com/)
-- [프레임워크 Git](https://github.com/heygen-com/hyperframes)

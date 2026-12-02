@@ -16,4 +16,3 @@ Python 3가 있는 컴퓨터에서 실습한다. 재생 중 세 번 나는 표�
 ## 관련 자료
 
 - [공식 사이트](https://www.python.org/)
-- [CPython Git](https://github.com/python/cpython)

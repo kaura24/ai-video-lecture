@@ -16,4 +16,3 @@ Threads에서 직접 고른 공개 게시물 하나를 준비한다. 링크와 �
 ## 관련 자료
 
 - [Meta 공식 안내](https://about.fb.com/news/2025/04/new-features-threads-web-experience/)
-- [강의 예시 Git](https://github.com/kaura24/ai-video-lecture/blob/main/assets/toolkit/threads.md)

@@ -16,4 +16,3 @@ edit-list.csv의 순서대로 파일을 찾아서 검수표를 만들어 줘. �
 ## 관련 자료
 
 - [CLI 안내](https://developers.openai.com/codex/cli/)
-- [CLI 원본 Git](https://github.com/openai/codex)

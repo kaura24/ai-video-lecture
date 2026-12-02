@@ -13,8 +13,3 @@ L01의 마지막 음절이 끝난 뒤 L02로 넘어가고, 카드 시작 0.3초 
 ## 결과 확인
 
 경계 1초 전부터 이어 들어 본다. 진행자의 마지막 음절과 카드 내레이션의 첫 음절이 각각 들리는지 확인한다.
-
-## 관련 자료
-
-- [스킬 안내](https://github.com/kajisho5/ffmpeg-skill/blob/main/skills/ffmpeg-skill/SKILL.md)
-- [스킬 원본 Git](https://github.com/kajisho5/ffmpeg-skill)

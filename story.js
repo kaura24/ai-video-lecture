@@ -50,3 +50,54 @@
     });
   });
 })();
+
+(() => {
+  const plan = document.querySelector('.planning-page');
+  const tabs = [...plan.querySelectorAll('[role="tab"]')];
+  const panels = [...plan.querySelectorAll('[role="tabpanel"]')];
+
+  function showFilms() {
+    for (const panel of panels) {
+      const category = panel.querySelector('input:checked')?.value;
+      if (!category) continue;
+      let selectedFilm = category;
+      for (const variants of panel.querySelectorAll('[data-plan-variants]')) {
+        variants.hidden = variants.dataset.planVariants !== category;
+        if (!variants.hidden) selectedFilm = variants.querySelector('select').value;
+      }
+      for (const film of panel.querySelectorAll('[data-plan-film]')) {
+        film.hidden = film.dataset.planFilm !== selectedFilm;
+        if (panel.hidden || film.hidden) film.querySelector('video').pause();
+      }
+    }
+  }
+
+  function selectTab(tab) {
+    for (const button of tabs) {
+      const selected = button === tab;
+      button.setAttribute('aria-selected', String(selected));
+      button.tabIndex = selected ? 0 : -1;
+      document.getElementById(button.getAttribute('aria-controls')).hidden = !selected;
+    }
+    showFilms();
+  }
+
+  for (const [index, tab] of tabs.entries()) {
+    tab.addEventListener('click', () => selectTab(tab));
+    tab.addEventListener('keydown', event => {
+      let target;
+      switch (event.key) {
+        case 'ArrowLeft': target = tabs[(index + tabs.length - 1) % tabs.length]; break;
+        case 'ArrowRight': target = tabs[(index + 1) % tabs.length]; break;
+        case 'Home': target = tabs[0]; break;
+        case 'End': target = tabs[tabs.length - 1]; break;
+        default: return;
+      }
+      event.preventDefault();
+      selectTab(target);
+      target.focus();
+    });
+  }
+  plan.addEventListener('change', showFilms);
+  showFilms();
+})();

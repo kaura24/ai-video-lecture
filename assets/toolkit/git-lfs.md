@@ -16,4 +16,3 @@ Git LFS를 쓰는 실습 저장소를 복제한 뒤 진행한다. `assets/L01.mp
 ## 관련 자료
 
 - [공식 문서](https://git-lfs.com/)
-- [원본 Git](https://github.com/git-lfs/git-lfs)

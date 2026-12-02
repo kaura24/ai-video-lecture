@@ -15,4 +15,3 @@
 ## 관련 자료
 
 - [공식 서비스](https://kling.ai/)
-- [강의 예시 Git](https://github.com/kaura24/ai-video-lecture/blob/main/assets/toolkit/kling.md)

@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="콘티에서 영상 조립까지, 실제 제작본과 10초 실습으로 따라가는 AI 동영상 제작 강의.">
+  <meta name="description" content="기획에서 영상 조립까지, 실제 제작본과 10초 실습으로 따라가는 AI 동영상 제작 강의.">
   <title>AI로 동영상 만들기 — 실전 강의 교안</title>
   <link rel="icon" href="assets/atelier/mark.svg" type="image/svg+xml">
   <link rel="stylesheet" href="lecture.css">
@@ -38,9 +38,9 @@
         </figure>
       </div>
       <nav class="cover-stages" aria-label="제작 단계 바로가기">
-        <a href="#4"><span>준비</span><b>도구와 콘티</b></a>
-        <a href="#9"><span>제작</span><b>영상·카드·소리</b></a>
-        <a href="#16"><span>완성</span><b>편집과 실습</b></a>
+        <a href="#4"><span>준비</span><b>기획과 콘티</b></a>
+        <a href="#10"><span>제작</span><b>영상·카드·소리</b></a>
+        <a href="#17"><span>완성</span><b>편집과 실습</b></a>
       </nav>
     </section>
 
@@ -48,7 +48,7 @@
   <article class="sheet crew-sheet">
     <div class="eyebrow">수업 전 · 실습 준비</div>
     <h2>사전 준비물</h2>
-    <p class="crew-intro">노트북 사양과 두 계정을 확인하세요. 준비한 항목은 눌러서 체크할 수 있습니다.</p>
+    <p class="crew-intro">노트북을 준비하고, 내 Google 계정에 맞는 실습 조합을 확인하세요.</p>
     <div class="crew-kit">
       <div class="crew-hardware">
         <h3><label class="crew-check"><input type="checkbox" aria-label="작업용 노트북 준비 완료"> 작업용 노트북</label></h3>
@@ -62,8 +62,11 @@
       <div class="crew-accounts">
         <div class="crew-account">
           <h3><label class="crew-check"><input type="checkbox" aria-label="영상 생성 계정 준비 완료"> 영상 생성 계정</label></h3>
-          <p>Google Flow 실습에는 <b>Google AI Pro 이상</b> 또는 <b>Google AI Plus</b> 계정을 준비하세요. 교안에 나오는 ‘Gemini Pro’와 ‘Google Plus’에 해당합니다. <a href="https://one.google.com/intl/ko_kr/about/google-ai-plans/" target="_blank" rel="noopener">Google 요금제</a></p>
-          <p class="crew-aside">원 교안에서 GPT Plus 이상 계정으로 쓰던 Sora는 종료됐습니다. <a href="#5">1강 제작 경로 보기</a></p>
+          <dl class="account-combinations">
+            <div><dt>유료 구독이 없을 때</dt><dd>GPT에 콘티와 장면 지시를 맡깁니다. 무료 Google 계정으로 <b>Google Flow 무료 모드</b>에서 시작 그림과 영상을 만듭니다.</dd></div>
+            <div><dt>Google AI Plus 또는 Pro 이상이 있을 때</dt><dd>구독한 Google 계정으로 로그인해 <b>Google Flow 유료 모드</b>에서 그림과 영상을 만듭니다.</dd></div>
+          </dl>
+          <p class="crew-aside">GPT 유료 실습에는 <b>ChatGPT Plus 이상</b>을 사용합니다. GPT만 구독했다면 Flow는 무료 조합을 쓰세요. <a href="#6">1강에서 두 경로 비교</a></p>
         </div>
         <div class="crew-account">
           <h3><label class="crew-check"><input type="checkbox" aria-label="Muse 계정 준비 완료"> Muse 계정</label></h3>
@@ -81,34 +84,206 @@
         <p class="intro">강의 제목을 누르면 해당 수업으로 이동합니다.</p>
         <nav class="contents-map" aria-label="강별 주제">
           <div><h3>준비</h3>
-            <a href="#4"><span>1강</span><div><b>필요한 도구 정의</b><small>영상과 소리를 누가 만드는가</small></div></a>
-            <a href="#7"><span>2강</span><div><b>콘티 짜기</b><small>신 종류를 정하고 ID와 버전 붙이기</small></div></a>
+            <a href="#4"><span>1강</span><div><b>기획과 도구 선택</b><small>영상의 형태와 흐름, 제작진 정하기</small></div></a>
+            <a href="#8"><span>2강</span><div><b>콘티 짜기</b><small>신 종류를 정하고 ID와 버전 붙이기</small></div></a>
           </div>
           <div><h3>제작</h3>
-            <a href="#9"><span>3강</span><div><b>AI 영상 생성</b><small>시안에서 시작 프레임과 영상으로</small></div></a>
-            <a href="#12"><span>4강</span><div><b>메시지 카드·모션그래픽</b><small>정보에 맞는 카드 시안 고르기</small></div></a>
-            <a href="#15"><span>5강</span><div><b>소리</b><small>대사와 내레이션을 넣는 시점</small></div></a>
+            <a href="#10"><span>3강</span><div><b>AI 영상 생성</b><small>시안에서 시작 프레임과 영상으로</small></div></a>
+            <a href="#13"><span>4강</span><div><b>메시지 카드·모션그래픽</b><small>정보에 맞는 카드 시안 고르기</small></div></a>
+            <a href="#16"><span>5강</span><div><b>소리</b><small>대사와 내레이션을 넣는 시점</small></div></a>
           </div>
           <div><h3>완성</h3>
-            <a href="#16"><span>6강</span><div><b>편집·조립</b><small>신 순서와 길이, 자막, 음량 점검</small></div></a>
-            <a href="#19"><span>7강</span><div><b>실전·실습</b><small>10초짜리 카드와 영상 이어 붙이기</small></div></a>
+            <a href="#17"><span>6강</span><div><b>편집·조립</b><small>신 순서와 길이, 자막, 음량 점검</small></div></a>
+            <a href="#20"><span>7강</span><div><b>실전·실습</b><small>10초짜리 카드와 영상 이어 붙이기</small></div></a>
           </div>
         </nav>
-        <p class="related"><a href="#6">도구·스킬 자료실</a><a href="#20">실전 콘티·완성본</a><a href="#22">마지막 점검표</a></p>
+        <p class="related"><a href="#22">스킬·도구 자료실</a><a href="#21">실전 콘티와 영상</a><a href="#23">마지막 점검표</a></p>
       </article>
     </section>
 
-    <section class="slide crew-page crew-roles" data-title="1강 · 제작진 역할">
+    <section class="slide planning-page" data-title="1강 · 기획 단계">
+      <article class="sheet plan-sheet">
+        <div class="eyebrow">1강 · 기획</div>
+        <h2>만들기 전에 정할 세 가지</h2>
+        <p class="intro">예시를 재생해 내 이야기에 맞는 형태를 고르세요. 도구를 비교한 뒤 첫 장면부터 순서를 정합니다.</p>
+        <div class="plan-steps" role="tablist" aria-label="기획 순서">
+          <button type="button" role="tab" id="plan-tab-format" aria-selected="true" aria-controls="plan-format"><span>1</span> 형태 고르기</button>
+          <button type="button" role="tab" id="plan-tab-tools" aria-selected="false" aria-controls="plan-tools" tabindex="-1"><span>2</span> 도구 고르기</button>
+          <button type="button" role="tab" id="plan-tab-sequence" aria-selected="false" aria-controls="plan-sequence" tabindex="-1"><span>3</span> 신 순서 짜기</button>
+        </div>
+        <div class="plan-panel" role="tabpanel" id="plan-format" aria-labelledby="plan-tab-format">
+          <div class="plan-bench">
+            <div class="plan-picker">
+              <fieldset class="plan-options">
+                <legend>완성 형태</legend>
+                <label class="plan-option">
+                  <input type="radio" name="plan-format" value="mock" checked>
+                  <span><b>페이크 다큐</b><small>관찰과 인터뷰로 허구를 실감 나게 담기</small></span>
+                </label>
+                <label class="plan-option">
+                  <input type="radio" name="plan-format" value="ad">
+                  <span><b>광고</b><small>한 제품의 매력을 짧게 남기기</small></span>
+                </label>
+                <label class="plan-option">
+                  <input type="radio" name="plan-format" value="message">
+                  <span><b>메시지 데모</b><small>요청과 답을 대화 화면으로 보여 주기</small></span>
+                </label>
+                <label class="plan-option">
+                  <input type="radio" name="plan-format" value="presentation">
+                  <span><b>프레젠테이션</b><small>발표자의 주장을 한 장씩 펼치기</small></span>
+                </label>
+                <label class="plan-option">
+                  <input type="radio" name="plan-format" value="motion">
+                  <span><b>모션 그래픽</b><small>글자와 도형의 움직임으로 변화 보여 주기</small></span>
+                </label>
+              </fieldset>
+              <label class="plan-variants" data-plan-variants="mock"><span>페이크 다큐 예시</span>
+                <select>
+                  <option value="mock">강의 시안 · 문 폭스</option>
+                  <option value="mock-threads">Threads · 음악가들의 녹음실</option>
+                </select>
+              </label>
+              <label class="plan-variants" data-plan-variants="ad" hidden><span>광고 예시</span>
+                <select>
+                  <option value="ad">강의 시안 · 선라이즈 브루</option>
+                  <option value="ad-threads">Threads · Adobe Firefly</option>
+                </select>
+              </label>
+              <label class="plan-variants" data-plan-variants="motion" hidden><span>모션 그래픽 예시</span>
+                <select>
+                  <option value="motion">강사 시안 · HyperFrames 카드</option>
+                  <option value="motion-threads">Threads · 도형의 반복 동작</option>
+                </select>
+              </label>
+            </div>
+            <div class="plan-viewer">
+              <figure data-plan-film="mock">
+                <video controls playsinline preload="none" width="1280" height="720" poster="assets/planning/fake-doc-moon-fox.webp" src="assets/planning/fake-doc-moon-fox.mp4" aria-label="문 폭스 · 가상의 야생동물 다큐"></video>
+                <figcaption><strong>문 폭스 · 가상의 야생동물 다큐</strong><p>안개 낀 숲을 먼저 보여 준 뒤 여우가 걸어 나오는 모습을 길게 관찰합니다. 문 폭스는 이 수업을 위해 만든 가상의 동물입니다.</p><span>강의용 Google Flow 시안</span></figcaption>
+              </figure>
+              <figure data-plan-film="mock-threads" hidden>
+                <video controls playsinline preload="none" width="692" height="864" poster="assets/planning/apashe-trailer.webp" src="assets/planning/apashe-trailer.mp4" aria-label="녹음실에서 만난 음악가들">
+                  <track kind="subtitles" src="assets/planning/apashe-trailer.ko.vtt" srclang="ko" label="한국어"></video>
+                <figcaption><strong>녹음실에서 만난 음악가들</strong><p>인터뷰하던 사람이 말을 마치면 녹음 부스의 인물로 컷이 넘어갑니다. 이 전환이 연출한 상황을 현장 기록처럼 보이게 합니다.</p><a href="https://www.threads.com/@apashe/post/C51WOmTR2Qm" target="_blank" rel="noopener noreferrer">Apashe · Threads 예고편 발췌</a></figcaption>
+              </figure>
+              <figure data-plan-film="ad" hidden>
+                <video controls playsinline preload="none" width="1280" height="720" poster="assets/planning/ad-sunrise-brew.webp" src="assets/planning/ad-sunrise-brew.mp4" aria-label="선라이즈 브루 · 가상의 커피 광고"></video>
+                <figcaption><strong>선라이즈 브루 · 가상의 커피 광고</strong><p>커피가 내려오는 소리와 첫 모금의 표정 뒤에 제품을 놓습니다. 마지막 컷에서 어떤 감각이 브랜드 이름과 연결되는지 보세요.</p><span>강의용 Google Flow 시안</span></figcaption>
+              </figure>
+              <figure data-plan-film="ad-threads" hidden>
+                <video controls playsinline preload="none" width="984" height="720" poster="assets/planning/firefly-ad.webp" src="assets/planning/firefly-ad.mp4" aria-label="Adobe Firefly · 기능을 보여 주는 광고"></video>
+                <figcaption><strong>Adobe Firefly · 기능을 보여 주는 광고</strong><p>정지 일러스트에 움직임을 지시한 뒤 인물의 머리카락과 옷이 움직이는 컷을 보여 줍니다. 제품의 쓰임이 결과 화면에 드러납니다.</p><a href="https://www.threads.com/@adobefirefly/post/Db86vyAgry8" target="_blank" rel="noopener noreferrer">@adobefirefly · Threads 광고 발췌</a></figcaption>
+              </figure>
+              <figure data-plan-film="message" hidden>
+                <video controls playsinline preload="none" width="1120" height="630" poster="assets/planning/message-demo.webp" src="assets/planning/message-demo.mp4" aria-label="대화로 맡기는 학교 메일 정리"></video>
+                <figcaption><strong>대화로 맡기는 학교 메일 정리</strong><p>사용자가 학교 메일을 챙겨 달라고 입력하면 관련 메일이 카드로 나타납니다. 요청 다음에 결과를 붙이는 메시지 데모입니다.</p><a href="https://www.threads.com/@choi.openai/post/DdDLX7RgCG6" target="_blank" rel="noopener noreferrer">@choi.openai · Threads의 Muse 소개 영상 발췌</a></figcaption>
+              </figure>
+              <figure data-plan-film="presentation" hidden>
+                <video controls playsinline preload="none" width="1280" height="720" poster="assets/planning/lecture-slides.webp" src="assets/planning/lecture-slides.mp4" aria-label="강사의 발표 시안 · 콘티 짜기"></video>
+                <figcaption><strong>강사의 발표 시안 · 콘티 짜기</strong><p>실제 강의 슬라이드가 신의 종류, 화면과 소리, 신 ID 순으로 넘어갑니다. 한 장에 하나씩 설명할 때의 호흡을 살펴보세요.</p><span>강사 교안 「AI로 동영상 만들기」 6–8쪽</span></figcaption>
+              </figure>
+              <figure data-plan-film="motion" hidden>
+                <video controls muted playsinline preload="none" width="1920" height="1080" poster="assets/workshop/s10-frame.webp" src="assets/cards/S10_version3_Jisoo.mp4" aria-label="수치의 차이를 보여 주는 모션 카드"></video>
+                <figcaption><strong>수치의 차이를 보여 주는 모션 카드</strong><p>자동 심사율을 비교하는 문구와 그래픽이 차례로 나타납니다. 강조할 정보의 등장 순서를 정할 때 참고할 수 있는 강사의 HyperFrames 작업입니다.</p><a href="#15">강사의 정본 메시지 카드 · S10</a></figcaption>
+              </figure>
+              <figure data-plan-film="motion-threads" hidden>
+                <video controls playsinline preload="none" width="720" height="720" poster="assets/planning/graphic-loops.webp" src="assets/planning/graphic-loops.mp4" aria-label="작은 도형들이 만드는 반복 동작"></video>
+                <figcaption><strong>작은 도형들이 만드는 반복 동작</strong><p>격자 속 점과 선이 각자 다른 속도로 움직입니다. 같은 색을 반복하면서도 크기와 속도로 각 칸의 리듬을 구분합니다.</p><a href="https://www.threads.com/@raminnasibov/post/DfoDQmbBpCn" target="_blank" rel="noopener noreferrer">Ramin Nasibov · Threads의 27 small loops 발췌</a></figcaption>
+              </figure>
+            </div>
+          </div>
+        </div>
+        <div class="plan-panel" role="tabpanel" id="plan-tools" aria-labelledby="plan-tab-tools" hidden>
+          <div class="plan-bench">
+            <div class="plan-picker">
+              <fieldset class="plan-options">
+                <legend>도구 시연</legend>
+                <label class="plan-option">
+                  <input type="radio" name="plan-tools" value="flow" checked>
+                  <span><b>Google Flow</b><small>사진과 지시문으로 장면 만들기</small></span>
+                </label>
+                <label class="plan-option">
+                  <input type="radio" name="plan-tools" value="hyperframes">
+                  <span><b>HyperFrames</b><small>문구에 움직임과 타이밍 주기</small></span>
+                </label>
+                <label class="plan-option">
+                  <input type="radio" name="plan-tools" value="openscreen">
+                  <span><b>OpenScreen</b><small>화면 조작을 데모 영상으로 편집하기</small></span>
+                </label>
+                <label class="plan-option">
+                  <input type="radio" name="plan-tools" value="recordly">
+                  <span><b>Recordly</b><small>화면 녹화의 배경과 확대 방식 비교하기</small></span>
+                </label>
+                <label class="plan-option">
+                  <input type="radio" name="plan-tools" value="opencut">
+                  <span><b>OpenCut</b><small>브라우저 편집기 살펴보기</small></span>
+                </label>
+              </fieldset>
+              <label class="plan-variants" data-plan-variants="recordly" hidden><span>Recordly 시연</span>
+                <select>
+                  <option value="recordly">편집 화면</option>
+                  <option value="recordly-intro">소개 페이지의 데모</option>
+                </select>
+              </label>
+            </div>
+            <div class="plan-viewer">
+              <figure data-plan-film="flow">
+                <video controls playsinline preload="none" width="1120" height="630" poster="assets/planning/flow-frames.webp" src="assets/planning/flow-frames.mp4" aria-label="Google Flow · 첫 프레임에서 영상으로"></video>
+                <figcaption><strong>Google Flow · 첫 프레임에서 영상으로</strong><p>차 안에 앉은 인물 사진을 첫 프레임에 놓고 시선의 방향을 지시합니다. 생성된 영상에서 인물이 창밖으로 고개를 돌립니다.</p><a href="https://blog.google/innovation-and-ai/products/flow-video-tips/" target="_blank" rel="noopener noreferrer">Google · Frames to Video 공식 시연</a></figcaption>
+              </figure>
+              <figure data-plan-film="hyperframes" hidden>
+                <video controls playsinline preload="none" width="1120" height="630" poster="assets/planning/hyperframes-studio.webp" src="assets/planning/hyperframes-studio.mp4" aria-label="HyperFrames Studio · 화면 위에서 수정 지시"></video>
+                <figcaption><strong>HyperFrames Studio · 화면 위에서 수정 지시</strong><p>미리보기의 제목을 가리키고 바꿀 부분을 표시합니다. 글자나 배치가 중요한 메시지 카드를 만들 때 선택할 도구입니다.</p><a href="https://hyperframes.heygen.com/" target="_blank" rel="noopener noreferrer">HeyGen · HyperFrames Studio 공식 시연</a></figcaption>
+              </figure>
+              <figure data-plan-film="openscreen" hidden>
+                <video controls playsinline preload="none" width="1120" height="630" poster="assets/planning/openscreen-demo.webp" src="assets/planning/openscreen-demo.mp4" aria-label="OpenScreen · 화면 녹화를 데모 영상으로"></video>
+                <figcaption><strong>OpenScreen · 화면 녹화를 데모 영상으로</strong><p>업무 보드의 클릭 위치를 따라 화면이 확대되고 배경과 프레임이 붙습니다. 실제 조작을 보여 줘야 하는 장면에 어울립니다.</p><a href="https://getopenscreen.com/" target="_blank" rel="noopener noreferrer">OpenScreen · 화면 녹화 공식 시연</a></figcaption>
+              </figure>
+              <figure data-plan-film="recordly" hidden>
+                <video controls playsinline preload="none" width="720" height="750" poster="assets/planning/demo-screenstudio-alt-1.webp" src="assets/planning/demo-screenstudio-alt-1.mp4" aria-label="Recordly · 녹화 화면 꾸미기"></video>
+                <figcaption><strong>Recordly · 녹화 화면 꾸미기</strong><p>편집기 안에서 배경과 여백이 바뀌어도 시연하는 앱은 중앙에 남습니다. 포인터 주위의 확대가 조작을 따라가기 쉽게 하는지 보세요.</p><a href="https://www.threads.com/@alternativetonet/post/Db86oZKija8" target="_blank" rel="noopener noreferrer">@alternativetonet · Threads 시연</a></figcaption>
+              </figure>
+              <figure data-plan-film="recordly-intro" hidden>
+                <video controls playsinline preload="none" width="360" height="392" poster="assets/planning/demo-screenstudio-alt-2.webp" src="assets/planning/demo-screenstudio-alt-2.mp4" aria-label="Recordly · 소개 화면에 넣은 데모"></video>
+                <figcaption><strong>Recordly · 소개 화면에 넣은 데모</strong><p>제품 소개문 아래 작은 영상에서 같은 편집 화면이 움직입니다. 작은 크기에서도 클릭 위치를 따라갈 수 있는지 비교해 보세요.</p><a href="https://www.threads.com/@githubprojects/post/DXzrKAXFdCb" target="_blank" rel="noopener noreferrer">@githubprojects · Threads 시연</a></figcaption>
+              </figure>
+              <figure data-plan-film="opencut" hidden>
+                <video controls playsinline preload="none" width="296" height="640" poster="assets/planning/demo-opencut-1.webp" src="assets/planning/demo-opencut-1.mp4" aria-label="OpenCut · 세로 화면으로 보는 도구 소개"></video>
+                <figcaption><strong>OpenCut · 세로 화면으로 보는 도구 소개</strong><p>휴대폰 화면을 스크롤하며 편집기의 소개와 기능 목록을 보여 주는 쇼케이스입니다. 실제 편집 동작을 보여 주는 시연과 어떤 정보가 다른지 비교해 보세요.</p><a href="https://www.threads.com/@clubdodesign/post/DYYpVgJAKmH" target="_blank" rel="noopener noreferrer">@clubdodesign · Threads 소개 영상 발췌</a></figcaption>
+              </figure>
+            </div>
+          </div>
+        </div>
+        <div class="plan-panel" role="tabpanel" id="plan-sequence" aria-labelledby="plan-tab-sequence" tabindex="0" hidden>
+          <h3>신마다 관객이 알게 될 것 하나씩</h3>
+          <p class="plan-prompt">브레인스토밍할 때는 먼저 “관객이 기억할 한 문장은 무엇인가?”를 묻습니다. 장면 후보를 한 줄씩 써 보고, 앞 장면이 던진 질문에 다음 장면이 답하도록 순서를 고릅니다.</p>
+          <ol class="plan-sequence" aria-label="강사의 KB 콘티에서 고른 첫 세 신">
+            <li><img src="assets/story-lab/v71-s01.webp" width="540" height="304" loading="lazy" alt="사옥 앞에서 첫 장면을 여는 진행자"><div><small>S01 · 도입</small><b>진행자가 현장을 연다</b><p>카드 업무가 어떻게 달라졌는지 보러 왔다고 소개합니다.</p></div></li>
+            <li><img src="assets/story-lab/v71-s02.webp" width="540" height="304" loading="lazy" alt="회의실에서 경험을 들려주는 고객"><div><small>S02 · 경험</small><b>고객의 말을 듣는다</b><p>직원들이 신청하고 관리자는 승인만 하게 된 변화를 들려줍니다.</p></div></li>
+            <li><img src="assets/story-lab/v71-s03.webp" width="540" height="304" loading="lazy" alt="기업 개별카드 100장과 15분이라는 시간을 보여 주는 카드"><div><small>S03 · 근거</small><b>카드 한 장으로 답한다</b><p>‘100장을 15분 만에’라는 수치로 인터뷰의 요점을 남깁니다.</p></div></li>
+          </ol>
+          <a class="text-link" href="#8">이 흐름을 두 컷 콘티로 보기</a>
+        </div>
+      </article>
+    </section>
+
+    <section class="slide crew-page crew-roles" data-title="1강 · 제작자 Muse와 제작진">
   <article class="sheet crew-sheet">
     <div class="eyebrow"><b>1강</b> · 필요한 도구 정의</div>
-    <h2>영화 제작진으로 보는 다섯 가지 역할</h2>
+    <h2>한 편의 영상을 만드는 제작진</h2>
+    <div class="crew-producer">
+      <div><span>제작자</span><h3>Muse</h3></div>
+      <p><strong>오케스트라 지휘자처럼 제작 전체를 조율하는 두뇌입니다.</strong>
+        Muse는 가상 컴퓨터(VPS/VM)에서 일합니다. 강사가 휴대폰이나 맥으로 아이디어를 건네면 작업 환경을 마련하고 예산과 담당자를 정합니다.
+        시각 감독들을 모으고 GPT·Gemini의 기능을 써서 화면 제작, 편집, 자막, 음악까지 맡아 한 편을 완성합니다.</p>
+    </div>
     <div class="crew-org">
       <div class="crew-chief">
         <svg class="crew-art" viewBox="0 0 140 88" aria-hidden="true" focusable="false"><use href="assets/crew/director.svg#art"></use></svg>
-        <div><h3>총괄 감독</h3><p class="crew-tool">GPT · Gemini</p></div>
-        <p class="crew-chief-duty">영상의 목적을 정리하고, 콘티에 맞춰 네 담당에게 일을 나눠 줍니다.</p>
+        <div><h3>총괄 감독</h3><p class="crew-tool">Codex(GPT) 또는 Antigravity(Gemini)</p></div>
+        <p class="crew-chief-duty">Muse의 요청을 콘티에 맞는 장면별 작업 지시로 풀어냅니다.</p>
       </div>
-      <ul class="crew-departments" role="list" aria-label="총괄 감독이 작업을 나누는 네 담당">
+      <ul class="crew-departments" role="list" aria-label="Muse가 총괄 감독과 함께 수행하는 네 역할">
         <li>
           <svg class="crew-art" viewBox="0 0 140 88" aria-hidden="true" focusable="false"><use href="assets/crew/visual.svg#art"></use></svg>
           <div><h3>시각 감독</h3><p class="crew-tool">Google Flow · HyperFrames</p><p class="crew-duty">Flow로 동영상 신을, HyperFrames로 메시지 카드를 만듭니다.</p></div>
@@ -123,7 +298,7 @@
         </li>
         <li>
           <svg class="crew-art" viewBox="0 0 140 88" aria-hidden="true" focusable="false"><use href="assets/crew/sound.svg#art"></use></svg>
-          <div><h3>음향 감독</h3><p class="crew-tool">ElevenLabs · Suno</p><p class="crew-duty">내레이션을 만들고, 장면 분위기에 맞는 음악을 준비합니다.</p></div>
+          <div><h3>음악·음향 감독</h3><p class="crew-tool">ElevenLabs · Suno</p><p class="crew-duty">내레이션을 만들고, 장면 분위기에 맞는 음악을 준비합니다.</p></div>
         </li>
       </ul>
     </div>
@@ -137,20 +312,20 @@
     <div class="crew-route-board">
       <div class="crew-channel">
         <h3 class="crew-channel-title"><svg viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="assets/crew/video-path.svg#art"></use></svg>영상 생성</h3>
-        <p class="crew-channel-intro">원 교안에서는 두 경로 중 하나를 선택합니다.</p>
-        <ul class="crew-fork" role="list" aria-label="영상 생성 경로">
+        <p class="crew-channel-intro">감독이 장면을 설계하고, 시작 그림과 영상은 모두 Google Flow에서 만듭니다.</p>
+        <ul class="crew-fork" role="list" aria-label="Google 구독에 따른 두 가지 제작 경로">
           <li>
-            <div><span class="crew-path-label">지금 실습하는 경로</span><strong>Antigravity <span class="crew-nowrap">(Gemini)</span></strong></div>
+            <div><span class="crew-path-label">Google 유료 구독 없음</span><strong>GPT가 감독</strong><span class="crew-path-detail">무료 GPT로 콘티와 지시문 작성</span></div>
             <span class="crew-route-arrow" aria-hidden="true"></span>
-            <div><strong>Google Flow</strong><span class="crew-path-detail">Veo로 클립 생성</span></div>
+            <div><strong>Google Flow 무료</strong><span class="crew-path-detail">무료 Google 계정의 크레딧 사용</span></div>
           </li>
           <li>
-            <div><span class="crew-path-label">원 교안의 다른 선택지</span><strong>GPT Plus 이상</strong></div>
+            <div><span class="crew-path-label">Google AI Plus 또는 Pro 이상</span><strong>Gemini 또는 GPT가 감독</strong><span class="crew-path-detail">Antigravity 또는 Codex로 장면 지시</span></div>
             <span class="crew-route-arrow" aria-hidden="true"></span>
-            <div><strong>Sora</strong><span class="crew-path-detail">웹·앱 서비스 종료</span></div>
+            <div><strong>Google Flow 유료</strong><span class="crew-path-detail">구독한 Google 계정의 크레딧 사용</span></div>
           </li>
         </ul>
-        <p class="crew-route-note">Sora 웹·앱이 2026년 4월 26일에 종료되어 이번 실습은 Google Flow로 진행합니다. <a href="https://help.openai.com/en/articles/20001152-what-to-know-about-the-sora-discontinuation" target="_blank" rel="noopener">OpenAI 종료 안내</a></p>
+        <p class="crew-route-note">GPT 유료 감독 실습의 기준은 <b>ChatGPT Plus 이상</b>입니다. GPT만 유료로 쓴다면 Codex로 지시문을 만들고 Flow 무료 모드에서 생성하세요. <a href="https://support.google.com/flow/answer/16353333?hl=ko" target="_blank" rel="noopener">Google Flow 이용 조건</a></p>
       </div>
       <div class="crew-channel">
         <h3 class="crew-channel-title"><svg viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="assets/crew/audio-path.svg#art"></use></svg>소리 제작</h3>
@@ -178,357 +353,47 @@
   </article>
 </section>
 
-    <section class="slide library-page" data-title="1강 · 도구와 스킬 자료실">
+    <section class="slide tools-page" data-title="1강 · 스킬과 도구의 차이">
       <article class="sheet">
         <div class="eyebrow">1강 · 필요한 도구 정의</div>
         <h2>스킬이 지시하고, 도구가 실행한다</h2>
-        <p class="intro">FFmpeg는 영상을 이어 붙이는 프로그램입니다. ffmpeg-skill은 에이전트가 그 프로그램을 쓰는 방법을 담은 지시서입니다.</p>
-        <ol class="tool-chain" aria-label="에이전트에서 결과물까지">
-          <li><small>요청을 받는 곳</small><b>Antigravity / Codex</b></li>
-          <li><small>지시서</small><b>ffmpeg-skill</b></li>
-          <li><small>실행 도구</small><b>FFmpeg</b></li>
-          <li><small>결과물</small><b>조립된 MP4</b></li>
+        <div class="tools-pair">
+          <div><h3>오픈소스 도구</h3><p>컴퓨터에 설치해 실행하는 프로그램입니다. FFmpeg로 클립을 붙이고, Pillow로 이미지 크기를 맞춥니다.</p></div>
+          <div><h3>스킬</h3><p>에이전트가 읽는 작업 지시서입니다. ffmpeg-skill에는 FFmpeg로 편집하고 결과를 확인하는 절차가 들어 있습니다.</p></div>
+        </div>
+        <div class="tool-request"><h3>편집 요청 예시</h3><p>“진행자 영상 뒤에 메시지 카드를 붙여 줘.”</p></div>
+        <ol class="tool-chain" aria-label="편집 요청이 결과물이 되기까지">
+          <li><small>요청을 받는 곳</small><b>Codex 또는 Antigravity</b></li>
+          <li><small>읽을 지시서</small><b>ffmpeg-skill</b></li>
+          <li><small>실행할 도구</small><b>FFmpeg</b></li>
+          <li><small>결과물</small><b>한 편의 MP4</b></li>
         </ol>
-        <div class="toolkit-library" id="toolkit-library">
-  <h3>도구별 예시 지시문</h3>
-  <p class="toolkit-intro">분류를 열면 도구의 역할과 공식 자료를 볼 수 있다. 지시문 파일에는 직접 복사할 예시와 결과를 확인하는 방법이 들어 있다.</p>
-  <div class="toolkit-shelves">
-    <div class="toolkit-shelf">
-      <details class="toolkit-group" name="lecture-toolkit">
-        <summary>
-          <span><b>스킬형 도구</b><span class="toolkit-preview">HyperFrames · ffmpeg-skill · brandbuilder · PPHTML-BD</span></span>
-          <span class="toolkit-count">4종</span>
-        </summary>
-        <ul class="toolkit-list" aria-label="스킬형 도구">
-          <li class="toolkit-item" data-tool="hyperframes-skill">
-            <b class="toolkit-name">HyperFrames 스킬</b>
-            <p class="toolkit-role">에이전트에게 카드의 문구·등장 순서·정지 시간을 전달한다.</p>
-            <div class="toolkit-links">
-              <a class="toolkit-download" href="assets/toolkit/hyperframes-skill.md" download="hyperframes-skill.md" aria-label="HyperFrames 스킬 예시 지시문 다운로드 (Markdown)"><span aria-hidden="true">↓</span> 지시문 받기</a>
-              <a href="https://hyperframes.heygen.com/quickstart" target="_blank" rel="noopener noreferrer" aria-label="HyperFrames 스킬 스킬 안내 (새 창)">스킬 안내</a>
-              <a href="https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes/SKILL.md" target="_blank" rel="noopener noreferrer" aria-label="HyperFrames 스킬 스킬 원본 Git (새 창)">스킬 원본 Git</a>
-            </div>
-          </li>
-          <li class="toolkit-item" data-tool="ffmpeg-skill">
-            <b class="toolkit-name">ffmpeg-skill</b>
-            <p class="toolkit-role">자연어로 맡긴 컷 편집과 오디오 처리를 FFmpeg 작업으로 옮긴다.</p>
-            <div class="toolkit-links">
-              <a class="toolkit-download" href="assets/toolkit/ffmpeg-skill.md" download="ffmpeg-skill.md" aria-label="ffmpeg-skill 예시 지시문 다운로드 (Markdown)"><span aria-hidden="true">↓</span> 지시문 받기</a>
-              <a href="https://github.com/kajisho5/ffmpeg-skill/blob/main/skills/ffmpeg-skill/SKILL.md" target="_blank" rel="noopener noreferrer" aria-label="ffmpeg-skill 스킬 안내 (새 창)">스킬 안내</a>
-              <a href="https://github.com/kajisho5/ffmpeg-skill" target="_blank" rel="noopener noreferrer" aria-label="ffmpeg-skill 스킬 원본 Git (새 창)">스킬 원본 Git</a>
-            </div>
-          </li>
-          <li class="toolkit-item" data-tool="brandbuilder">
-            <b class="toolkit-name">brandbuilder 50개 스킬</b>
-            <p class="toolkit-role">공개 프롬프트 목록에서 브랜드 색·글자·여백을 정할 지시를 고른다.</p>
-            <div class="toolkit-links">
-              <a class="toolkit-download" href="assets/toolkit/brandbuilder.md" download="brandbuilder.md" aria-label="brandbuilder 50개 스킬 예시 지시문 다운로드 (Markdown)"><span aria-hidden="true">↓</span> 지시문 받기</a>
-              <a href="https://brandbuilder-skill50.netlify.app/#all" target="_blank" rel="noopener noreferrer" aria-label="brandbuilder 50개 스킬 제작자 목록 (새 창)">제작자 목록</a>
-              <a href="https://github.com/kaura24/ai-video-lecture/blob/main/assets/toolkit/brandbuilder.md" target="_blank" rel="noopener noreferrer" aria-label="brandbuilder 50개 스킬 강의 예시 Git (새 창)">강의 예시 Git</a>
-            </div>
-          </li>
-          <li class="toolkit-item" data-tool="pphtml-bd">
-            <b class="toolkit-name">PPHTML-BD</b>
-            <p class="toolkit-role">HTML로 만든 시안을 PowerPoint 슬라이드 쇼 안에서 움직이게 한다.</p>
-            <div class="toolkit-links">
-              <a class="toolkit-download" href="assets/toolkit/pphtml-bd.md" download="pphtml-bd.md" aria-label="PPHTML-BD 예시 지시문 다운로드 (Markdown)"><span aria-hidden="true">↓</span> 지시문 받기</a>
-              <a href="https://github.com/Krocean/PPHTML-BD/blob/main/SKILL.md" target="_blank" rel="noopener noreferrer" aria-label="PPHTML-BD 스킬 안내 (새 창)">스킬 안내</a>
-              <a href="https://github.com/Krocean/PPHTML-BD" target="_blank" rel="noopener noreferrer" aria-label="PPHTML-BD 스킬 원본 Git (새 창)">스킬 원본 Git</a>
-            </div>
-          </li>
-        </ul>
-      </details>
-      <details class="toolkit-group" name="lecture-toolkit">
-        <summary>
-          <span><b>오픈소스 제작 도구</b><span class="toolkit-preview">HyperFrames · FFmpeg · Pillow · Playwright · Python</span></span>
-          <span class="toolkit-count">5종</span>
-        </summary>
-        <ul class="toolkit-list" aria-label="오픈소스 제작 도구">
-          <li class="toolkit-item" data-tool="hyperframes">
-            <b class="toolkit-name">HyperFrames</b>
-            <p class="toolkit-role">HTML·CSS·자바스크립트로 만든 화면을 프레임 단위로 렌더해 MP4로 내보낸다.</p>
-            <div class="toolkit-links">
-              <a class="toolkit-download" href="assets/toolkit/hyperframes.md" download="hyperframes.md" aria-label="HyperFrames 예시 지시문 다운로드 (Markdown)"><span aria-hidden="true">↓</span> 지시문 받기</a>
-              <a href="https://hyperframes.heygen.com/" target="_blank" rel="noopener noreferrer" aria-label="HyperFrames 제작 문서 (새 창)">제작 문서</a>
-              <a href="https://github.com/heygen-com/hyperframes" target="_blank" rel="noopener noreferrer" aria-label="HyperFrames 프레임워크 Git (새 창)">프레임워크 Git</a>
-            </div>
-          </li>
-          <li class="toolkit-item" data-tool="ffmpeg">
-            <b class="toolkit-name">FFmpeg</b>
-            <p class="toolkit-role">클립을 자르고 이어 붙이며 자막·오디오를 합성해 MP4로 내보낸다.</p>
-            <div class="toolkit-links">
-              <a class="toolkit-download" href="assets/toolkit/ffmpeg.md" download="ffmpeg.md" aria-label="FFmpeg 예시 지시문 다운로드 (Markdown)"><span aria-hidden="true">↓</span> 지시문 받기</a>
-              <a href="https://ffmpeg.org/download.html" target="_blank" rel="noopener noreferrer" aria-label="FFmpeg 공식 다운로드 (새 창)">공식 다운로드</a>
-              <a href="https://github.com/FFmpeg/FFmpeg" target="_blank" rel="noopener noreferrer" aria-label="FFmpeg 공식 Git 미러 (새 창)">공식 Git 미러</a>
-            </div>
-          </li>
-          <li class="toolkit-item" data-tool="pillow">
-            <b class="toolkit-name">Pillow</b>
-            <p class="toolkit-role">장면 스틸을 같은 크기로 정리하고 신 ID가 붙은 비교 이미지를 만든다.</p>
-            <div class="toolkit-links">
-              <a class="toolkit-download" href="assets/toolkit/pillow.md" download="pillow.md" aria-label="Pillow 예시 지시문 다운로드 (Markdown)"><span aria-hidden="true">↓</span> 지시문 받기</a>
-              <a href="https://pillow.readthedocs.io/en/stable/" target="_blank" rel="noopener noreferrer" aria-label="Pillow 공식 문서 (새 창)">공식 문서</a>
-              <a href="https://github.com/python-pillow/Pillow" target="_blank" rel="noopener noreferrer" aria-label="Pillow 원본 Git (새 창)">원본 Git</a>
-            </div>
-          </li>
-          <li class="toolkit-item" data-tool="playwright">
-            <b class="toolkit-name">Playwright</b>
-            <p class="toolkit-role">브라우저에서 카드를 실제로 열어 화면 크기별 글자 배치와 조작을 확인한다.</p>
-            <div class="toolkit-links">
-              <a class="toolkit-download" href="assets/toolkit/playwright.md" download="playwright.md" aria-label="Playwright 예시 지시문 다운로드 (Markdown)"><span aria-hidden="true">↓</span> 지시문 받기</a>
-              <a href="https://playwright.dev/" target="_blank" rel="noopener noreferrer" aria-label="Playwright 공식 문서 (새 창)">공식 문서</a>
-              <a href="https://github.com/microsoft/playwright" target="_blank" rel="noopener noreferrer" aria-label="Playwright 원본 Git (새 창)">원본 Git</a>
-            </div>
-          </li>
-          <li class="toolkit-item" data-tool="python">
-            <b class="toolkit-name">Python</b>
-            <p class="toolkit-role">시간표 계산이나 간단한 연습용 소리 생성을 짧은 코드로 자동화한다.</p>
-            <div class="toolkit-links">
-              <a class="toolkit-download" href="assets/toolkit/python.md" download="python.md" aria-label="Python 예시 지시문 다운로드 (Markdown)"><span aria-hidden="true">↓</span> 지시문 받기</a>
-              <a href="https://www.python.org/" target="_blank" rel="noopener noreferrer" aria-label="Python 공식 사이트 (새 창)">공식 사이트</a>
-              <a href="https://github.com/python/cpython" target="_blank" rel="noopener noreferrer" aria-label="Python CPython Git (새 창)">CPython Git</a>
-            </div>
-          </li>
-        </ul>
-      </details>
-      <details class="toolkit-group" name="lecture-toolkit">
-        <summary>
-          <span><b>기획·작업 에이전트</b><span class="toolkit-preview">ChatGPT · Codex · Gemini · Antigravity · Muse</span></span>
-          <span class="toolkit-count">5종</span>
-        </summary>
-        <ul class="toolkit-list" aria-label="기획·작업 에이전트">
-          <li class="toolkit-item" data-tool="chatgpt">
-            <b class="toolkit-name">ChatGPT (GPT)</b>
-            <p class="toolkit-role">전달할 한 문장을 정하고 동영상 신과 메시지 카드로 콘티를 나눈다.</p>
-            <div class="toolkit-links">
-              <a class="toolkit-download" href="assets/toolkit/chatgpt.md" download="chatgpt.md" aria-label="ChatGPT (GPT) 예시 지시문 다운로드 (Markdown)"><span aria-hidden="true">↓</span> 지시문 받기</a>
-              <a href="https://openai.com/chatgpt/overview/" target="_blank" rel="noopener noreferrer" aria-label="ChatGPT (GPT) 공식 안내 (새 창)">공식 안내</a>
-              <a href="https://github.com/kaura24/ai-video-lecture/blob/main/assets/toolkit/chatgpt.md" target="_blank" rel="noopener noreferrer" aria-label="ChatGPT (GPT) 강의 예시 Git (새 창)">강의 예시 Git</a>
-            </div>
-          </li>
-          <li class="toolkit-item" data-tool="codex">
-            <b class="toolkit-name">OpenAI Codex</b>
-            <p class="toolkit-role">실습 폴더를 읽고 콘티에 적힌 파일과 실제 결과물을 대조한다.</p>
-            <div class="toolkit-links">
-              <a class="toolkit-download" href="assets/toolkit/codex.md" download="codex.md" aria-label="OpenAI Codex 예시 지시문 다운로드 (Markdown)"><span aria-hidden="true">↓</span> 지시문 받기</a>
-              <a href="https://developers.openai.com/codex/cli/" target="_blank" rel="noopener noreferrer" aria-label="OpenAI Codex CLI 안내 (새 창)">CLI 안내</a>
-              <a href="https://github.com/openai/codex" target="_blank" rel="noopener noreferrer" aria-label="OpenAI Codex CLI 원본 Git (새 창)">CLI 원본 Git</a>
-            </div>
-          </li>
-          <li class="toolkit-item" data-tool="gemini">
-            <b class="toolkit-name">Google Gemini</b>
-            <p class="toolkit-role">시안에서 인물·배경의 차이를 읽고 같은 공간으로 보이는 컷을 고른다.</p>
-            <div class="toolkit-links">
-              <a class="toolkit-download" href="assets/toolkit/gemini.md" download="gemini.md" aria-label="Google Gemini 예시 지시문 다운로드 (Markdown)"><span aria-hidden="true">↓</span> 지시문 받기</a>
-              <a href="https://gemini.google.com/" target="_blank" rel="noopener noreferrer" aria-label="Google Gemini 공식 서비스 (새 창)">공식 서비스</a>
-              <a href="https://github.com/kaura24/ai-video-lecture/blob/main/assets/toolkit/gemini.md" target="_blank" rel="noopener noreferrer" aria-label="Google Gemini 강의 예시 Git (새 창)">강의 예시 Git</a>
-            </div>
-          </li>
-          <li class="toolkit-item" data-tool="antigravity">
-            <b class="toolkit-name">Google Antigravity</b>
-            <p class="toolkit-role">프로젝트에 준비한 에이전트 스킬을 불러와 작업 파일을 정리한다.</p>
-            <div class="toolkit-links">
-              <a class="toolkit-download" href="assets/toolkit/antigravity.md" download="antigravity.md" aria-label="Google Antigravity 예시 지시문 다운로드 (Markdown)"><span aria-hidden="true">↓</span> 지시문 받기</a>
-              <a href="https://antigravity.google/docs/skills" target="_blank" rel="noopener noreferrer" aria-label="Google Antigravity 공식 스킬 안내 (새 창)">공식 스킬 안내</a>
-              <a href="https://github.com/kaura24/ai-video-lecture/blob/main/assets/toolkit/antigravity.md" target="_blank" rel="noopener noreferrer" aria-label="Google Antigravity 강의 예시 Git (새 창)">강의 예시 Git</a>
-            </div>
-          </li>
-          <li class="toolkit-item" data-tool="muse">
-            <b class="toolkit-name">Muse</b>
-            <p class="toolkit-role">강의 전에 계정을 준비하고 에이전트와 실습 파일을 주고받을 수 있는지 확인한다.</p>
-            <div class="toolkit-links">
-              <a class="toolkit-download" href="assets/toolkit/muse.md" download="muse.md" aria-label="Muse 예시 지시문 다운로드 (Markdown)"><span aria-hidden="true">↓</span> 지시문 받기</a>
-              <a href="https://muse.ai/" target="_blank" rel="noopener noreferrer" aria-label="Muse 공식 서비스 (새 창)">공식 서비스</a>
-              <a href="https://github.com/kaura24/ai-video-lecture/blob/main/assets/toolkit/muse.md" target="_blank" rel="noopener noreferrer" aria-label="Muse 강의 예시 Git (새 창)">강의 예시 Git</a>
-            </div>
-          </li>
-        </ul>
-      </details>
-      <details class="toolkit-group" name="lecture-toolkit">
-        <summary>
-          <span><b>영상 생성</b><span class="toolkit-preview">Flow · Veo · Kling · Sora</span></span>
-          <span class="toolkit-count">4종</span>
-        </summary>
-        <ul class="toolkit-list" aria-label="영상 생성">
-          <li class="toolkit-item" data-tool="flow">
-            <b class="toolkit-name">Google Flow</b>
-            <p class="toolkit-role">선택한 시안을 시작 프레임으로 넣고, 같은 인물과 장소를 유지하며 장면을 만든다.</p>
-            <div class="toolkit-links">
-              <a class="toolkit-download" href="assets/toolkit/flow.md" download="flow.md" aria-label="Google Flow 예시 지시문 다운로드 (Markdown)"><span aria-hidden="true">↓</span> 지시문 받기</a>
-              <a href="https://support.google.com/flow/answer/16353334?hl=ko" target="_blank" rel="noopener noreferrer" aria-label="Google Flow 공식 사용법 (새 창)">공식 사용법</a>
-              <a href="https://github.com/kaura24/ai-video-lecture/blob/main/assets/toolkit/flow.md" target="_blank" rel="noopener noreferrer" aria-label="Google Flow 강의 예시 Git (새 창)">강의 예시 Git</a>
-            </div>
-          </li>
-          <li class="toolkit-item" data-tool="veo">
-            <b class="toolkit-name">Google Veo</b>
-            <p class="toolkit-role">Flow 등에서 인물의 동작과 대사·현장음을 함께 생성하는 영상 모델이다.</p>
-            <div class="toolkit-links">
-              <a class="toolkit-download" href="assets/toolkit/veo.md" download="veo.md" aria-label="Google Veo 예시 지시문 다운로드 (Markdown)"><span aria-hidden="true">↓</span> 지시문 받기</a>
-              <a href="https://deepmind.google/models/veo/" target="_blank" rel="noopener noreferrer" aria-label="Google Veo 모델 소개 (새 창)">모델 소개</a>
-              <a href="https://github.com/googleapis/python-genai" target="_blank" rel="noopener noreferrer" aria-label="Google Veo 공식 API용 SDK Git (새 창)">공식 API용 SDK Git</a>
-              <a href="https://github.com/kaura24/ai-video-lecture/blob/main/assets/toolkit/veo.md" target="_blank" rel="noopener noreferrer" aria-label="Google Veo 강의 예시 Git (새 창)">강의 예시 Git</a>
-            </div>
-          </li>
-          <li class="toolkit-item" data-tool="kling">
-            <b class="toolkit-name">Kling AI</b>
-            <p class="toolkit-role">프로젝트에 쓰인 영상 생성 서비스다. 정지 사진 한 장에 지정한 동작을 더한다.</p>
-            <div class="toolkit-links">
-              <a class="toolkit-download" href="assets/toolkit/kling.md" download="kling.md" aria-label="Kling AI 예시 지시문 다운로드 (Markdown)"><span aria-hidden="true">↓</span> 지시문 받기</a>
-              <a href="https://kling.ai/" target="_blank" rel="noopener noreferrer" aria-label="Kling AI 공식 서비스 (새 창)">공식 서비스</a>
-              <a href="https://github.com/kaura24/ai-video-lecture/blob/main/assets/toolkit/kling.md" target="_blank" rel="noopener noreferrer" aria-label="Kling AI 강의 예시 Git (새 창)">강의 예시 Git</a>
-            </div>
-          </li>
-          <li class="toolkit-item" data-tool="sora">
-            <b class="toolkit-name">OpenAI Sora</b>
-            <p class="toolkit-role">원 교안의 영상 생성 경로다. 서비스 종료 후에는 보관한 클립으로 동작과 편집점을 분석한다.</p>
-            <div class="toolkit-links">
-              <a class="toolkit-download" href="assets/toolkit/sora.md" download="sora.md" aria-label="OpenAI Sora 예시 지시문 다운로드 (Markdown)"><span aria-hidden="true">↓</span> 지시문 받기</a>
-              <a href="https://help.openai.com/en/articles/20001152-what-to-know-about-the-sora-discontinuation" target="_blank" rel="noopener noreferrer" aria-label="OpenAI Sora 공식 종료 안내 (새 창)">공식 종료 안내</a>
-              <a href="https://github.com/kaura24/ai-video-lecture/blob/main/assets/toolkit/sora.md" target="_blank" rel="noopener noreferrer" aria-label="OpenAI Sora 강의 예시 Git (새 창)">강의 예시 Git</a>
-            </div>
-          </li>
-        </ul>
-      </details>
-    </div>
-    <div class="toolkit-shelf">
-      <details class="toolkit-group" name="lecture-toolkit">
-        <summary>
-          <span><b>내레이션·음악</b><span class="toolkit-preview">ElevenLabs · Qwen · Ming · Suno</span></span>
-          <span class="toolkit-count">4종</span>
-        </summary>
-        <ul class="toolkit-list" aria-label="내레이션·음악">
-          <li class="toolkit-item" data-tool="elevenlabs">
-            <b class="toolkit-name">ElevenLabs</b>
-            <p class="toolkit-role">문장으로 내레이션을 생성하고 메시지 카드 안에 들어가는지 들어 본다.</p>
-            <div class="toolkit-links">
-              <a class="toolkit-download" href="assets/toolkit/elevenlabs.md" download="elevenlabs.md" aria-label="ElevenLabs 예시 지시문 다운로드 (Markdown)"><span aria-hidden="true">↓</span> 지시문 받기</a>
-              <a href="https://elevenlabs.io/docs/overview/capabilities/text-to-speech" target="_blank" rel="noopener noreferrer" aria-label="ElevenLabs 공식 TTS 문서 (새 창)">공식 TTS 문서</a>
-              <a href="https://github.com/elevenlabs/elevenlabs-python" target="_blank" rel="noopener noreferrer" aria-label="ElevenLabs 공식 Python SDK Git (새 창)">공식 Python SDK Git</a>
-              <a href="https://github.com/kaura24/ai-video-lecture/blob/main/assets/toolkit/elevenlabs.md" target="_blank" rel="noopener noreferrer" aria-label="ElevenLabs 강의 예시 Git (새 창)">강의 예시 Git</a>
-            </div>
-          </li>
-          <li class="toolkit-item" data-tool="qwen3-tts">
-            <b class="toolkit-name">Qwen3-TTS</b>
-            <p class="toolkit-role">로컬에서 한국어 프리셋 Sohee로 내레이션을 만든다. 강의의 WAV 샘플에 쓴 도구다.</p>
-            <div class="toolkit-links">
-              <a class="toolkit-download" href="assets/toolkit/qwen3-tts.md" download="qwen3-tts.md" aria-label="Qwen3-TTS 예시 지시문 다운로드 (Markdown)"><span aria-hidden="true">↓</span> 지시문 받기</a>
-              <a href="https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice" target="_blank" rel="noopener noreferrer" aria-label="Qwen3-TTS 공식 모델 카드 (새 창)">공식 모델 카드</a>
-              <a href="https://github.com/QwenLM/Qwen3-TTS" target="_blank" rel="noopener noreferrer" aria-label="Qwen3-TTS 추론 코드 Git (새 창)">추론 코드 Git</a>
-            </div>
-          </li>
-          <li class="toolkit-item" data-tool="ming-tts">
-            <b class="toolkit-name">Ming TTS</b>
-            <p class="toolkit-role">로컬 음성 합성 후보로, 한국어를 지원하는 Ming-3.0-tts 모델의 낭독을 비교한다.</p>
-            <div class="toolkit-links">
-              <a class="toolkit-download" href="assets/toolkit/ming-tts.md" download="ming-tts.md" aria-label="Ming TTS 예시 지시문 다운로드 (Markdown)"><span aria-hidden="true">↓</span> 지시문 받기</a>
-              <a href="https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B" target="_blank" rel="noopener noreferrer" aria-label="Ming TTS 공식 모델 카드 (새 창)">공식 모델 카드</a>
-              <a href="https://github.com/inclusionAI/Ming-3.0-tts" target="_blank" rel="noopener noreferrer" aria-label="Ming TTS 추론 코드 Git (새 창)">추론 코드 Git</a>
-            </div>
-          </li>
-          <li class="toolkit-item" data-tool="suno">
-            <b class="toolkit-name">Suno</b>
-            <p class="toolkit-role">내레이션 아래에 어울리는 배경음악을 만들고 사용할 구간을 고른다.</p>
-            <div class="toolkit-links">
-              <a class="toolkit-download" href="assets/toolkit/suno.md" download="suno.md" aria-label="Suno 예시 지시문 다운로드 (Markdown)"><span aria-hidden="true">↓</span> 지시문 받기</a>
-              <a href="https://suno.com/" target="_blank" rel="noopener noreferrer" aria-label="Suno 공식 서비스 (새 창)">공식 서비스</a>
-              <a href="https://github.com/kaura24/ai-video-lecture/blob/main/assets/toolkit/suno.md" target="_blank" rel="noopener noreferrer" aria-label="Suno 강의 예시 Git (새 창)">강의 예시 Git</a>
-            </div>
-          </li>
-        </ul>
-      </details>
-      <details class="toolkit-group" name="lecture-toolkit">
-        <summary>
-          <span><b>모션·시안 참고</b><span class="toolkit-preview">GSAP · PowerPoint · Threads</span></span>
-          <span class="toolkit-count">3종</span>
-        </summary>
-        <ul class="toolkit-list" aria-label="모션·시안 참고">
-          <li class="toolkit-item" data-tool="gsap">
-            <b class="toolkit-name">GSAP</b>
-            <p class="toolkit-role">자바스크립트 타임라인으로 글자와 그림의 등장 시점을 정한다. 자체 무료 표준 라이선스를 쓴다.</p>
-            <div class="toolkit-links">
-              <a class="toolkit-download" href="assets/toolkit/gsap.md" download="gsap.md" aria-label="GSAP 예시 지시문 다운로드 (Markdown)"><span aria-hidden="true">↓</span> 지시문 받기</a>
-              <a href="https://gsap.com/docs/v3/" target="_blank" rel="noopener noreferrer" aria-label="GSAP 공식 문서 (새 창)">공식 문서</a>
-              <a href="https://github.com/greensock/GSAP" target="_blank" rel="noopener noreferrer" aria-label="GSAP 라이브러리 Git (새 창)">라이브러리 Git</a>
-              <a href="https://gsap.com/licensing/" target="_blank" rel="noopener noreferrer" aria-label="GSAP GSAP 표준 라이선스 (새 창)">GSAP 표준 라이선스</a>
-            </div>
-          </li>
-          <li class="toolkit-item" data-tool="powerpoint">
-            <b class="toolkit-name">Microsoft PowerPoint</b>
-            <p class="toolkit-role">직접 만든 한 장짜리 PPT 시안을 카드의 배치·문구 레퍼런스로 전달한다.</p>
-            <div class="toolkit-links">
-              <a class="toolkit-download" href="assets/toolkit/powerpoint.md" download="powerpoint.md" aria-label="Microsoft PowerPoint 예시 지시문 다운로드 (Markdown)"><span aria-hidden="true">↓</span> 지시문 받기</a>
-              <a href="https://www.microsoft.com/ko-kr/microsoft-365/powerpoint" target="_blank" rel="noopener noreferrer" aria-label="Microsoft PowerPoint 공식 안내 (새 창)">공식 안내</a>
-              <a href="https://github.com/kaura24/ai-video-lecture/blob/main/assets/toolkit/powerpoint.md" target="_blank" rel="noopener noreferrer" aria-label="Microsoft PowerPoint 강의 예시 Git (새 창)">강의 예시 Git</a>
-            </div>
-          </li>
-          <li class="toolkit-item" data-tool="threads">
-            <b class="toolkit-name">Threads</b>
-            <p class="toolkit-role">공개된 작업의 화면 배치를 관찰하고 카드에 적용할 아이디어를 기록한다.</p>
-            <div class="toolkit-links">
-              <a class="toolkit-download" href="assets/toolkit/threads.md" download="threads.md" aria-label="Threads 예시 지시문 다운로드 (Markdown)"><span aria-hidden="true">↓</span> 지시문 받기</a>
-              <a href="https://about.fb.com/news/2025/04/new-features-threads-web-experience/" target="_blank" rel="noopener noreferrer" aria-label="Threads Meta 공식 안내 (새 창)">Meta 공식 안내</a>
-              <a href="https://github.com/kaura24/ai-video-lecture/blob/main/assets/toolkit/threads.md" target="_blank" rel="noopener noreferrer" aria-label="Threads 강의 예시 Git (새 창)">강의 예시 Git</a>
-            </div>
-          </li>
-        </ul>
-      </details>
-      <details class="toolkit-group" name="lecture-toolkit">
-        <summary>
-          <span><b>버전 관리·공유</b><span class="toolkit-preview">Git · Git LFS · GitHub · Vercel</span></span>
-          <span class="toolkit-count">4종</span>
-        </summary>
-        <ul class="toolkit-list" aria-label="버전 관리·공유">
-          <li class="toolkit-item" data-tool="git">
-            <b class="toolkit-name">Git</b>
-            <p class="toolkit-role">콘티와 카드 소스의 변경 이력을 기록해 어느 버전을 편집했는지 찾는다.</p>
-            <div class="toolkit-links">
-              <a class="toolkit-download" href="assets/toolkit/git.md" download="git.md" aria-label="Git 예시 지시문 다운로드 (Markdown)"><span aria-hidden="true">↓</span> 지시문 받기</a>
-              <a href="https://git-scm.com/" target="_blank" rel="noopener noreferrer" aria-label="Git 공식 사이트 (새 창)">공식 사이트</a>
-              <a href="https://github.com/git/git" target="_blank" rel="noopener noreferrer" aria-label="Git 공식 Git 미러 (새 창)">공식 Git 미러</a>
-            </div>
-          </li>
-          <li class="toolkit-item" data-tool="git-lfs">
-            <b class="toolkit-name">Git LFS</b>
-            <p class="toolkit-role">큰 영상·오디오 파일을 Git의 작은 포인터와 분리해 버전으로 관리한다.</p>
-            <div class="toolkit-links">
-              <a class="toolkit-download" href="assets/toolkit/git-lfs.md" download="git-lfs.md" aria-label="Git LFS 예시 지시문 다운로드 (Markdown)"><span aria-hidden="true">↓</span> 지시문 받기</a>
-              <a href="https://git-lfs.com/" target="_blank" rel="noopener noreferrer" aria-label="Git LFS 공식 문서 (새 창)">공식 문서</a>
-              <a href="https://github.com/git-lfs/git-lfs" target="_blank" rel="noopener noreferrer" aria-label="Git LFS 원본 Git (새 창)">원본 Git</a>
-            </div>
-          </li>
-          <li class="toolkit-item" data-tool="github">
-            <b class="toolkit-name">GitHub</b>
-            <p class="toolkit-role">예시 지시문과 프로젝트 소스를 열고, 사용할 버전의 파일을 내려받는다.</p>
-            <div class="toolkit-links">
-              <a class="toolkit-download" href="assets/toolkit/github.md" download="github.md" aria-label="GitHub 예시 지시문 다운로드 (Markdown)"><span aria-hidden="true">↓</span> 지시문 받기</a>
-              <a href="https://docs.github.com/ko/repositories/working-with-files/using-files/downloading-source-code-archives" target="_blank" rel="noopener noreferrer" aria-label="GitHub 공식 다운로드 안내 (새 창)">공식 다운로드 안내</a>
-              <a href="https://github.com/cli/cli" target="_blank" rel="noopener noreferrer" aria-label="GitHub 공식 CLI Git (새 창)">공식 CLI Git</a>
-              <a href="https://github.com/kaura24/ai-video-lecture/blob/main/assets/toolkit/github.md" target="_blank" rel="noopener noreferrer" aria-label="GitHub 강의 예시 Git (새 창)">강의 예시 Git</a>
-            </div>
-          </li>
-          <li class="toolkit-item" data-tool="vercel">
-            <b class="toolkit-name">Vercel</b>
-            <p class="toolkit-role">정적 교안을 웹에 배포하고 실제 주소에서 본문과 다운로드가 열리는지 확인한다.</p>
-            <div class="toolkit-links">
-              <a class="toolkit-download" href="assets/toolkit/vercel.md" download="vercel.md" aria-label="Vercel 예시 지시문 다운로드 (Markdown)"><span aria-hidden="true">↓</span> 지시문 받기</a>
-              <a href="https://vercel.com/docs/deployments" target="_blank" rel="noopener noreferrer" aria-label="Vercel 공식 배포 문서 (새 창)">공식 배포 문서</a>
-              <a href="https://github.com/vercel/vercel" target="_blank" rel="noopener noreferrer" aria-label="Vercel 공식 CLI Git (새 창)">공식 CLI Git</a>
-              <a href="https://github.com/kaura24/ai-video-lecture/blob/main/assets/toolkit/vercel.md" target="_blank" rel="noopener noreferrer" aria-label="Vercel 강의 예시 Git (새 창)">강의 예시 Git</a>
-            </div>
-          </li>
-        </ul>
-      </details>
-    </div>
-  </div>
-</div>
-        <p class="related"><a href="https://github.com/kaura24/ai-video-lecture/tree/main/assets/toolkit" target="_blank" rel="noopener">강의 예시 지시문 Git 저장소</a></p>
+        <a class="text-link" href="#22">스킬·도구 자료실 · 22쪽</a>
       </article>
     </section>
 
     <section class="slide st-story st-decisions" data-title="2강 · 신 구성 결정"><article class="sheet st-sheet">
   <div class="eyebrow">2강 · 콘티 짜기</div>
-  <h2>이 신에는 어떤 화면이 필요할까요?</h2>
-  <p class="st-intro">콘티에 작은 그림을 그리기 전에, 관객이 꼭 봐야 할 것을 한 문장으로 적습니다.</p>
+  <h2>콘티 두 컷으로 이야기 잇기</h2>
+  <p class="st-intro">먼저 관객에게 전할 말을 한 문장으로 씁니다. “카드를 신청하는 일이 쉬워졌다.” 이 말을 <b>사람의 경험</b>과 <b>숫자로 보는 결과</b>로 나누면 두 컷의 콘티가 됩니다.</p>
+  <ol class="story-cues" aria-label="KB 제작 콘티 두 컷 발췌">
+    <li>
+      <img src="assets/story-lab/v71-s02.webp" width="540" height="304" loading="lazy" alt="회의실 테이블 가운데 앉아 인터뷰하는 김태우 과장">
+      <div><h3><span>S02</span> 동영상 신</h3>
+        <dl><dt>화면</dt><dd>회의실의 김태우 과장이 인터뷰어를 보며 답한다.</dd>
+        <dt>대사 발췌</dt><dd>“저는 승인만 하니까 너무 편해졌어요.”</dd></dl>
+      </div>
+    </li>
+    <li>
+      <img src="assets/story-lab/v71-s03.webp" width="540" height="304" loading="lazy" alt="기업 개별카드 100장과 접수 시간 15분을 보여 주는 S03 카드">
+      <div><h3><span>S03</span> 메시지 카드</h3>
+        <dl><dt>화면</dt><dd>먹색 바탕에 ‘기업 개별카드 100장을 15분 만에’를 강조한다.</dd>
+        <dt>내레이션 발췌</dt><dd>“직원들은 동시에 신청하고, 관리자는 승인만 합니다.”</dd></dl>
+      </div>
+    </li>
+  </ol>
+  <p class="story-instruction">내 콘티에도 <b>신 ID · 종류 · 화면 · 소리</b>를 한 줄씩 적으세요. 카드를 고르면 문구가 한꺼번에 보일지, 차례로 나타날지도 정합니다.</p>
+  <details class="story-sketches"><summary>콘티에 무엇을 그릴까? 스케치 예시 보기</summary>
   <div class="st-decisions-grid">
     <div class="st-decision">
       <h3>썸네일이 필요한 신</h3>
@@ -546,10 +411,7 @@
       <p><strong>무엇을 보면 이해할 수 있나요?</strong> 서명 위치를 설명할 때는 신청서 한 장에 실제로 쓸 자리를 짚습니다.</p>
     </div>
   </div>
-  <div class="st-format-pair">
-    <div><strong>동영상 신</strong><p>인물의 동작과 대사를 적고 Google Flow 등으로 만듭니다.</p></div>
-    <div><strong>메시지 카드</strong><p>표시 글자·그래픽·내레이션을 적습니다. 한눈에 읽는 정지형인지, 순서대로 나타나는 동영상형인지 정하고 도구를 고릅니다.</p></div>
-  </div>
+  </details>
 </article></section>
 
     <section class="slide st-story st-identities" data-title="2강 · 신 ID와 승인본"><article class="sheet st-sheet">
@@ -584,29 +446,34 @@
 
     <section class="slide st-story st-flow" data-title="3강 · 사진에서 Flow 영상으로"><article class="sheet st-sheet">
   <div class="eyebrow">3강 · AI 영상 생성</div>
-  <h2>시안에서 사진으로, 사진에서 영상으로</h2>
-  <p class="st-intro">이 강의에서는 비용이 비교적 낮은 Google Flow로 장면을 만듭니다. 한 클립의 편집 길이는 보통 <b>10~15초</b>로 잡습니다.</p>
-  <ol class="st-flow-grid">
+  <h2>사진 한 장에서 움직이는 진행자로</h2>
+  <p class="st-intro">KB 영상 S08의 기준 사진과 실제 Flow 클립을 비교해 보세요. 실습에서는 Flow에서 시작 그림을 만든 뒤 <b>동영상 → 프레임</b>에 넣고, 진행자의 동작과 대사를 지시합니다.</p>
+  <ol class="st-flow-grid" aria-label="시작 사진부터 Flow 생성 결과까지">
     <li>
-      <h3><span class="st-step">1</span>시안 기준 정하기</h3>
-      <div class="st-shot-brief">
-        <div><b>S01</b><strong>진행자 오프닝</strong></div>
-        <dl><dt>장소</dt><dd>유리 사옥 입구</dd><dt>의상</dt><dd>남색 재킷과 밝은 블라우스</dd><dt>동작</dt><dd>작은 손짓으로 카메라 앞에서 소개</dd></dl>
+      <h3><span class="st-step">1</span>제작 기준 사진</h3>
+      <figure class="st-flow-media"><img src="assets/atelier/r01.webp" width="1440" height="960" loading="lazy" alt="유리 사옥 앞에서 남색 재킷을 입고 미소 짓는 진행자의 기준 사진">
+        <figcaption>R01 · S08에서 진행자의 옷과 사옥 입구를 맞출 때 쓴 사진입니다. <a href="assets/atelier/r01.webp" download="R01.webp">사진 받기</a></figcaption>
+      </figure>
+    </li>
+    <li>
+      <h3><span class="st-step">2</span>동작과 대사 지시</h3>
+      <div class="flow-prompt">
+        <b>S08 콘티로 쓴 예시 지시문</b>
+        <p>같은 사옥과 남색 재킷을 유지한다. 진행자가 카메라 옆을 보며 한 손을 펴서 다음 인터뷰를 소개한다.</p>
+        <p>“고객 이야기를 들어봤으니, 이제 내부 직원들도 만나보겠습니다. 심사역들은 어떨까요?”</p>
       </div>
     </li>
     <li>
-      <h3><span class="st-step">2</span>시작 사진 확정</h3>
-      <figure class="st-flow-media"><img src="assets/atelier/r01.webp" width="1440" height="960" alt="유리 사옥 앞, 남색 재킷과 밝은 블라우스를 입은 진행자의 R01 기준 사진" loading="lazy"><figcaption>R01 · S01·S08·S15에 함께 쓴 3:2 사진</figcaption></figure>
-    </li>
-    <li>
-      <h3><span class="st-step">3</span>동작과 대사 생성</h3>
-      <figure class="st-flow-media"><video controls playsinline preload="none" poster="assets/atelier/s01.webp" src="assets/atelier/s01.mp4" aria-label="S01 진행자 오프닝 15초 영상"></video><figcaption>S01 · A·B 두 구간을 붙인 16:9, 15초 편집본</figcaption></figure>
+      <h3><span class="st-step">3</span>생성 결과 재생</h3>
+      <figure class="st-flow-media"><video controls playsinline preload="none" width="1280" height="720" poster="assets/story-lab/flow-s08-gesture.webp" src="assets/story-lab/flow-s08.mp4" aria-label="S08 실제 Flow 생성 영상, 한국어 대사 포함">
+        <track kind="captions" src="assets/story-lab/flow-s08.ko.vtt" srclang="ko" label="한국어">
+      </video><figcaption>실제 Flow 클립 · 8초. 4초 무렵 손바닥을 펴는 순간과 대사의 입 모양을 확인하세요.</figcaption></figure>
     </li>
   </ol>
   <div class="st-join">
     <strong>15초를 넘길 때</strong>
     <div class="st-boundary" aria-label="첫 클립의 끝 프레임을 다음 클립의 첫 프레임과 일치시킵니다"><span>앞 클립의 끝 프레임</span><b aria-hidden="true">=</b><span>다음 클립의 첫 프레임</span></div>
-    <p>끝 프레임을 다음 시작 이미지로 사용해 인물과 배경을 자연스럽게 이어 붙입니다.</p>
+    <p>교안에서는 한 클립을 보통 <b>10~15초</b>로 편집합니다. 더 긴 장면은 두 클립을 같은 프레임에서 잇습니다. <a href="https://support.google.com/flow/answer/16353334?hl=ko" target="_blank" rel="noopener">Flow 사용법</a></p>
   </div>
 </article></section>
 
@@ -779,29 +646,29 @@
         <div class="eyebrow">7강 · 실전·실습</div>
         <h2>10초짜리 두 신을 한 편으로</h2>
         <div class="practice-pair">
-          <div><span class="exercise-tag">실습 1</span><h3>메시지 카드에 소리 입히기</h3><p>전할 문장을 한 줄로 쓰고 10초짜리 카드를 만드세요. 내레이션을 얹고 마지막 단어까지 읽히는지 들어 보세요.</p><a class="text-link" href="#15">카드와 소리 예시 듣기</a></div>
-          <div><span class="exercise-tag">실습 2</span><h3>동영상과 카드 붙이기</h3><p>시작 사진과 대사를 정해 10초짜리 영상을 만드세요. 실습 1의 카드와 붙인 뒤 장면 사이에서 소리가 끊기는지 확인하세요.</p><a class="text-link" href="#16">조립 타임라인 보기</a></div>
+          <div><span class="exercise-tag">실습 1</span><h3>메시지 카드에 소리 입히기</h3><p>전할 문장을 한 줄로 쓰고 10초짜리 카드를 만드세요. 내레이션을 얹고 마지막 단어까지 읽히는지 들어 보세요.</p><a class="text-link" href="#16">카드와 소리 예시 듣기</a></div>
+          <div><span class="exercise-tag">실습 2</span><h3>동영상과 카드 붙이기</h3><p>시작 사진과 대사를 정해 10초짜리 영상을 만드세요. 실습 1의 카드와 붙인 뒤 장면 사이에서 소리가 끊기는지 확인하세요.</p><a class="text-link" href="#17">조립 타임라인 보기</a></div>
         </div>
         <figure class="exercise-timeline"><figcaption>전환을 겹치지 않고 붙이는 연습 예시</figcaption><div class="exercise-clips"><span><svg aria-hidden="true"><use href="assets/workshop/symbols.svg#video"/></svg>동영상 + 대사</span><span><svg aria-hidden="true"><use href="assets/workshop/symbols.svg#card"/></svg>메시지 카드 + 내레이션</span></div><div class="ruler-labels"><span>0초</span><span>10초</span><span>20초</span></div></figure>
         <p class="quiet">다음 신도 같은 방법으로 만들고 타임라인에 이어 붙입니다.</p>
       </article>
     </section>
-    <section class="slide case-page" data-title="실전 예시 · 완성 콘티와 영상">
-      <article class="sheet case-spread">
-        <div>
-          <div class="eyebrow">실전 예시 · 제작 기록</div>
-          <h2>콘티와 완성본을 나란히 읽기</h2>
-          <p class="intro">KB 스토리보드 뷰어에서 한 신을 고르세요. 콘티에 적은 동작·대사가 편집본의 어느 순간에 등장하는지 확인할 수 있습니다.</p>
-          <dl class="case-spec"><div><dt>완성본</dt><dd>V71 · 4분 12초</dd></div><div><dt>구성</dt><dd>20개 신 + 예비01</dd></div><div><dt>열람 자료</dt><dd>개별 클립 20개 · V71 MP4 다운로드</dd></div></dl>
-          <nav class="actions" aria-label="실전 제작 자료"><a class="button-link" href="https://kb-storyboard-viewer-20261023.toasty-calf-2630.chatgpt.site" target="_blank" rel="noopener">스토리보드 뷰어 열기 ↗</a><a class="text-link" href="https://kb-storyboard-viewer-20261023.toasty-calf-2630.chatgpt.site/production/assembly/RESERVE_full_v71_web.mp4" target="_blank" rel="noopener">V71 MP4 열기</a><a class="text-link" href="https://github.com/kaura24/NEW_PRESENTATION" target="_blank" rel="noopener">제작 소스 · 권한 필요</a></nav>
+    <section class="slide case-page" data-title="실전 예시 · 완성 콘티와 제작 에셋">
+      <article class="sheet case-workbench">
+        <div class="case-record">
+          <div class="eyebrow">실전 예시 · KB 제작 기록</div>
+          <h2>콘티와 완성 컷 나란히 보기</h2>
+          <h3>S01 · 진행자 오프닝</h3>
+          <dl class="case-cue"><dt>화면 지시</dt><dd>유리 사옥 앞. 진행자가 카메라 쪽을 보고 작은 손짓으로 소개한다.</dd>
+            <dt>첫 대사</dt><dd>“저는 지금 케이비국민카드에 나와 있습니다.”</dd></dl>
+          <video controls playsinline preload="none" width="960" height="540" poster="assets/atelier/s01.webp" src="assets/atelier/s01.mp4" aria-label="S01 진행자 오프닝 편집본, 15초">
+            <track kind="captions" src="assets/workshop/s01-dialogue.ko.vtt" srclang="ko" label="한국어">
+          </video>
+          <p class="case-runtime"><b>전체 편집본 V71 · 4분 12초</b><br>20개 신 + 예비01. 뷰어에서 개별 클립 20개와 전체 영상을 볼 수 있습니다.</p>
+          <nav class="actions" aria-label="실전 제작 자료"><a class="button-link" href="https://kb-storyboard-viewer-20261023.toasty-calf-2630.chatgpt.site" target="_blank" rel="noopener">전체 스토리보드 뷰어 열기</a><a class="text-link" href="https://kb-storyboard-viewer-20261023.toasty-calf-2630.chatgpt.site/production/assembly/RESERVE_full_v71_web.mp4" target="_blank" rel="noopener">V71 MP4 열기</a></nav>
         </div>
-        <figure><a href="https://kb-storyboard-viewer-20261023.toasty-calf-2630.chatgpt.site" target="_blank" rel="noopener" aria-label="KB 스토리보드 뷰어 열기"><img loading="lazy" src="assets/stills/storyboard-preview.png" width="1480" height="1000" alt="KB 콘티 뷰어의 신 목록과 선택한 진행자 장면의 사진·지시문"></a><figcaption>KB 콘티 뷰어에서 신 ID로 사진과 제작 지시를 찾습니다.</figcaption></figure>
-      </article>
-    </section>
-    <section class="slide archive-page" data-title="실전 예시 · 에셋 모음">
-      <article class="sheet">
-        <div class="eyebrow">실전 예시 · 제작 자료</div>
-        <h2>다시 꺼내 보는 제작 에셋</h2>
+        <div class="case-archive">
+          <h2>다시 꺼내 보는 제작 에셋</h2>
         <div class="archive-list">
           <div><span class="case-id">화면</span><div><h3>메시지 카드 6개</h3><p>정본 Jisoo MP4와 스틸 · <code>output/native_message_cards/</code></p>
             <details class="archive-files"><summary>정본 카드 파일 받기</summary><div class="file-gallery"><a href="assets/cards/S03_version2_Jisoo.mp4" download><img src="assets/workshop/s03-frame.webp" alt="" loading="lazy">S03 · 100장을 15분 만에</a>
@@ -809,34 +676,338 @@
               <a href="assets/cards/S07_version2_Jisoo.mp4" download><img src="assets/workshop/s07-frame.webp" alt="" loading="lazy">S07 · 주말에도 일하는 자동 심사역</a>
               <a href="assets/cards/S10_version3_Jisoo.mp4" download><img src="assets/workshop/s10-frame.webp" alt="" loading="lazy">S10 · 자동 심사율 비교</a>
               <a href="assets/cards/S12_version2_Jisoo.mp4" download><img src="assets/workshop/s12-frame.webp" alt="" loading="lazy">S12 · 주주명부에서 정보 추출</a>
-              <a href="assets/cards/S14_version2_Jisoo.mp4" download><img src="assets/workshop/s14-frame.webp" alt="" loading="lazy">S14 · 심사 기준 확인</a></div></details></div><a class="text-link" href="#14">카드 재생</a></div>
+              <a href="assets/cards/S14_version2_Jisoo.mp4" download><img src="assets/workshop/s14-frame.webp" alt="" loading="lazy">S14 · 심사 기준 확인</a></div></details></div><a class="text-link" href="#15">카드 재생</a></div>
           <div><span class="case-id">장면</span><div><h3>동영상 신과 콘티 스틸</h3><p>Flow·Kling으로 제작한 신의 동작과 배경 · <code>output/kb_storyboard/</code></p>
             <details class="archive-files"><summary>동영상과 스틸 받기</summary><div class="file-gallery">
               <a href="assets/atelier/s01.mp4" download><img src="assets/atelier/s01.webp" alt="" loading="lazy">S01 진행자 · MP4</a>
               <a href="assets/atelier/s02.mp4" download><img src="assets/atelier/s02.webp" alt="" loading="lazy">S02 고객 인터뷰 · MP4</a>
               <a href="assets/atelier/s11.webp" download><img src="assets/atelier/s11.webp" alt="" loading="lazy">S11 업무 장면 · 스틸</a>
-            </div></details></div><a class="text-link" href="#9">사진과 영상 보기</a></div>
+            </div></details></div><a class="text-link" href="#10">사진과 영상 보기</a></div>
           <div><span class="case-id">자막</span><div><h3>ASS + SRT 59개 쌍</h3><p>신별 자막과 조립 자료 · <code>production/assembly/</code></p>
-            <details class="archive-files"><summary>S01 자막 예시 받기</summary><p>첫 대사가 1.26초에 나타나 4.13초에 사라집니다. SRT에는 문장과 시간이, ASS에는 자막 위치와 이름표까지 들어 있습니다.</p><div class="file-links"><a href="assets/workshop/s01-dialogue.srt" download>S01 대사 · SRT</a><a href="assets/workshop/s01-styled.ass" download>S01 스타일·이름표 · ASS</a></div></details></div><a class="text-link" href="#17">자막 제작 순서</a></div>
+            <details class="archive-files"><summary>S01 자막 예시 받기</summary><p>첫 대사가 1.26초에 나타나 4.13초에 사라집니다. SRT에는 문장과 시간이, ASS에는 자막 위치와 이름표까지 들어 있습니다.</p><div class="file-links"><a href="assets/workshop/s01-dialogue.srt" download>S01 대사 · SRT</a><a href="assets/workshop/s01-styled.ass" download>S01 스타일·이름표 · ASS</a></div></details></div><a class="text-link" href="#18">자막 제작 순서</a></div>
           <div><span class="case-id">소리</span><div><h3>후시 내레이션과 TTS</h3><p>소리를 입힌 S03 카드와 한국어 음성 합성 샘플.</p>
-            <details class="archive-files"><summary>음성 예시 파일 받기</summary><div class="file-links"><a href="assets/cards/S03_KB_motion_v3_voiced.mp4" download>S03 음성 카드 · MP4</a><a href="assets/test_ko_sohee.wav" download>Sohee 내레이션 · WAV</a></div></details></div><a class="text-link" href="#15">두 소리 듣기</a></div>
+            <details class="archive-files"><summary>음성 예시 파일 받기</summary><div class="file-links"><a href="assets/cards/S03_KB_motion_v3_voiced.mp4" download>S03 음성 카드 · MP4</a><a href="assets/test_ko_sohee.wav" download>Sohee 내레이션 · WAV</a></div></details></div><a class="text-link" href="#16">두 소리 듣기</a></div>
         </div>
-        <p class="related"><a href="#20">전체 콘티·영상 위치</a><a href="#6">도구 주소와 실습 지시문</a></p>
+        </div>
+      </article>
+    </section>
+    <section class="slide library-page" data-title="부록 · 스킬·도구 자료실">
+      <article class="sheet">
+        <div class="eyebrow">부록 · 실습 자료</div>
+        <h2>스킬·도구 자료실</h2>
+        <p class="intro">분류를 펼쳐 필요한 지시문을 받으세요. 각 Markdown 파일에는 복사해서 쓸 예시와 결과 확인 방법이 들어 있습니다.</p>
+        <div class="toolkit-library" id="toolkit-library">
+  <div class="toolkit-shelves">
+    <div class="toolkit-shelf">
+      <details class="toolkit-group" name="lecture-toolkit">
+        <summary>
+          <span><b>스킬형 도구</b><span class="toolkit-preview">HyperFrames · ffmpeg-skill · brandbuilder · PPHTML-BD</span></span>
+          <span class="toolkit-count">4종</span>
+        </summary>
+        <ul class="toolkit-list" aria-label="스킬형 도구">
+          <li class="toolkit-item" data-tool="hyperframes-skill">
+            <b class="toolkit-name">HyperFrames 스킬</b>
+            <p class="toolkit-role">에이전트에게 카드의 문구·등장 순서·정지 시간을 전달한다.</p>
+            <div class="toolkit-links">
+              <a class="toolkit-download" href="assets/toolkit/hyperframes-skill.md" download="hyperframes-skill.md" aria-label="HyperFrames 스킬 예시 지시문 다운로드 (Markdown)"><span aria-hidden="true">↓</span> 지시문 받기</a>
+              <a href="https://hyperframes.heygen.com/quickstart" target="_blank" rel="noopener noreferrer" aria-label="HyperFrames 스킬 스킬 안내 (새 창)">스킬 안내</a>
+            </div>
+          </li>
+          <li class="toolkit-item" data-tool="ffmpeg-skill">
+            <b class="toolkit-name">ffmpeg-skill</b>
+            <p class="toolkit-role">자연어로 맡긴 컷 편집과 오디오 처리를 FFmpeg 작업으로 옮긴다.</p>
+            <div class="toolkit-links">
+              <a class="toolkit-download" href="assets/toolkit/ffmpeg-skill.md" download="ffmpeg-skill.md" aria-label="ffmpeg-skill 예시 지시문 다운로드 (Markdown)"><span aria-hidden="true">↓</span> 지시문 받기</a>
+            </div>
+          </li>
+          <li class="toolkit-item" data-tool="brandbuilder">
+            <b class="toolkit-name">brandbuilder 50개 스킬</b>
+            <p class="toolkit-role">공개 프롬프트 목록에서 브랜드 색·글자·여백을 정할 지시를 고른다.</p>
+            <div class="toolkit-links">
+              <a class="toolkit-download" href="assets/toolkit/brandbuilder.md" download="brandbuilder.md" aria-label="brandbuilder 50개 스킬 예시 지시문 다운로드 (Markdown)"><span aria-hidden="true">↓</span> 지시문 받기</a>
+              <a href="https://brandbuilder-skill50.netlify.app/#all" target="_blank" rel="noopener noreferrer" aria-label="brandbuilder 50개 스킬 제작자 목록 (새 창)">제작자 목록</a>
+            </div>
+          </li>
+          <li class="toolkit-item" data-tool="pphtml-bd">
+            <b class="toolkit-name">PPHTML-BD</b>
+            <p class="toolkit-role">HTML로 만든 시안을 PowerPoint 슬라이드 쇼 안에서 움직이게 한다.</p>
+            <div class="toolkit-links">
+              <a class="toolkit-download" href="assets/toolkit/pphtml-bd.md" download="pphtml-bd.md" aria-label="PPHTML-BD 예시 지시문 다운로드 (Markdown)"><span aria-hidden="true">↓</span> 지시문 받기</a>
+            </div>
+          </li>
+        </ul>
+      </details>
+      <details class="toolkit-group" name="lecture-toolkit">
+        <summary>
+          <span><b>오픈소스 제작 도구</b><span class="toolkit-preview">HyperFrames · FFmpeg · Pillow · Playwright · Python</span></span>
+          <span class="toolkit-count">5종</span>
+        </summary>
+        <ul class="toolkit-list" aria-label="오픈소스 제작 도구">
+          <li class="toolkit-item" data-tool="hyperframes">
+            <b class="toolkit-name">HyperFrames</b>
+            <p class="toolkit-role">HTML·CSS·자바스크립트로 만든 화면을 프레임 단위로 렌더해 MP4로 내보낸다.</p>
+            <div class="toolkit-links">
+              <a class="toolkit-download" href="assets/toolkit/hyperframes.md" download="hyperframes.md" aria-label="HyperFrames 예시 지시문 다운로드 (Markdown)"><span aria-hidden="true">↓</span> 지시문 받기</a>
+              <a href="https://hyperframes.heygen.com/" target="_blank" rel="noopener noreferrer" aria-label="HyperFrames 제작 문서 (새 창)">제작 문서</a>
+            </div>
+          </li>
+          <li class="toolkit-item" data-tool="ffmpeg">
+            <b class="toolkit-name">FFmpeg</b>
+            <p class="toolkit-role">클립을 자르고 이어 붙이며 자막·오디오를 합성해 MP4로 내보낸다.</p>
+            <div class="toolkit-links">
+              <a class="toolkit-download" href="assets/toolkit/ffmpeg.md" download="ffmpeg.md" aria-label="FFmpeg 예시 지시문 다운로드 (Markdown)"><span aria-hidden="true">↓</span> 지시문 받기</a>
+              <a href="https://ffmpeg.org/download.html" target="_blank" rel="noopener noreferrer" aria-label="FFmpeg 공식 다운로드 (새 창)">공식 다운로드</a>
+            </div>
+          </li>
+          <li class="toolkit-item" data-tool="pillow">
+            <b class="toolkit-name">Pillow</b>
+            <p class="toolkit-role">장면 스틸을 같은 크기로 정리하고 신 ID가 붙은 비교 이미지를 만든다.</p>
+            <div class="toolkit-links">
+              <a class="toolkit-download" href="assets/toolkit/pillow.md" download="pillow.md" aria-label="Pillow 예시 지시문 다운로드 (Markdown)"><span aria-hidden="true">↓</span> 지시문 받기</a>
+              <a href="https://pillow.readthedocs.io/en/stable/" target="_blank" rel="noopener noreferrer" aria-label="Pillow 공식 문서 (새 창)">공식 문서</a>
+            </div>
+          </li>
+          <li class="toolkit-item" data-tool="playwright">
+            <b class="toolkit-name">Playwright</b>
+            <p class="toolkit-role">브라우저에서 카드를 실제로 열어 화면 크기별 글자 배치와 조작을 확인한다.</p>
+            <div class="toolkit-links">
+              <a class="toolkit-download" href="assets/toolkit/playwright.md" download="playwright.md" aria-label="Playwright 예시 지시문 다운로드 (Markdown)"><span aria-hidden="true">↓</span> 지시문 받기</a>
+              <a href="https://playwright.dev/" target="_blank" rel="noopener noreferrer" aria-label="Playwright 공식 문서 (새 창)">공식 문서</a>
+            </div>
+          </li>
+          <li class="toolkit-item" data-tool="python">
+            <b class="toolkit-name">Python</b>
+            <p class="toolkit-role">시간표 계산이나 간단한 연습용 소리 생성을 짧은 코드로 자동화한다.</p>
+            <div class="toolkit-links">
+              <a class="toolkit-download" href="assets/toolkit/python.md" download="python.md" aria-label="Python 예시 지시문 다운로드 (Markdown)"><span aria-hidden="true">↓</span> 지시문 받기</a>
+              <a href="https://www.python.org/" target="_blank" rel="noopener noreferrer" aria-label="Python 공식 사이트 (새 창)">공식 사이트</a>
+            </div>
+          </li>
+        </ul>
+      </details>
+      <details class="toolkit-group" name="lecture-toolkit">
+        <summary>
+          <span><b>기획·작업 에이전트</b><span class="toolkit-preview">ChatGPT · Codex · Gemini · Antigravity · Muse</span></span>
+          <span class="toolkit-count">5종</span>
+        </summary>
+        <ul class="toolkit-list" aria-label="기획·작업 에이전트">
+          <li class="toolkit-item" data-tool="chatgpt">
+            <b class="toolkit-name">ChatGPT (GPT)</b>
+            <p class="toolkit-role">전달할 한 문장을 정하고 동영상 신과 메시지 카드로 콘티를 나눈다.</p>
+            <div class="toolkit-links">
+              <a class="toolkit-download" href="assets/toolkit/chatgpt.md" download="chatgpt.md" aria-label="ChatGPT (GPT) 예시 지시문 다운로드 (Markdown)"><span aria-hidden="true">↓</span> 지시문 받기</a>
+              <a href="https://openai.com/chatgpt/overview/" target="_blank" rel="noopener noreferrer" aria-label="ChatGPT (GPT) 공식 안내 (새 창)">공식 안내</a>
+            </div>
+          </li>
+          <li class="toolkit-item" data-tool="codex">
+            <b class="toolkit-name">OpenAI Codex</b>
+            <p class="toolkit-role">실습 폴더를 읽고 콘티에 적힌 파일과 실제 결과물을 대조한다.</p>
+            <div class="toolkit-links">
+              <a class="toolkit-download" href="assets/toolkit/codex.md" download="codex.md" aria-label="OpenAI Codex 예시 지시문 다운로드 (Markdown)"><span aria-hidden="true">↓</span> 지시문 받기</a>
+              <a href="https://developers.openai.com/codex/cli/" target="_blank" rel="noopener noreferrer" aria-label="OpenAI Codex CLI 안내 (새 창)">CLI 안내</a>
+            </div>
+          </li>
+          <li class="toolkit-item" data-tool="gemini">
+            <b class="toolkit-name">Google Gemini</b>
+            <p class="toolkit-role">시안에서 인물·배경의 차이를 읽고 같은 공간으로 보이는 컷을 고른다.</p>
+            <div class="toolkit-links">
+              <a class="toolkit-download" href="assets/toolkit/gemini.md" download="gemini.md" aria-label="Google Gemini 예시 지시문 다운로드 (Markdown)"><span aria-hidden="true">↓</span> 지시문 받기</a>
+              <a href="https://gemini.google.com/" target="_blank" rel="noopener noreferrer" aria-label="Google Gemini 공식 서비스 (새 창)">공식 서비스</a>
+            </div>
+          </li>
+          <li class="toolkit-item" data-tool="antigravity">
+            <b class="toolkit-name">Google Antigravity</b>
+            <p class="toolkit-role">프로젝트에 준비한 에이전트 스킬을 불러와 작업 파일을 정리한다.</p>
+            <div class="toolkit-links">
+              <a class="toolkit-download" href="assets/toolkit/antigravity.md" download="antigravity.md" aria-label="Google Antigravity 예시 지시문 다운로드 (Markdown)"><span aria-hidden="true">↓</span> 지시문 받기</a>
+              <a href="https://antigravity.google/docs/skills" target="_blank" rel="noopener noreferrer" aria-label="Google Antigravity 공식 스킬 안내 (새 창)">공식 스킬 안내</a>
+            </div>
+          </li>
+          <li class="toolkit-item" data-tool="muse">
+            <b class="toolkit-name">Muse</b>
+            <p class="toolkit-role">강의 전에 계정을 준비하고 에이전트와 실습 파일을 주고받을 수 있는지 확인한다.</p>
+            <div class="toolkit-links">
+              <a class="toolkit-download" href="assets/toolkit/muse.md" download="muse.md" aria-label="Muse 예시 지시문 다운로드 (Markdown)"><span aria-hidden="true">↓</span> 지시문 받기</a>
+            </div>
+          </li>
+        </ul>
+      </details>
+      <details class="toolkit-group" name="lecture-toolkit">
+        <summary>
+          <span><b>영상 생성</b><span class="toolkit-preview">Flow · Veo · Kling · Sora</span></span>
+          <span class="toolkit-count">4종</span>
+        </summary>
+        <ul class="toolkit-list" aria-label="영상 생성">
+          <li class="toolkit-item" data-tool="flow">
+            <b class="toolkit-name">Google Flow</b>
+            <p class="toolkit-role">선택한 시안을 시작 프레임으로 넣고, 같은 인물과 장소를 유지하며 장면을 만든다.</p>
+            <div class="toolkit-links">
+              <a class="toolkit-download" href="assets/toolkit/flow.md" download="flow.md" aria-label="Google Flow 예시 지시문 다운로드 (Markdown)"><span aria-hidden="true">↓</span> 지시문 받기</a>
+              <a href="https://support.google.com/flow/answer/16353334?hl=ko" target="_blank" rel="noopener noreferrer" aria-label="Google Flow 공식 사용법 (새 창)">공식 사용법</a>
+            </div>
+          </li>
+          <li class="toolkit-item" data-tool="veo">
+            <b class="toolkit-name">Google Veo</b>
+            <p class="toolkit-role">Flow 등에서 인물의 동작과 대사·현장음을 함께 생성하는 영상 모델이다.</p>
+            <div class="toolkit-links">
+              <a class="toolkit-download" href="assets/toolkit/veo.md" download="veo.md" aria-label="Google Veo 예시 지시문 다운로드 (Markdown)"><span aria-hidden="true">↓</span> 지시문 받기</a>
+              <a href="https://deepmind.google/models/veo/" target="_blank" rel="noopener noreferrer" aria-label="Google Veo 모델 소개 (새 창)">모델 소개</a>
+            </div>
+          </li>
+          <li class="toolkit-item" data-tool="kling">
+            <b class="toolkit-name">Kling AI</b>
+            <p class="toolkit-role">프로젝트에 쓰인 영상 생성 서비스다. 정지 사진 한 장에 지정한 동작을 더한다.</p>
+            <div class="toolkit-links">
+              <a class="toolkit-download" href="assets/toolkit/kling.md" download="kling.md" aria-label="Kling AI 예시 지시문 다운로드 (Markdown)"><span aria-hidden="true">↓</span> 지시문 받기</a>
+              <a href="https://kling.ai/" target="_blank" rel="noopener noreferrer" aria-label="Kling AI 공식 서비스 (새 창)">공식 서비스</a>
+            </div>
+          </li>
+          <li class="toolkit-item" data-tool="sora">
+            <b class="toolkit-name">OpenAI Sora</b>
+            <p class="toolkit-role">원 교안의 영상 생성 경로다. 서비스 종료 후에는 보관한 클립으로 동작과 편집점을 분석한다.</p>
+            <div class="toolkit-links">
+              <a class="toolkit-download" href="assets/toolkit/sora.md" download="sora.md" aria-label="OpenAI Sora 예시 지시문 다운로드 (Markdown)"><span aria-hidden="true">↓</span> 지시문 받기</a>
+              <a href="https://help.openai.com/en/articles/20001152-what-to-know-about-the-sora-discontinuation" target="_blank" rel="noopener noreferrer" aria-label="OpenAI Sora 공식 종료 안내 (새 창)">공식 종료 안내</a>
+            </div>
+          </li>
+        </ul>
+      </details>
+    </div>
+    <div class="toolkit-shelf">
+      <details class="toolkit-group" name="lecture-toolkit">
+        <summary>
+          <span><b>내레이션·음악</b><span class="toolkit-preview">ElevenLabs · Qwen · Ming · Suno</span></span>
+          <span class="toolkit-count">4종</span>
+        </summary>
+        <ul class="toolkit-list" aria-label="내레이션·음악">
+          <li class="toolkit-item" data-tool="elevenlabs">
+            <b class="toolkit-name">ElevenLabs</b>
+            <p class="toolkit-role">문장으로 내레이션을 생성하고 메시지 카드 안에 들어가는지 들어 본다.</p>
+            <div class="toolkit-links">
+              <a class="toolkit-download" href="assets/toolkit/elevenlabs.md" download="elevenlabs.md" aria-label="ElevenLabs 예시 지시문 다운로드 (Markdown)"><span aria-hidden="true">↓</span> 지시문 받기</a>
+              <a href="https://elevenlabs.io/docs/overview/capabilities/text-to-speech" target="_blank" rel="noopener noreferrer" aria-label="ElevenLabs 공식 TTS 문서 (새 창)">공식 TTS 문서</a>
+            </div>
+          </li>
+          <li class="toolkit-item" data-tool="qwen3-tts">
+            <b class="toolkit-name">Qwen3-TTS</b>
+            <p class="toolkit-role">로컬에서 한국어 프리셋 Sohee로 내레이션을 만든다. 강의의 WAV 샘플에 쓴 도구다.</p>
+            <div class="toolkit-links">
+              <a class="toolkit-download" href="assets/toolkit/qwen3-tts.md" download="qwen3-tts.md" aria-label="Qwen3-TTS 예시 지시문 다운로드 (Markdown)"><span aria-hidden="true">↓</span> 지시문 받기</a>
+              <a href="https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice" target="_blank" rel="noopener noreferrer" aria-label="Qwen3-TTS 공식 모델 카드 (새 창)">공식 모델 카드</a>
+            </div>
+          </li>
+          <li class="toolkit-item" data-tool="ming-tts">
+            <b class="toolkit-name">Ming TTS</b>
+            <p class="toolkit-role">로컬 음성 합성 후보로, 한국어를 지원하는 Ming-3.0-tts 모델의 낭독을 비교한다.</p>
+            <div class="toolkit-links">
+              <a class="toolkit-download" href="assets/toolkit/ming-tts.md" download="ming-tts.md" aria-label="Ming TTS 예시 지시문 다운로드 (Markdown)"><span aria-hidden="true">↓</span> 지시문 받기</a>
+              <a href="https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B" target="_blank" rel="noopener noreferrer" aria-label="Ming TTS 공식 모델 카드 (새 창)">공식 모델 카드</a>
+            </div>
+          </li>
+          <li class="toolkit-item" data-tool="suno">
+            <b class="toolkit-name">Suno</b>
+            <p class="toolkit-role">내레이션 아래에 어울리는 배경음악을 만들고 사용할 구간을 고른다.</p>
+            <div class="toolkit-links">
+              <a class="toolkit-download" href="assets/toolkit/suno.md" download="suno.md" aria-label="Suno 예시 지시문 다운로드 (Markdown)"><span aria-hidden="true">↓</span> 지시문 받기</a>
+              <a href="https://suno.com/" target="_blank" rel="noopener noreferrer" aria-label="Suno 공식 서비스 (새 창)">공식 서비스</a>
+            </div>
+          </li>
+        </ul>
+      </details>
+      <details class="toolkit-group" name="lecture-toolkit">
+        <summary>
+          <span><b>모션·시안 참고</b><span class="toolkit-preview">GSAP · PowerPoint · Threads</span></span>
+          <span class="toolkit-count">3종</span>
+        </summary>
+        <ul class="toolkit-list" aria-label="모션·시안 참고">
+          <li class="toolkit-item" data-tool="gsap">
+            <b class="toolkit-name">GSAP</b>
+            <p class="toolkit-role">자바스크립트 타임라인으로 글자와 그림의 등장 시점을 정한다. 자체 무료 표준 라이선스를 쓴다.</p>
+            <div class="toolkit-links">
+              <a class="toolkit-download" href="assets/toolkit/gsap.md" download="gsap.md" aria-label="GSAP 예시 지시문 다운로드 (Markdown)"><span aria-hidden="true">↓</span> 지시문 받기</a>
+              <a href="https://gsap.com/docs/v3/" target="_blank" rel="noopener noreferrer" aria-label="GSAP 공식 문서 (새 창)">공식 문서</a>
+
+              <a href="https://gsap.com/licensing/" target="_blank" rel="noopener noreferrer" aria-label="GSAP GSAP 표준 라이선스 (새 창)">GSAP 표준 라이선스</a>
+            </div>
+          </li>
+          <li class="toolkit-item" data-tool="powerpoint">
+            <b class="toolkit-name">Microsoft PowerPoint</b>
+            <p class="toolkit-role">직접 만든 한 장짜리 PPT 시안을 카드의 배치·문구 레퍼런스로 전달한다.</p>
+            <div class="toolkit-links">
+              <a class="toolkit-download" href="assets/toolkit/powerpoint.md" download="powerpoint.md" aria-label="Microsoft PowerPoint 예시 지시문 다운로드 (Markdown)"><span aria-hidden="true">↓</span> 지시문 받기</a>
+              <a href="https://www.microsoft.com/ko-kr/microsoft-365/powerpoint" target="_blank" rel="noopener noreferrer" aria-label="Microsoft PowerPoint 공식 안내 (새 창)">공식 안내</a>
+            </div>
+          </li>
+          <li class="toolkit-item" data-tool="threads">
+            <b class="toolkit-name">Threads</b>
+            <p class="toolkit-role">공개된 작업의 화면 배치를 관찰하고 카드에 적용할 아이디어를 기록한다.</p>
+            <div class="toolkit-links">
+              <a class="toolkit-download" href="assets/toolkit/threads.md" download="threads.md" aria-label="Threads 예시 지시문 다운로드 (Markdown)"><span aria-hidden="true">↓</span> 지시문 받기</a>
+              <a href="https://about.fb.com/news/2025/04/new-features-threads-web-experience/" target="_blank" rel="noopener noreferrer" aria-label="Threads Meta 공식 안내 (새 창)">Meta 공식 안내</a>
+            </div>
+          </li>
+        </ul>
+      </details>
+      <details class="toolkit-group" name="lecture-toolkit">
+        <summary>
+          <span><b>버전 관리·공유</b><span class="toolkit-preview">Git · Git LFS · GitHub · Vercel</span></span>
+          <span class="toolkit-count">4종</span>
+        </summary>
+        <ul class="toolkit-list" aria-label="버전 관리·공유">
+          <li class="toolkit-item" data-tool="git">
+            <b class="toolkit-name">Git</b>
+            <p class="toolkit-role">콘티와 카드 소스의 변경 이력을 기록해 어느 버전을 편집했는지 찾는다.</p>
+            <div class="toolkit-links">
+              <a class="toolkit-download" href="assets/toolkit/git.md" download="git.md" aria-label="Git 예시 지시문 다운로드 (Markdown)"><span aria-hidden="true">↓</span> 지시문 받기</a>
+              <a href="https://git-scm.com/" target="_blank" rel="noopener noreferrer" aria-label="Git 공식 사이트 (새 창)">공식 사이트</a>
+            </div>
+          </li>
+          <li class="toolkit-item" data-tool="git-lfs">
+            <b class="toolkit-name">Git LFS</b>
+            <p class="toolkit-role">큰 영상·오디오 파일을 Git의 작은 포인터와 분리해 버전으로 관리한다.</p>
+            <div class="toolkit-links">
+              <a class="toolkit-download" href="assets/toolkit/git-lfs.md" download="git-lfs.md" aria-label="Git LFS 예시 지시문 다운로드 (Markdown)"><span aria-hidden="true">↓</span> 지시문 받기</a>
+              <a href="https://git-lfs.com/" target="_blank" rel="noopener noreferrer" aria-label="Git LFS 공식 문서 (새 창)">공식 문서</a>
+            </div>
+          </li>
+          <li class="toolkit-item" data-tool="github">
+            <b class="toolkit-name">GitHub</b>
+            <p class="toolkit-role">팀원이 발견한 편집 문제를 신 ID와 재생 시각으로 기록한다.</p>
+            <div class="toolkit-links">
+              <a class="toolkit-download" href="assets/toolkit/github.md" download="github.md" aria-label="GitHub 예시 지시문 다운로드 (Markdown)"><span aria-hidden="true">↓</span> 지시문 받기</a>
+            </div>
+          </li>
+          <li class="toolkit-item" data-tool="vercel">
+            <b class="toolkit-name">Vercel</b>
+            <p class="toolkit-role">정적 교안을 웹에 배포하고 실제 주소에서 본문과 다운로드가 열리는지 확인한다.</p>
+            <div class="toolkit-links">
+              <a class="toolkit-download" href="assets/toolkit/vercel.md" download="vercel.md" aria-label="Vercel 예시 지시문 다운로드 (Markdown)"><span aria-hidden="true">↓</span> 지시문 받기</a>
+              <a href="https://vercel.com/docs/deployments" target="_blank" rel="noopener noreferrer" aria-label="Vercel 공식 배포 문서 (새 창)">공식 배포 문서</a>
+            </div>
+          </li>
+        </ul>
+      </details>
+    </div>
+  </div>
+</div>
+        <p class="related"><a href="#7">스킬과 도구의 차이 복습</a><a href="#21">실전 콘티와 제작 에셋</a></p>
       </article>
     </section>
     <section class="slide closing-page" data-title="마무리 · 내 영상 점검표">
       <article class="sheet closing-sheet">
-        <div class="eyebrow">마무리 · 내 영상 점검표</div>
-        <h2>절차를 지키면 품질이 올라간다</h2>
-        <p class="intro">내 영상을 틀어 놓고 확인한 항목에 표시하세요. 다시 볼 부분은 해당 강의로 돌아갈 수 있습니다.</p>
-        <div class="closing-form">
-          <div class="review-status"><b>제작 점검</b><output id="review-count" aria-live="polite">0 / 4 확인</output></div>
-          <div class="review-line"><label><input type="checkbox" data-review><span>콘티의 신 ID와 편집에 쓴 버전이 일치한다.</span></label><a href="#8">콘티 복습</a></div>
-          <div class="review-line"><label><input type="checkbox" data-review><span>선택한 시안의 인물·배경이 영상에서도 이어진다.</span></label><a href="#11">시안 복습</a></div>
-          <div class="review-line"><label><input type="checkbox" data-review><span>대사와 입모양이 맞고 카드 문장을 끝까지 읽을 수 있다.</span></label><a href="#15">소리 복습</a></div>
-          <div class="review-line"><label><input type="checkbox" data-review><span>처음부터 끝까지 보며 신 순서·길이·음량을 확인했다.</span></label><a href="#18">편집 복습</a></div>
+        <div class="closing-copy">
+          <div class="eyebrow">마무리 · 최종 시사</div>
+          <h2>절차를 지키면<br>품질이 올라간다</h2>
+          <p>내 영상을 처음부터 끝까지 봅니다. 손볼 장면의 신 ID를 적고, 고친 뒤에는 앞뒤 두 컷을 이어 보세요.</p>
+          <nav class="closing-links" aria-label="마무리 후 이동"><a class="button-link" href="#20">내 10초 영상 만들기</a></nav>
         </div>
-        <nav class="closing-links" aria-label="강의 자료"><a class="text-link" href="content.md">교안 원문 보기</a><a class="text-link" href="#6">도구·지시문 자료실</a></nav>
+        <div class="closing-form">
+          <div class="review-status"><b>내 영상 점검표</b><output id="review-count" aria-live="polite" aria-atomic="true">0 / 4 확인</output></div>
+          <div class="review-line"><label><input type="checkbox" data-review><span><strong>콘티</strong>신 ID와 승인 버전이 맞는다.</span></label><a href="#9" aria-label="콘티 복습">복습</a></div>
+          <div class="review-line"><label><input type="checkbox" data-review><span><strong>화면</strong>선택한 시안의 인물과 배경이 이어진다.</span></label><a href="#12" aria-label="화면 일관성 복습">복습</a></div>
+          <div class="review-line"><label><input type="checkbox" data-review><span><strong>소리와 글</strong>입 모양과 대사가 맞고 카드가 끝까지 읽힌다.</span></label><a href="#16" aria-label="소리 복습">복습</a></div>
+          <div class="review-line"><label><input type="checkbox" data-review><span><strong>편집</strong>신 순서와 길이, 음량이 자연스럽다.</span></label><a href="#19" aria-label="편집 복습">복습</a></div>
+        </div>
       </article>
     </section>
   </main>
@@ -844,7 +1015,7 @@
     <div class="pager-inner">
       <button type="button" id="prevBtn" disabled>← 이전</button>
       <div class="dots" id="dots" aria-label="페이지 바로가기"></div>
-      <span class="counter" id="counter" aria-live="polite">1 / 22</span>
+      <span class="counter" id="counter" aria-live="polite">1 / 23</span>
       <select id="pageJump" aria-label="페이지 선택"></select>
       <button type="button" id="nextBtn" class="primary">다음 →</button>
       <div class="fontctl" role="group" aria-label="글자 크기">

@@ -7,7 +7,7 @@
 
 | 강 | 제목 | 핵심 |
 |---|---|---|
-| 1강 | 필요한 도구 정의 | 도구부터 안내, 각각의 역할 설명 |
+| 1강 | 기획과 도구 선택 | 영상 형태와 신 순서를 정하고 제작진과 도구 선택 |
 | 2강 | 콘티짜기 (스토리보드) | 신 구성 결정 → 신 ID·버전 관리 |
 | 3강 | AI 영상 생성 | 구글 플로우, 일관성, 시안 |
 | 4강 | 메시지 카드·모션그래픽 | 정보 전달용 카드, 시안부터 |
@@ -19,28 +19,30 @@
 
 ## 1강 — 필요한 도구 정의
 
-도구부터 안내하고, 각각의 역할을 설명한다. 역할은 영화 제작진 비유로 설명한다 (1강 맨 앞).
+제작에 앞서 페이크 다큐, 광고, 메시지 데모, 프레젠테이션, 모션 그래픽의 예시를 비교한다. 어떤 형태로 보여 줄지 정하고, Flow·HyperFrames·OpenScreen의 시연을 보고 필요한 도구를 고른다. 브레인스토밍으로 각 신에서 관객이 볼 내용과 순서를 정한 뒤 제작을 시작한다.
 
 ### 제작진 역할
 
 | 역할 | 담당 |
 |---|---|
-| 총괄 감독 | GPT / Gemini — 기본 지능, 전체를 지휘 |
+| 제작자 | Muse — 휴대폰이나 맥으로 강사의 요청을 받고 가상 컴퓨터(VPS/VM)에서 환경·예산·담당자를 배정한다. 오케스트라 지휘자처럼 시각 감독들을 모으고 GPT·Gemini의 기능으로 편집·자막·음악까지 조율해 완성한다. |
+| 총괄 감독 | Codex(GPT) 또는 Antigravity(Gemini) — 각 신의 콘티와 제작 지시를 맡는다. |
 | 시각 감독 | Google Flow, HyperFrames — 화면을 만드는 역할 |
 | 편집자 | FFmpeg, 스킬들 — 자른 걸 붙이고 다듬는 역할 |
 | 자막 담당 | 자막 입히는 역할 |
 | 음향 감독 | 음악·소리 담당 — 구글·파이썬으로 음악 생성도 가능하지만, 전문적인 음악은 Suno가 가장 이상적 |
 
-### 영상 생성 — 택1 필수
+### 감독과 영상 생성 계정 조합
 
-- Antigravity(Gemini) 아니면 GPT Plus 이상 — 둘 중 하나만 플러스면 영상 생성 가능.
-- Gemini 쪽은 Veo / Flow, GPT 쪽은 Sora.
+- 유료 구독이 없으면 GPT로 콘티와 장면 지시문을 만들고 무료 Google 계정으로 Google Flow에서 시작 그림과 영상을 생성한다.
+- Google AI Plus 또는 Pro 이상을 구독했다면 해당 계정의 Google Flow 유료 모드로 생성한다.
+- GPT 유료 감독 실습에는 ChatGPT Plus 이상을 사용한다. GPT만 유료인 경우에도 Google Flow는 무료 모드를 쓴다.
 
 ### 구글 계정 + 구글 플로우
 
 - 무료 가능, 프로 이상 권장.
 - 무료: 매일 50크레딧 (이월 없음). Pro: 월 +1,000크레딧.
-- 형 Flow 계정은 Pro (umaunmaung24@gmail.com).
+- 강사가 실습에 사용하는 Flow 계정은 Pro다.
 
 ### 오픈소스 도구 vs 스킬형 도구 — 구분해서 설명
 
@@ -189,7 +191,6 @@
 
 - KB 스토리보드 뷰어: https://kb-storyboard-viewer-20261023.toasty-calf-2630.chatgpt.site
   - 최신 전체본 **V71 (4분 12초, 20개 신 + 예비01)**, 개별 클립 20개, V71 MP4 다운로드 링크 있음.
-- 소스 레포: https://github.com/kaura24/NEW_PRESENTATION
 
 ### 시안 영상으로 내가 어떻게 만들었는지
 
@@ -206,16 +207,16 @@
 
 ## 부록 — 도구·스킬 링크
 
-- HyperFrames — https://github.com/heygen-com/hyperframes
-- ffmpeg-skill — https://github.com/kajisho5/ffmpeg-skill
-- PPHTML-BD — https://github.com/Krocean/PPHTML-BD (Windows 전용)
+- HyperFrames — https://hyperframes.heygen.com/
+- ffmpeg-skill — [실습 지시문](assets/toolkit/ffmpeg-skill.md)
+- PPHTML-BD (Windows 전용) — [실습 지시문](assets/toolkit/pphtml-bd.md)
 - brandbuilder 50개 스킬 — https://brandbuilder-skill50.netlify.app/#all
-- FFmpeg — https://github.com/FFmpeg/FFmpeg
-- Pillow — https://github.com/python-pillow/Pillow
-- Playwright — https://github.com/microsoft/playwright
-- GSAP — https://github.com/greensock/GSAP
-- ElevenLabs — https://github.com/elevenlabs/elevenlabs-python
-- Git LFS — https://github.com/git-lfs/git-lfs
+- FFmpeg — https://ffmpeg.org/
+- Pillow — https://pillow.readthedocs.io/
+- Playwright — https://playwright.dev/
+- GSAP — https://gsap.com/
+- ElevenLabs — https://elevenlabs.io/
+- Git LFS — https://git-lfs.com/
 
 ---
 

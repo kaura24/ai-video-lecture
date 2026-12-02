@@ -16,4 +16,3 @@ FFmpeg로 자막을 아래쪽 안전 여백 안에 입히고 기존 영상 음�
 ## 관련 자료
 
 - [공식 다운로드](https://ffmpeg.org/download.html)
-- [공식 Git 미러](https://github.com/FFmpeg/FFmpeg)

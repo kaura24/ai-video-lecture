@@ -12,8 +12,3 @@
 ## 결과 확인
 
 돌려받은 파일을 노트북에 저장하고 두 행의 한글이 읽히는지 확인한다. 수업 때 같은 작업 공간과 파일을 다시 열 수 있으면 준비가 끝난다.
-
-## 관련 자료
-
-- [공식 서비스](https://muse.ai/)
-- [강의 예시 Git](https://github.com/kaura24/ai-video-lecture/blob/main/assets/toolkit/muse.md)

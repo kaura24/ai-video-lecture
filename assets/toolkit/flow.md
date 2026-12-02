@@ -16,4 +16,3 @@ Flow에서 동영상 작업을 열고 직접 준비한 가로 사진을 시작 �
 ## 관련 자료
 
 - [공식 사용법](https://support.google.com/flow/answer/16353334?hl=ko)
-- [강의 예시 Git](https://github.com/kaura24/ai-video-lecture/blob/main/assets/toolkit/flow.md)

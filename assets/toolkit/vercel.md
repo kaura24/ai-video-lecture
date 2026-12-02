@@ -16,5 +16,3 @@
 ## 관련 자료
 
 - [공식 배포 문서](https://vercel.com/docs/deployments)
-- [공식 CLI Git](https://github.com/vercel/vercel)
-- [강의 예시 Git](https://github.com/kaura24/ai-video-lecture/blob/main/assets/toolkit/vercel.md)

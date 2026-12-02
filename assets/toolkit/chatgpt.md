@@ -17,4 +17,3 @@ L01은 진행자가 등장해 질문하는 10초 영상, L02는 답을 보여 �
 ## 관련 자료
 
 - [공식 안내](https://openai.com/chatgpt/overview/)
-- [강의 예시 Git](https://github.com/kaura24/ai-video-lecture/blob/main/assets/toolkit/chatgpt.md)

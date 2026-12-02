@@ -18,4 +18,3 @@ B ‘읽은 책은, 반납 선반에 놓아 주세요.’
 ## 관련 자료
 
 - [공식 모델 카드](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B)
-- [추론 코드 Git](https://github.com/inclusionAI/Ming-3.0-tts)
